@@ -1,0 +1,377 @@
+{
+  "lesson_id": "en-b2-media-02",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "en",
+  "locale": "en-US",
+  "framework": "CEFR",
+  "framework_version": "2020-companion",
+  "level": "B2",
+  "is_internal_level": false,
+  "topic": "Media Literacy & Debate",
+  "title": "Evaluating news sources and bias (Đánh giá nguồn tin & thiên kiến)",
+  "estimated_minutes": 30,
+  "can_do": [
+    "Phân biệt thông tin kiểm chứng được với thiên kiến (bias).",
+    "Tham gia thảo luận trung lập về mạng xã hội."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "en-b2-media-02-v01",
+      "term": "bias",
+      "meaning_vi": "thiên kiến, thành kiến",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "/ˈbaɪəs/",
+        "notes": "2 âm tiết: BI-as."
+      },
+      "examples": [
+        {
+          "text": "Good journalism avoids obvious bias.",
+          "translation_vi": "Báo chí tốt tránh thiên kiến rõ rệt."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "en-b2-media-02-v02",
+      "term": "credible",
+      "meaning_vi": "đáng tin cậy",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "/ˈkredəbəl/",
+        "notes": "Nhấn âm 1."
+      },
+      "examples": [
+        {
+          "text": "Always cite credible sources.",
+          "translation_vi": "Luôn trích dẫn nguồn đáng tin."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "en-b2-media-02-v03",
+      "term": "misinformation",
+      "meaning_vi": "thông tin sai lệch",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "/ˌmɪsɪnfərˈmeɪʃən/",
+        "notes": "Trọng âm ở -MA-."
+      },
+      "examples": [
+        {
+          "text": "Misinformation spreads rapidly online.",
+          "translation_vi": "Thông tin sai lệch lan nhanh trên mạng."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "en-b2-media-02-v04",
+      "term": "verify",
+      "meaning_vi": "kiểm chứng, xác minh",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "/ˈverɪfaɪ/",
+        "notes": "Đuôi '-fy' đọc /faɪ/."
+      },
+      "examples": [
+        {
+          "text": "Verify claims before sharing them.",
+          "translation_vi": "Xác minh nhận định trước khi chia sẻ."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "en-b2-media-02-v05",
+      "term": "headline",
+      "meaning_vi": "tiêu đề báo",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "/ˈhedlaɪn/",
+        "notes": "Nhấn âm 1."
+      },
+      "examples": [
+        {
+          "text": "Don't judge an article by its headline.",
+          "translation_vi": "Đừng đánh giá bài báo qua tiêu đề."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "en-b2-media-02-v06",
+      "term": "algorithm",
+      "meaning_vi": "thuật toán",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "/ˈælɡərɪðəm/",
+        "notes": "Nhấn âm 1: AL-go-rithm."
+      },
+      "examples": [
+        {
+          "text": "Algorithms amplify engaging posts.",
+          "translation_vi": "Thuật toán khuếch đại bài viết thu hút."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "en-b2-media-02-v07",
+      "term": "objective",
+      "meaning_vi": "khách quan",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "/əbˈdʒektɪv/",
+        "notes": "Trái nghĩa: subjective."
+      },
+      "examples": [
+        {
+          "text": "Stay objective during debates.",
+          "translation_vi": "Giữ khách quan khi tranh luận."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "en-b2-media-02-v08",
+      "term": "perspective",
+      "meaning_vi": "góc nhìn",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "/pərˈspektɪv/",
+        "notes": "Nhấn âm 2."
+      },
+      "examples": [
+        {
+          "text": "Reading multiple perspectives helps.",
+          "translation_vi": "Đọc nhiều góc nhìn rất có ích."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "en-b2-media-02-v09",
+      "term": "skeptical",
+      "meaning_vi": "hoài nghi lành mạnh",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "/ˈskeptɪkəl/",
+        "notes": "Chữ 'sk' đọc rõ."
+      },
+      "examples": [
+        {
+          "text": "Be skeptical of sensational claims.",
+          "translation_vi": "Hãy cảnh giác với tuyên bố giật gân."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "en-b2-media-02-v10",
+      "term": "scrutinize",
+      "meaning_vi": "xem xét kỹ lưỡng",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "/ˈskruːtənaɪz/",
+        "notes": "Nhấn âm 1."
+      },
+      "examples": [
+        {
+          "text": "Scientists scrutinize every detail.",
+          "translation_vi": "Các nhà khoa học soi xét từng chi tiết."
+        }
+      ],
+      "review_status": "approved"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 10
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "en-b2-media-02-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của 'bias'",
+            "options": [
+              {
+                "id": "a",
+                "label": "thiên kiến, thành kiến"
+              },
+              {
+                "id": "b",
+                "label": "đáng tin cậy"
+              },
+              {
+                "id": "c",
+                "label": "thông tin sai lệch"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'bias' nghĩa là 'thiên kiến, thành kiến'.",
+            "vocabulary_ids": [
+              "en-b2-media-02-v01"
+            ]
+          },
+          {
+            "question_id": "en-b2-media-02-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "credible"
+              },
+              {
+                "id": "p2",
+                "label": "misinformation"
+              },
+              {
+                "id": "p3",
+                "label": "verify"
+              }
+            ],
+            "correct_answer": {
+              "credible": "đáng tin cậy",
+              "misinformation": "thông tin sai lệch",
+              "verify": "kiểm chứng, xác minh"
+            },
+            "explanation_vi": "Ôn kỹ từ vựng và nghĩa ngữ cảnh của nhóm từ trọng tâm.",
+            "vocabulary_ids": [
+              "en-b2-media-02-v02",
+              "en-b2-media-02-v03",
+              "en-b2-media-02-v04"
+            ]
+          },
+          {
+            "question_id": "en-b2-media-02-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'thiên kiến, thành kiến': ___",
+            "correct_answer": "bias",
+            "explanation_vi": "Đáp án đúng: 'bias'.",
+            "vocabulary_ids": [
+              "en-b2-media-02-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Lưu ý",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Câu bị động báo chí (It is argued that...)",
+            "pattern": "It is widely argued that media literacy reduces misinformation.",
+            "note_vi": "Giúp bài nói/viết khách quan hơn khi nêu quan điểm chung."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại thực tế: Media Literacy & Debate",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "Why do sensational headlines spread faster than balanced reports?",
+            "pronunciation": "/waɪ duː senˈseɪʃənəl ˈhedlaɪnz spred ˈfæstər/",
+            "translation_vi": "Vì sao tiêu đề giật gân lan nhanh hơn bản tin cân bằng?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "Because algorithms favor strong emotions, even when information isn't verified.",
+            "pronunciation": "/bɪˈkɔːz ˈælɡərɪðəmz ˈfeɪvər strɔːŋ ɪˈmoʊʃənz/",
+            "translation_vi": "Vì thuật toán ưu tiên cảm xúc mạnh ngay cả khi chưa kiểm chứng."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "How can readers stay objective?",
+            "pronunciation": "/haʊ kæn ˈriːdərz steɪ əbˈdʒektɪv/",
+            "translation_vi": "Người đọc giữ khách quan bằng cách nào?"
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "Cross-check credible sources and remain skeptical of obvious bias.",
+            "pronunciation": "/krɔːs tʃek ˈkredəbəl ˈsɔːrsɪz/",
+            "translation_vi": "Đối chiếu nguồn đáng tin và giữ thái độ thận trọng trước thiên kiến."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "published",
+  "published_at": "2026-12-27T09:28:50.902451+00:00",
+  "source": [
+    {
+      "name": "Polyglot Voice Studio EN expansion pack (confirmed published)",
+      "license": "internal-reviewed",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

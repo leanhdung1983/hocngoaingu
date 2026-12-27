@@ -39,7 +39,7 @@
           "translation_vi": "Tôi đã tặng hoa vào ngày sinh nhật."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-giving-02-v02",
@@ -57,7 +57,7 @@
           "translation_vi": "Anh trai đã cho tôi quyển sách."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-giving-02-v03",
@@ -75,7 +75,7 @@
           "translation_vi": "Tôi được thầy/cô dạy giúp."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-giving-02-v04",
@@ -93,7 +93,7 @@
           "translation_vi": "Bạn ấy đã giúp tôi chuyển nhà."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-giving-02-v05",
@@ -111,7 +111,7 @@
           "translation_vi": "Làm ơn cho tôi mượn bút."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-giving-02-v06",
@@ -129,7 +129,7 @@
           "translation_vi": "Tôi đã mượn sách ở thư viện."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-giving-02-v07",
@@ -147,7 +147,7 @@
           "translation_vi": "Xin hãy chỉ đường cho tôi."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-giving-02-v08",
@@ -165,7 +165,7 @@
           "translation_vi": "Tôi nhận được món quà tuyệt vời."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-giving-02-v09",
@@ -183,7 +183,7 @@
           "translation_vi": "Sinh nhật bạn là khi nào?"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-giving-02-v10",
@@ -201,7 +201,7 @@
           "translation_vi": "Thật là một người tốt bụng."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -375,12 +375,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Polyglot Voice Studio Japanese expansion pack (JLPT reference — not official exam list)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T09:28:51.406679+00:00"
 }

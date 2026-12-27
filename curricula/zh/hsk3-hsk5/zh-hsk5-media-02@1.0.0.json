@@ -1,0 +1,387 @@
+{
+  "lesson_id": "zh-hsk5-media-02",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "zh",
+  "locale": "zh-CN",
+  "framework": "HSK",
+  "framework_version": "3.0",
+  "level": "HSK5",
+  "is_internal_level": false,
+  "topic": "Media & Opinions",
+  "title": "Truyền thông, mạng xã hội và quan điểm (媒体与观点)",
+  "estimated_minutes": 28,
+  "can_do": [
+    "Phân tích mặt tích cực/hạn chế của tin tức trên mạng.",
+    "Dùng liên từ văn viết (此外 / 值得 / 避免) để lập luận."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "zh-hsk5-media-02-v01",
+      "term": "媒体",
+      "meaning_vi": "truyền thông",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "méitǐ",
+        "tone_pattern": "2-3",
+        "notes": "Hán-Việt: môi thể."
+      },
+      "examples": [
+        {
+          "text": "社交媒体传播很快。",
+          "translation_vi": "Mạng xã hội lan truyền rất nhanh."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk5-media-02-v02",
+      "term": "传播",
+      "meaning_vi": "lan truyền, phát tán",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "chuánbō",
+        "tone_pattern": "2-1",
+        "notes": "Hán-Việt: truyền bá."
+      },
+      "examples": [
+        {
+          "text": "避免传播虚假信息。",
+          "translation_vi": "Tránh lan truyền tin giả."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk5-media-02-v03",
+      "term": "观点",
+      "meaning_vi": "quan điểm",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "guāndiǎn",
+        "tone_pattern": "1-3",
+        "notes": "Hán-Việt: quan điểm."
+      },
+      "examples": [
+        {
+          "text": "我理解你的观点。",
+          "translation_vi": "Tôi hiểu quan điểm của bạn."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk5-media-02-v04",
+      "term": "客观",
+      "meaning_vi": "khách quan",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "kèguān",
+        "tone_pattern": "4-1",
+        "notes": "Trái nghĩa: 主观 (chủ quan)."
+      },
+      "examples": [
+        {
+          "text": "报道应该保持客观。",
+          "translation_vi": "Bản tin nên giữ tính khách quan."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk5-media-02-v05",
+      "term": "核实",
+      "meaning_vi": "xác minh, kiểm chứng",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "héshí",
+        "tone_pattern": "2-2",
+        "notes": "Từ khóa đọc hiểu HSK 5."
+      },
+      "examples": [
+        {
+          "text": "分享前先核实来源。",
+          "translation_vi": "Trước khi chia sẻ hãy kiểm chứng nguồn."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk5-media-02-v06",
+      "term": "引导",
+      "meaning_vi": "định hướng, dẫn dắt",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "yǐndǎo",
+        "tone_pattern": "3-3",
+        "notes": "Biến điệu: yíndǎo."
+      },
+      "examples": [
+        {
+          "text": "舆论需要理性引导。",
+          "translation_vi": "Dư luận cần định hướng lý tính."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk5-media-02-v07",
+      "term": "忽略",
+      "meaning_vi": "bỏ qua, xem nhẹ",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "hūlüè",
+        "tone_pattern": "1-4",
+        "notes": "Chú ý nguyên âm ü ở 略."
+      },
+      "examples": [
+        {
+          "text": "不要忽略关键细节。",
+          "translation_vi": "Đừng bỏ qua chi tiết then chốt."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk5-media-02-v08",
+      "term": "理性",
+      "meaning_vi": "lý tính, tỉnh táo",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "lǐxìng",
+        "tone_pattern": "3-4",
+        "notes": "Hán-Việt: lý tính."
+      },
+      "examples": [
+        {
+          "text": "保持理性的判断。",
+          "translation_vi": "Giữ phán đoán lý tính."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk5-media-02-v09",
+      "term": "争议",
+      "meaning_vi": "tranh cãi",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "zhēngyì",
+        "tone_pattern": "1-4",
+        "notes": "Hán-Việt: tranh nghị."
+      },
+      "examples": [
+        {
+          "text": "该话题引发了争议。",
+          "translation_vi": "Chủ đề này gây ra tranh cãi."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk5-media-02-v10",
+      "term": "值得",
+      "meaning_vi": "đáng (làm gì)",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "zhídé",
+        "tone_pattern": "2-2",
+        "notes": "Rất thông dụng trong HSK 5."
+      },
+      "examples": [
+        {
+          "text": "这篇文章值得一读。",
+          "translation_vi": "Bài viết này rất đáng đọc."
+        }
+      ],
+      "review_status": "approved"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 10
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "zh-hsk5-media-02-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của '媒体'",
+            "options": [
+              {
+                "id": "a",
+                "label": "truyền thông"
+              },
+              {
+                "id": "b",
+                "label": "lan truyền, phát tán"
+              },
+              {
+                "id": "c",
+                "label": "quan điểm"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'媒体' nghĩa là 'truyền thông'.",
+            "vocabulary_ids": [
+              "zh-hsk5-media-02-v01"
+            ]
+          },
+          {
+            "question_id": "zh-hsk5-media-02-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "传播"
+              },
+              {
+                "id": "p2",
+                "label": "观点"
+              },
+              {
+                "id": "p3",
+                "label": "客观"
+              }
+            ],
+            "correct_answer": {
+              "传播": "lan truyền, phát tán",
+              "观点": "quan điểm",
+              "客观": "khách quan"
+            },
+            "explanation_vi": "Ôn kỹ từ vựng và nghĩa ngữ cảnh của nhóm từ trọng tâm.",
+            "vocabulary_ids": [
+              "zh-hsk5-media-02-v02",
+              "zh-hsk5-media-02-v03",
+              "zh-hsk5-media-02-v04"
+            ]
+          },
+          {
+            "question_id": "zh-hsk5-media-02-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'truyền thông': ___",
+            "correct_answer": "媒体",
+            "explanation_vi": "Đáp án đúng: '媒体'.",
+            "vocabulary_ids": [
+              "zh-hsk5-media-02-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Lưu ý",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Diễn đạt tính đáng giá 值得……",
+            "pattern": "这个观点值得我们深入思考。",
+            "note_vi": "Đặt trước động từ 2 âm tiết để nhấn mạnh giá trị."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại thực tế: Media & Opinions",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "如今网络信息真假难辨，你怎么看？",
+            "pronunciation": "Rújīn wǎngluò xìnxī zhēnjiǎ nánbiàn, nǐ zěnme kàn?",
+            "translation_vi": "Hiện nay tin trên mạng thật giả khó phân, bạn nghĩ sao?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "我觉得转发前必须核实来源，保持客观和理性。",
+            "pronunciation": "Wǒ juéde zhuǎnfā qián bìxū héshí láiyuán, bǎochí kèguān hé lǐxìng.",
+            "translation_vi": "Tôi thấy trước khi chia sẻ phải kiểm chứng nguồn, giữ khách quan và lý tính."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "有些媒体为了流量忽略了事实。",
+            "pronunciation": "Yǒuxiē méitǐ wèile liúliàng hūlüè le shìshí.",
+            "translation_vi": "Một số kênh truyền thông vì lượt xem mà bỏ qua sự thật."
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "确实如此，这个问题非常值得反思。",
+            "pronunciation": "Quèshí rúcǐ, zhège wèntí fēicháng zhídé fǎnsī.",
+            "translation_vi": "Đúng vậy, vấn đề này rất đáng để suy ngẫm."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "published",
+  "published_at": "2026-12-27T09:28:50.899198+00:00",
+  "source": [
+    {
+      "name": "Polyglot Voice Studio ZH expansion pack (confirmed published)",
+      "license": "internal-reviewed",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

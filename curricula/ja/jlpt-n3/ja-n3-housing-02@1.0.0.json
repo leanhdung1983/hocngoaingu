@@ -39,7 +39,7 @@
           "translation_vi": "Tiền thuê nhà mỗi tháng 7 vạn yên."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n3-housing-02-v02",
@@ -57,7 +57,7 @@
           "translation_vi": "Tôi đã ký hợp đồng 2 năm."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n3-housing-02-v03",
@@ -75,7 +75,7 @@
           "translation_vi": "Tháng sau tôi dự định chuyển nhà."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n3-housing-02-v04",
@@ -93,7 +93,7 @@
           "translation_vi": "Máy giặt bị hỏng mất rồi."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n3-housing-02-v05",
@@ -111,7 +111,7 @@
           "translation_vi": "Xin hãy sửa chữa sớm giúp tôi."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n3-housing-02-v06",
@@ -129,7 +129,7 @@
           "translation_vi": "Hàng xóm xung quanh rất tốt bụng."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n3-housing-02-v07",
@@ -147,7 +147,7 @@
           "translation_vi": "Tôi bận tâm tiếng ồn lúc khuya."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n3-housing-02-v08",
@@ -165,7 +165,7 @@
           "translation_vi": "Tôi đã liên hệ công ty quản lý."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n3-housing-02-v09",
@@ -183,7 +183,7 @@
           "translation_vi": "Trang thiết bị trong phòng còn mới."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n3-housing-02-v10",
@@ -201,7 +201,7 @@
           "translation_vi": "Đừng quên phân loại rác nhé."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -375,12 +375,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Polyglot Voice Studio Japanese expansion pack (JLPT reference — not official exam list)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T09:28:51.405106+00:00"
 }

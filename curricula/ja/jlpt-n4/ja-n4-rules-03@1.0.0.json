@@ -39,7 +39,7 @@
           "translation_vi": "Xin phép chụp ảnh."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-rules-03-v02",
@@ -57,7 +57,7 @@
           "translation_vi": "Ở đây cấm đỗ xe."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-rules-03-v03",
@@ -75,7 +75,7 @@
           "translation_vi": "Trong tòa nhà cấm chụp ảnh."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-rules-03-v04",
@@ -93,7 +93,7 @@
           "translation_vi": "Ở thư viện xin giữ yên tĩnh."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-rules-03-v05",
@@ -111,7 +111,7 @@
           "translation_vi": "Phải tuân thủ quy định."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-rules-03-v06",
@@ -129,7 +129,7 @@
           "translation_vi": "Không được hút thuốc ở đây."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-rules-03-v07",
@@ -147,7 +147,7 @@
           "translation_vi": "Không thể đỗ xe trước nhà ga."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-rules-03-v08",
@@ -165,7 +165,7 @@
           "translation_vi": "Vui lòng cởi giày rồi bước vào."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-rules-03-v09",
@@ -183,7 +183,7 @@
           "translation_vi": "Cởi giày ở lối vào nhà."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-rules-03-v10",
@@ -201,7 +201,7 @@
           "translation_vi": "Cần có thẻ sinh viên."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -375,12 +375,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Polyglot Voice Studio Japanese expansion pack (JLPT reference — not official exam list)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T09:28:51.406933+00:00"
 }

@@ -1,0 +1,387 @@
+{
+  "lesson_id": "zh-pre-hsk1-numbers-02",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "zh",
+  "locale": "zh-CN",
+  "framework": "HSK",
+  "framework_version": "3.0",
+  "level": "Pre-HSK1",
+  "is_internal_level": true,
+  "topic": "Numbers, Age & Money",
+  "title": "Nhập môn: Số đếm, tuổi tác và tiền tệ (数字与钱)",
+  "estimated_minutes": 18,
+  "can_do": [
+    "Đếm số từ 1–10 và hỏi/nói giá tiền bằng 块.",
+    "Hỏi tuổi tác lịch sự."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "zh-pre-hsk1-numbers-02-v01",
+      "term": "一",
+      "meaning_vi": "số một",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "yī",
+        "tone_pattern": "1",
+        "notes": "Biến điệu trước thanh 4 → yí."
+      },
+      "examples": [
+        {
+          "text": "我有一个苹果。",
+          "translation_vi": "Tôi có một quả táo."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-pre-hsk1-numbers-02-v02",
+      "term": "二",
+      "meaning_vi": "số hai (đếm)",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "èr",
+        "tone_pattern": "4",
+        "notes": "Trước lượng từ dùng 两 (liǎng)."
+      },
+      "examples": [
+        {
+          "text": "二加二等于四。",
+          "translation_vi": "2 cộng 2 bằng 4."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-pre-hsk1-numbers-02-v03",
+      "term": "三",
+      "meaning_vi": "số ba",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "sān",
+        "tone_pattern": "1",
+        "notes": "Thanh 1 cao đều."
+      },
+      "examples": [
+        {
+          "text": "三点见。",
+          "translation_vi": "Hẹn gặp lúc 3 giờ."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-pre-hsk1-numbers-02-v04",
+      "term": "四",
+      "meaning_vi": "số bốn",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "sì",
+        "tone_pattern": "4",
+        "notes": "Âm s đầu lưỡi."
+      },
+      "examples": [
+        {
+          "text": "四块钱。",
+          "translation_vi": "4 tệ."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-pre-hsk1-numbers-02-v05",
+      "term": "五",
+      "meaning_vi": "số năm",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "wǔ",
+        "tone_pattern": "3",
+        "notes": "Thanh 3 trầm xuống rồi lên nhẹ."
+      },
+      "examples": [
+        {
+          "text": "五个人。",
+          "translation_vi": "5 người."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-pre-hsk1-numbers-02-v06",
+      "term": "十",
+      "meaning_vi": "số mười",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "shí",
+        "tone_pattern": "2",
+        "notes": "Âm sh uốn lưỡi."
+      },
+      "examples": [
+        {
+          "text": "十点睡觉。",
+          "translation_vi": "10 giờ đi ngủ."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-pre-hsk1-numbers-02-v07",
+      "term": "百",
+      "meaning_vi": "trăm",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "bǎi",
+        "tone_pattern": "3",
+        "notes": "Thanh 3."
+      },
+      "examples": [
+        {
+          "text": "一百块钱。",
+          "translation_vi": "100 tệ."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-pre-hsk1-numbers-02-v08",
+      "term": "块",
+      "meaning_vi": "đồng/tệ (khẩu ngữ)",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "kuài",
+        "tone_pattern": "4",
+        "notes": "Dùng khi nói hàng ngày thay 元."
+      },
+      "examples": [
+        {
+          "text": "这个十块。",
+          "translation_vi": "Cái này 10 tệ."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-pre-hsk1-numbers-02-v09",
+      "term": "岁",
+      "meaning_vi": "tuổi",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "suì",
+        "tone_pattern": "4",
+        "notes": "Âm s không uốn lưỡi."
+      },
+      "examples": [
+        {
+          "text": "我二十岁。",
+          "translation_vi": "Tôi 20 tuổi."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-pre-hsk1-numbers-02-v10",
+      "term": "几",
+      "meaning_vi": "mấy (hỏi số ít)",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "jǐ",
+        "tone_pattern": "3",
+        "notes": "Thường dùng khi đáp án < 10."
+      },
+      "examples": [
+        {
+          "text": "你今年几岁？",
+          "translation_vi": "Năm nay bạn mấy tuổi?"
+        }
+      ],
+      "review_status": "approved"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 10
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "zh-pre-hsk1-numbers-02-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của '一'",
+            "options": [
+              {
+                "id": "a",
+                "label": "số một"
+              },
+              {
+                "id": "b",
+                "label": "số hai (đếm)"
+              },
+              {
+                "id": "c",
+                "label": "số ba"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'一' nghĩa là 'số một'.",
+            "vocabulary_ids": [
+              "zh-pre-hsk1-numbers-02-v01"
+            ]
+          },
+          {
+            "question_id": "zh-pre-hsk1-numbers-02-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "二"
+              },
+              {
+                "id": "p2",
+                "label": "三"
+              },
+              {
+                "id": "p3",
+                "label": "四"
+              }
+            ],
+            "correct_answer": {
+              "二": "số hai (đếm)",
+              "三": "số ba",
+              "四": "số bốn"
+            },
+            "explanation_vi": "Ôn kỹ từ vựng và nghĩa ngữ cảnh của nhóm từ trọng tâm.",
+            "vocabulary_ids": [
+              "zh-pre-hsk1-numbers-02-v02",
+              "zh-pre-hsk1-numbers-02-v03",
+              "zh-pre-hsk1-numbers-02-v04"
+            ]
+          },
+          {
+            "question_id": "zh-pre-hsk1-numbers-02-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'số một': ___",
+            "correct_answer": "一",
+            "explanation_vi": "Đáp án đúng: '一'.",
+            "vocabulary_ids": [
+              "zh-pre-hsk1-numbers-02-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Lưu ý",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Biến điệu của 一 và 不",
+            "pattern": "一块 (yí kuài) / 不贵 (bú guì)",
+            "note_vi": "一 và 不 đổi sang thanh 2 (yí / bú) khi đứng trước thanh 4."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại thực tế: Numbers, Age & Money",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "你好！你今年几岁？",
+            "pronunciation": "Nǐ hǎo! Nǐ jīnnián jǐ suì?",
+            "translation_vi": "Chào bạn! Năm nay bạn mấy tuổi?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "我二十岁。请问这个多少钱？",
+            "pronunciation": "Wǒ èrshí suì. Qǐngwèn zhège duōshao qián?",
+            "translation_vi": "Tôi 20 tuổi. Xin hỏi cái này bao nhiêu tiền?"
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "十块钱，不贵。",
+            "pronunciation": "Shí kuài qián, bú guì.",
+            "translation_vi": "10 tệ, không đắt đâu."
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "好的，我要两个。",
+            "pronunciation": "Hǎo de, wǒ yào liǎng gè.",
+            "translation_vi": "Vâng, cho tôi 2 cái."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "published",
+  "published_at": "2026-12-27T09:28:50.896905+00:00",
+  "source": [
+    {
+      "name": "Polyglot Voice Studio ZH expansion pack (confirmed published)",
+      "license": "internal-reviewed",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

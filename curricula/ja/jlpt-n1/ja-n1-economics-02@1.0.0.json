@@ -39,7 +39,7 @@
           "translation_vi": "Triển vọng kinh tế còn thiếu rõ ràng."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n1-economics-02-v02",
@@ -57,7 +57,7 @@
           "translation_vi": "Ngân hàng trung ương đã nâng lãi suất."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n1-economics-02-v03",
@@ -75,7 +75,7 @@
           "translation_vi": "Chú ý biến động tỷ giá."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n1-economics-02-v04",
@@ -93,7 +93,7 @@
           "translation_vi": "Giá năng lượng tăng vọt khiến vật giá leo thang."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n1-economics-02-v05",
@@ -111,7 +111,7 @@
           "translation_vi": "Kiềm chế rủi ro biến động thị trường."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n1-economics-02-v06",
@@ -129,7 +129,7 @@
           "translation_vi": "Tìm chiến lược thoát khỏi nới lỏng tiền tệ."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n1-economics-02-v07",
@@ -147,7 +147,7 @@
           "translation_vi": "Chính sách kiềm chế lạm phát."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n1-economics-02-v08",
@@ -165,7 +165,7 @@
           "translation_vi": "Mảng quốc tế đang nâng đỡ lợi nhuận."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n1-economics-02-v09",
@@ -183,7 +183,7 @@
           "translation_vi": "Triển vọng vẫn chưa rõ ràng."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n1-economics-02-v10",
@@ -201,7 +201,7 @@
           "translation_vi": "Quan ngại về kinh tế chậm lại tăng lên."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -375,12 +375,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Polyglot Voice Studio Japanese expansion pack (JLPT reference — not official exam list)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T09:28:51.401837+00:00"
 }

@@ -39,7 +39,7 @@
           "translation_vi": "Chúng tôi đã đàm phán nhiều lần về điều kiện."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n2-negotiation-02-v02",
@@ -57,7 +57,7 @@
           "translation_vi": "Tôi sẽ xem xét điều kiện được đưa ra."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n2-negotiation-02-v03",
@@ -75,7 +75,7 @@
           "translation_vi": "Triển khai trong phạm vi ngân sách."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n2-negotiation-02-v04",
@@ -93,7 +93,7 @@
           "translation_vi": "Có thể đẩy sớm hạn giao hàng 1 tuần được không?"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n2-negotiation-02-v05",
@@ -111,7 +111,7 @@
           "translation_vi": "Hai bên đã đạt được thỏa thuận."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n2-negotiation-02-v06",
@@ -129,7 +129,7 @@
           "translation_vi": "Hai bên cùng nhượng bộ một chút nhé."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n2-negotiation-02-v07",
@@ -147,7 +147,7 @@
           "translation_vi": "Đã ký kết hợp đồng chính thức."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n2-negotiation-02-v08",
@@ -165,7 +165,7 @@
           "translation_vi": "Quyết định tỷ lệ chia sẻ chi phí."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n2-negotiation-02-v09",
@@ -183,7 +183,7 @@
           "translation_vi": "Rà soát lại nội dung báo giá."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n2-negotiation-02-v10",
@@ -201,7 +201,7 @@
           "translation_vi": "Tôi xin gửi bản sửa đổi qua email."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -375,12 +375,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Polyglot Voice Studio Japanese expansion pack (JLPT reference — not official exam list)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T09:28:51.403508+00:00"
 }

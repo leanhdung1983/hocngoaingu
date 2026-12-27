@@ -39,7 +39,7 @@
           "translation_vi": "Đã trở thành trải nghiệm tốt."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-experience-04-v02",
@@ -57,7 +57,7 @@
           "translation_vi": "Chuyến đi Nhật là kỷ niệm đẹp."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-experience-04-v03",
@@ -75,7 +75,7 @@
           "translation_vi": "Bạn đã từng leo núi chưa?"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-experience-04-v04",
@@ -93,7 +93,7 @@
           "translation_vi": "Tôi đã bơi ở biển."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-experience-04-v05",
@@ -111,7 +111,7 @@
           "translation_vi": "Tôi từng đi tàu Shinkansen."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-experience-04-v06",
@@ -129,7 +129,7 @@
           "translation_vi": "Lúc đầu hơi sợ một chút."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-experience-04-v07",
@@ -147,7 +147,7 @@
           "translation_vi": "Tôi đã rất bất ngờ."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-experience-04-v08",
@@ -165,7 +165,7 @@
           "translation_vi": "Tôi đã quen với cuộc sống ở Nhật."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-experience-04-v09",
@@ -183,7 +183,7 @@
           "translation_vi": "Phong cảnh thật tuyệt vời."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-experience-04-v10",
@@ -201,7 +201,7 @@
           "translation_vi": "Hãy cho tôi nghe cảm nhận của bạn."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -375,12 +375,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Polyglot Voice Studio Japanese expansion pack (JLPT reference — not official exam list)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T09:28:51.406434+00:00"
 }

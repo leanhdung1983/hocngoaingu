@@ -39,7 +39,7 @@
           "translation_vi": "Sáng nào tôi cũng dậy lúc 6 giờ."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n5-daily-03-v02",
@@ -57,7 +57,7 @@
           "translation_vi": "Tôi đi ngủ lúc 11 giờ."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n5-daily-03-v03",
@@ -75,7 +75,7 @@
           "translation_vi": "Tôi ăn bữa sáng."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n5-daily-03-v04",
@@ -93,7 +93,7 @@
           "translation_vi": "Tôi ăn bánh mì và trứng."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n5-daily-03-v05",
@@ -111,7 +111,7 @@
           "translation_vi": "Tôi uống cà phê mỗi ngày."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n5-daily-03-v06",
@@ -129,7 +129,7 @@
           "translation_vi": "Tôi đi công ty bằng tàu điện."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n5-daily-03-v07",
@@ -147,7 +147,7 @@
           "translation_vi": "Tôi về nhà lúc 6 giờ."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n5-daily-03-v08",
@@ -165,7 +165,7 @@
           "translation_vi": "Buổi tối tôi học tiếng Nhật."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n5-daily-03-v09",
@@ -183,7 +183,7 @@
           "translation_vi": "Tôi tập thể dục mỗi ngày."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n5-daily-03-v10",
@@ -201,7 +201,7 @@
           "translation_vi": "Buổi tối tôi tắm vòi sen."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -375,12 +375,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Polyglot Voice Studio Japanese expansion pack (JLPT reference — not official exam list)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T09:28:51.408736+00:00"
 }

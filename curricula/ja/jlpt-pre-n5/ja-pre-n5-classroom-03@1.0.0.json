@@ -39,7 +39,7 @@
           "translation_vi": "Thưa thầy/cô, em có câu hỏi ạ."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-pre-n5-classroom-03-v02",
@@ -57,7 +57,7 @@
           "translation_vi": "Tôi là học sinh."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-pre-n5-classroom-03-v03",
@@ -75,7 +75,7 @@
           "translation_vi": "Phòng học ở tầng 2."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-pre-n5-classroom-03-v04",
@@ -93,7 +93,7 @@
           "translation_vi": "Hãy nghe kỹ nhé."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-pre-n5-classroom-03-v05",
@@ -111,7 +111,7 @@
           "translation_vi": "Hãy nhìn vào đây."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-pre-n5-classroom-03-v06",
@@ -129,7 +129,7 @@
           "translation_vi": "Hãy đọc câu tiếp theo."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-pre-n5-classroom-03-v07",
@@ -147,7 +147,7 @@
           "translation_vi": "Hãy viết vào vở."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-pre-n5-classroom-03-v08",
@@ -165,7 +165,7 @@
           "translation_vi": "Xin hãy nói lại lần nữa ạ."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-pre-n5-classroom-03-v09",
@@ -183,7 +183,7 @@
           "translation_vi": "Vâng, tôi hiểu rồi."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-pre-n5-classroom-03-v10",
@@ -201,7 +201,7 @@
           "translation_vi": "Các bạn có câu hỏi không?"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -375,12 +375,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Polyglot Voice Studio Japanese expansion pack (JLPT reference — not official exam list)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T09:28:51.411670+00:00"
 }

@@ -1,0 +1,387 @@
+{
+  "lesson_id": "zh-hsk2-shopping-02",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "zh",
+  "locale": "zh-CN",
+  "framework": "HSK",
+  "framework_version": "3.0",
+  "level": "HSK2",
+  "is_internal_level": false,
+  "topic": "Shopping & Colors",
+  "title": "Mua sắm, màu sắc và mặc cả nhẹ (买东西与颜色)",
+  "estimated_minutes": 20,
+  "can_do": [
+    "Hỏi cỡ, màu sắc và giá cả khi mua quần áo.",
+    "Nói đắt/rẻ và thanh toán bằng tiếng Trung."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "zh-hsk2-shopping-02-v01",
+      "term": "衣服",
+      "meaning_vi": "quần áo",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "yīfu",
+        "tone_pattern": "1-0",
+        "notes": "Âm sau đọc thanh nhẹ."
+      },
+      "examples": [
+        {
+          "text": "我想买一件新衣服。",
+          "translation_vi": "Tôi muốn mua một chiếc áo mới."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-shopping-02-v02",
+      "term": "颜色",
+      "meaning_vi": "màu sắc",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "yánsè",
+        "tone_pattern": "2-4",
+        "notes": "Hán-Việt: nhan sắc."
+      },
+      "examples": [
+        {
+          "text": "你喜欢什么颜色？",
+          "translation_vi": "Bạn thích màu gì?"
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-shopping-02-v03",
+      "term": "白色",
+      "meaning_vi": "màu trắng",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "báisè",
+        "tone_pattern": "2-4",
+        "notes": "Thanh 2 + 4."
+      },
+      "examples": [
+        {
+          "text": "这件白色的不错。",
+          "translation_vi": "Chiếc màu trắng này được đấy."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-shopping-02-v04",
+      "term": "黑色",
+      "meaning_vi": "màu đen",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "hēisè",
+        "tone_pattern": "1-4",
+        "notes": "Thanh 1 + 4."
+      },
+      "examples": [
+        {
+          "text": "有黑色的吗？",
+          "translation_vi": "Có màu đen không?"
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-shopping-02-v05",
+      "term": "红色",
+      "meaning_vi": "màu đỏ",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "hóngsè",
+        "tone_pattern": "2-4",
+        "notes": "Màu may mắn trong văn hóa Hoa."
+      },
+      "examples": [
+        {
+          "text": "红色很漂亮。",
+          "translation_vi": "Màu đỏ rất đẹp."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-shopping-02-v06",
+      "term": "便宜",
+      "meaning_vi": "rẻ",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "piányi",
+        "tone_pattern": "2-0",
+        "notes": "Tránh bẫy Hán-Việt: 便宜 là rẻ, không phải tiện nghi."
+      },
+      "examples": [
+        {
+          "text": "这个商店很便宜。",
+          "translation_vi": "Cửa hàng này rất rẻ."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-shopping-02-v07",
+      "term": "贵",
+      "meaning_vi": "đắt",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "guì",
+        "tone_pattern": "4",
+        "notes": "Thanh 4."
+      },
+      "examples": [
+        {
+          "text": "那件有点儿贵。",
+          "translation_vi": "Chiếc kia hơi đắt."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-shopping-02-v08",
+      "term": "试",
+      "meaning_vi": "thử (đồ)",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "shì",
+        "tone_pattern": "4",
+        "notes": "Lặp động từ: 试试."
+      },
+      "examples": [
+        {
+          "text": "我可以试试吗？",
+          "translation_vi": "Tôi thử một chút được không?"
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-shopping-02-v09",
+      "term": "件",
+      "meaning_vi": "lượng từ áo/việc",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "jiàn",
+        "tone_pattern": "4",
+        "notes": "Thanh 4."
+      },
+      "examples": [
+        {
+          "text": "一件衣服。",
+          "translation_vi": "Một chiếc áo."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-shopping-02-v10",
+      "term": "找钱",
+      "meaning_vi": "trả lại tiền thừa",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "zhǎoqián",
+        "tone_pattern": "3-2",
+        "notes": "Âm zh uốn lưỡi."
+      },
+      "examples": [
+        {
+          "text": "请给我找钱。",
+          "translation_vi": "Làm ơn thối tiền lại cho tôi."
+        }
+      ],
+      "review_status": "approved"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 10
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "zh-hsk2-shopping-02-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của '衣服'",
+            "options": [
+              {
+                "id": "a",
+                "label": "quần áo"
+              },
+              {
+                "id": "b",
+                "label": "màu sắc"
+              },
+              {
+                "id": "c",
+                "label": "màu trắng"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'衣服' nghĩa là 'quần áo'.",
+            "vocabulary_ids": [
+              "zh-hsk2-shopping-02-v01"
+            ]
+          },
+          {
+            "question_id": "zh-hsk2-shopping-02-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "颜色"
+              },
+              {
+                "id": "p2",
+                "label": "白色"
+              },
+              {
+                "id": "p3",
+                "label": "黑色"
+              }
+            ],
+            "correct_answer": {
+              "颜色": "màu sắc",
+              "白色": "màu trắng",
+              "黑色": "màu đen"
+            },
+            "explanation_vi": "Ôn kỹ từ vựng và nghĩa ngữ cảnh của nhóm từ trọng tâm.",
+            "vocabulary_ids": [
+              "zh-hsk2-shopping-02-v02",
+              "zh-hsk2-shopping-02-v03",
+              "zh-hsk2-shopping-02-v04"
+            ]
+          },
+          {
+            "question_id": "zh-hsk2-shopping-02-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'quần áo': ___",
+            "correct_answer": "衣服",
+            "explanation_vi": "Đáp án đúng: '衣服'.",
+            "vocabulary_ids": [
+              "zh-hsk2-shopping-02-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Lưu ý",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Câu đánh giá mức độ 太……了",
+            "pattern": "这件衣服太贵了，便宜一点儿吧。",
+            "note_vi": "Dùng 一点儿 sau tính từ để diễn đạt giảm nhẹ."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại thực tế: Shopping & Colors",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "这件红色衣服可以试试吗？",
+            "pronunciation": "Zhè jiàn hóngsè yīfu kěyǐ shìshi ma?",
+            "translation_vi": "Tôi thử chiếc áo đỏ này được không?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "可以。还有白色和黑色的。",
+            "pronunciation": "Kěyǐ. Hái yǒu báisè hé hēisè de.",
+            "translation_vi": "Được chứ. Còn có màu trắng và đen nữa."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "多少钱？太贵了，能便宜一点儿吗？",
+            "pronunciation": "Duōshao qián? Tài guì le, néng piányi yìdiǎnr ma?",
+            "translation_vi": "Bao nhiêu tiền? Đắt quá, bớt chút được không?"
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "给你九十块吧。",
+            "pronunciation": "Gěi nǐ jiǔshí kuài ba.",
+            "translation_vi": "Tính bạn 90 tệ nhé."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "published",
+  "published_at": "2026-12-27T09:28:50.898069+00:00",
+  "source": [
+    {
+      "name": "Polyglot Voice Studio ZH expansion pack (confirmed published)",
+      "license": "internal-reviewed",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

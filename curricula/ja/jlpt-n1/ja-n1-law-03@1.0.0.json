@@ -39,7 +39,7 @@
           "translation_vi": "Triển khai triệt để tuân thủ pháp luật."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n1-law-03-v02",
@@ -57,7 +57,7 @@
           "translation_vi": "Có nghĩa vụ tuân thủ quy định."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n1-law-03-v03",
@@ -75,7 +75,7 @@
           "translation_vi": "Nghĩa vụ thực hiện trách nhiệm giải trình."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n1-law-03-v04",
@@ -93,7 +93,7 @@
           "translation_vi": "Đã xác nhận có vi phạm điều khoản."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n1-law-03-v05",
@@ -111,7 +111,7 @@
           "translation_vi": "Là đối tượng bị xử phạt nghiêm khắc."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n1-law-03-v06",
@@ -129,7 +129,7 @@
           "translation_vi": "Cho rằng phán đoán đó là thỏa đáng."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n1-law-03-v07",
@@ -147,7 +147,7 @@
           "translation_vi": "Chế độ mới áp dụng từ kỳ sau."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n1-law-03-v08",
@@ -165,7 +165,7 @@
           "translation_vi": "Miễn phí trong điều kiện nhất định."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n1-law-03-v09",
@@ -183,7 +183,7 @@
           "translation_vi": "Yêu cầu khắc phục các điểm sai sót."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n1-law-03-v10",
@@ -201,7 +201,7 @@
           "translation_vi": "Nâng cao tính minh bạch khi ra quyết định."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -375,12 +375,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Polyglot Voice Studio Japanese expansion pack (JLPT reference — not official exam list)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T09:28:51.402137+00:00"
 }

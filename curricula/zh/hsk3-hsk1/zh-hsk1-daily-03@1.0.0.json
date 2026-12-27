@@ -1,0 +1,387 @@
+{
+  "lesson_id": "zh-hsk1-daily-03",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "zh",
+  "locale": "zh-CN",
+  "framework": "HSK",
+  "framework_version": "3.0",
+  "level": "HSK1",
+  "is_internal_level": false,
+  "topic": "Daily Routine & Time",
+  "title": "Sinh hoạt hằng ngày và thời gian (每天的生活)",
+  "estimated_minutes": 20,
+  "can_do": [
+    "Kể lịch trình sáng–trưa–tối với mốc giờ cơ bản.",
+    "Dùng đúng trật tự Chủ ngữ + Thời gian + Động từ."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "zh-hsk1-daily-03-v01",
+      "term": "起床",
+      "meaning_vi": "thức dậy",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "qǐchuáng",
+        "tone_pattern": "3-2",
+        "notes": "Âm q và ch đều bật hơi."
+      },
+      "examples": [
+        {
+          "text": "我每天六点半起床。",
+          "translation_vi": "Mỗi ngày tôi dậy lúc 6 giờ rưỡi."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-daily-03-v02",
+      "term": "睡觉",
+      "meaning_vi": "đi ngủ",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "shuìjiào",
+        "tone_pattern": "4-4",
+        "notes": "Chữ 觉 đọc là jiào (ngủ)."
+      },
+      "examples": [
+        {
+          "text": "晚上十一点睡觉。",
+          "translation_vi": "11 giờ tối đi ngủ."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-daily-03-v03",
+      "term": "早饭",
+      "meaning_vi": "bữa sáng",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "zǎofàn",
+        "tone_pattern": "3-4",
+        "notes": "Hán-Việt: tảo phạn."
+      },
+      "examples": [
+        {
+          "text": "你吃早饭了吗？",
+          "translation_vi": "Bạn ăn sáng chưa?"
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-daily-03-v04",
+      "term": "午饭",
+      "meaning_vi": "bữa trưa",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "wǔfàn",
+        "tone_pattern": "3-4",
+        "notes": "Thanh 3 + thanh 4."
+      },
+      "examples": [
+        {
+          "text": "十二点吃午饭。",
+          "translation_vi": "12 giờ ăn trưa."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-daily-03-v05",
+      "term": "晚饭",
+      "meaning_vi": "bữa tối",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "wǎnfàn",
+        "tone_pattern": "3-4",
+        "notes": "Hán-Việt: vãn phạn."
+      },
+      "examples": [
+        {
+          "text": "我回家做晚饭。",
+          "translation_vi": "Tôi về nhà nấu bữa tối."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-daily-03-v06",
+      "term": "点",
+      "meaning_vi": "giờ (đúng)",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "diǎn",
+        "tone_pattern": "3",
+        "notes": "Dùng chỉ giờ trên đồng hồ."
+      },
+      "examples": [
+        {
+          "text": "现在八点。",
+          "translation_vi": "Bây giờ 8 giờ."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-daily-03-v07",
+      "term": "分",
+      "meaning_vi": "phút",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "fēn",
+        "tone_pattern": "1",
+        "notes": "Thanh 1."
+      },
+      "examples": [
+        {
+          "text": "九点二十分。",
+          "translation_vi": "9 giờ 20 phút."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-daily-03-v08",
+      "term": "半",
+      "meaning_vi": "rưỡi (30 phút)",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "bàn",
+        "tone_pattern": "4",
+        "notes": "Thanh 4 dứt khoát."
+      },
+      "examples": [
+        {
+          "text": "七点半上课。",
+          "translation_vi": "7 giờ rưỡi vào học."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-daily-03-v09",
+      "term": "回家",
+      "meaning_vi": "về nhà",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "huíjiā",
+        "tone_pattern": "2-1",
+        "notes": "Động từ ly hợp cơ bản."
+      },
+      "examples": [
+        {
+          "text": "我六点回家。",
+          "translation_vi": "Tôi về nhà lúc 6 giờ."
+        }
+      ],
+      "review_status": "approved"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-daily-03-v10",
+      "term": "看书",
+      "meaning_vi": "đọc sách",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "kànshū",
+        "tone_pattern": "4-1",
+        "notes": "Âm k bật hơi."
+      },
+      "examples": [
+        {
+          "text": "我喜欢晚上看书。",
+          "translation_vi": "Tôi thích đọc sách buổi tối."
+        }
+      ],
+      "review_status": "approved"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 10
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "zh-hsk1-daily-03-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của '起床'",
+            "options": [
+              {
+                "id": "a",
+                "label": "thức dậy"
+              },
+              {
+                "id": "b",
+                "label": "đi ngủ"
+              },
+              {
+                "id": "c",
+                "label": "bữa sáng"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'起床' nghĩa là 'thức dậy'.",
+            "vocabulary_ids": [
+              "zh-hsk1-daily-03-v01"
+            ]
+          },
+          {
+            "question_id": "zh-hsk1-daily-03-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "睡觉"
+              },
+              {
+                "id": "p2",
+                "label": "早饭"
+              },
+              {
+                "id": "p3",
+                "label": "午饭"
+              }
+            ],
+            "correct_answer": {
+              "睡觉": "đi ngủ",
+              "早饭": "bữa sáng",
+              "午饭": "bữa trưa"
+            },
+            "explanation_vi": "Ôn kỹ từ vựng và nghĩa ngữ cảnh của nhóm từ trọng tâm.",
+            "vocabulary_ids": [
+              "zh-hsk1-daily-03-v02",
+              "zh-hsk1-daily-03-v03",
+              "zh-hsk1-daily-03-v04"
+            ]
+          },
+          {
+            "question_id": "zh-hsk1-daily-03-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'thức dậy': ___",
+            "correct_answer": "起床",
+            "explanation_vi": "Đáp án đúng: '起床'.",
+            "vocabulary_ids": [
+              "zh-hsk1-daily-03-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Lưu ý",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Vị trí từ chỉ thời gian",
+            "pattern": "我每天七点起床。",
+            "note_vi": "Thời gian luôn đứng ngay trước động từ (trước hoặc sau chủ ngữ)."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại thực tế: Daily Routine & Time",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "你每天几点起床？",
+            "pronunciation": "Nǐ měitiān jǐ diǎn qǐchuáng?",
+            "translation_vi": "Mỗi ngày bạn dậy lúc mấy giờ?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "我六点半起床，七点吃早饭。",
+            "pronunciation": "Wǒ liù diǎn bàn qǐchuáng, qī diǎn chī zǎofàn.",
+            "translation_vi": "Tôi dậy lúc 6h30, 7h ăn sáng."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "你几点回家？",
+            "pronunciation": "Nǐ jǐ diǎn huíjiā?",
+            "translation_vi": "Mấy giờ bạn về nhà?"
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "晚上六点回家，看书以后十一点睡觉。",
+            "pronunciation": "Wǎnshang liù diǎn huíjiā, kànshū yǐhòu shíyī diǎn shuìjiào.",
+            "translation_vi": "6h tối về nhà, đọc sách xong 11h đi ngủ."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "published",
+  "published_at": "2026-12-27T09:28:50.897568+00:00",
+  "source": [
+    {
+      "name": "Polyglot Voice Studio ZH expansion pack (confirmed published)",
+      "license": "internal-reviewed",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

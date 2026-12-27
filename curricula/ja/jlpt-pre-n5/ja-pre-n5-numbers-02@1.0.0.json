@@ -39,7 +39,7 @@
           "translation_vi": "Tôi thích nhất."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-pre-n5-numbers-02-v02",
@@ -57,7 +57,7 @@
           "translation_vi": "Có 2 quả táo và 2 quả quýt."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-pre-n5-numbers-02-v03",
@@ -75,7 +75,7 @@
           "translation_vi": "Hãy gặp nhau lúc 3 giờ."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-pre-n5-numbers-02-v04",
@@ -93,7 +93,7 @@
           "translation_vi": "Nó ở tầng 4."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-pre-n5-numbers-02-v05",
@@ -111,7 +111,7 @@
           "translation_vi": "500 yên ạ."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-pre-n5-numbers-02-v06",
@@ -129,7 +129,7 @@
           "translation_vi": "Tôi đi cửa hàng 100 yên."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-pre-n5-numbers-02-v07",
@@ -147,7 +147,7 @@
           "translation_vi": "Cây bút này giá 1.000 yên."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-pre-n5-numbers-02-v08",
@@ -165,7 +165,7 @@
           "translation_vi": "2.000 yên ạ."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-pre-n5-numbers-02-v09",
@@ -183,7 +183,7 @@
           "translation_vi": "Tôi 20 tuổi (hoặc はたち)."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-pre-n5-numbers-02-v10",
@@ -201,7 +201,7 @@
           "translation_vi": "Cái này bao nhiêu tiền?"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -375,12 +375,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Polyglot Voice Studio Japanese expansion pack (JLPT reference — not official exam list)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T09:28:51.412634+00:00"
 }
