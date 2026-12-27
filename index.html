@@ -4,55 +4,93 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Polyglot Voice Studio — Anh (A1–C2) • Trung (HSK 1–6) • Nhật (N6–N1)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #f6f4ef;
-      --card: #ffffff;
-      --text: #1f2937;
-      --muted: #6b7280;
-      --border: #e5e0d5;
-      --primary: #0f766e;
-      --primary-soft: #e6f4f1;
-      --accent: #e11d48;
-      --amber: #d97706;
-      --amber-soft: #fef3c7;
-      --shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
-      --radius: 18px;
+      --font: "Be Vietnam Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --bg-base: #f4f7fe;
+      --card-bg: rgba(255, 255, 255, 0.88);
+      --card-solid: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: rgba(148, 163, 184, 0.22);
+      --shadow-sm: 0 4px 14px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 12px 32px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 20px 48px rgba(15, 23, 42, 0.12);
+      --radius: 22px;
+
+      /* Dynamic theme tokens (default: JA - Emerald, Indigo, Sakura Pink) */
+      --primary: #0d9488;
+      --primary-2: #ec4899;
+      --primary-soft: #ccfbf1;
+      --hero-grad: linear-gradient(125deg, #0f766e 0%, #6366f1 52%, #ec4899 100%);
+      --btn-grad: linear-gradient(135deg, #0d9488 0%, #2563eb 100%);
+      --mesh-1: rgba(236, 72, 153, 0.14);
+      --mesh-2: rgba(13, 148, 136, 0.14);
+      --mesh-3: rgba(99, 102, 241, 0.14);
     }
 
     body[data-lang="en"] {
-      --primary: #1d4ed8;
-      --primary-soft: #e0edff;
+      --primary: #2563eb;
+      --primary-2: #8b5cf6;
+      --primary-soft: #dbeafe;
+      --hero-grad: linear-gradient(125deg, #1d4ed8 0%, #06b6d4 52%, #7c3aed 100%);
+      --btn-grad: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+      --mesh-1: rgba(37, 99, 235, 0.15);
+      --mesh-2: rgba(6, 182, 212, 0.15);
+      --mesh-3: rgba(139, 92, 246, 0.14);
     }
+
     body[data-lang="zh"] {
-      --primary: #dc2626;
-      --primary-soft: #fee2e2;
+      --primary: #e11d48;
+      --primary-2: #f59e0b;
+      --primary-soft: #ffe4e6;
+      --hero-grad: linear-gradient(125deg, #be123c 0%, #ea580c 55%, #f59e0b 100%);
+      --btn-grad: linear-gradient(135deg, #e11d48 0%, #f97316 100%);
+      --mesh-1: rgba(244, 63, 94, 0.14);
+      --mesh-2: rgba(245, 158, 11, 0.15);
+      --mesh-3: rgba(249, 115, 22, 0.13);
     }
-    body[data-lang="ja"] {
-      --primary: #0f766e;
-      --primary-soft: #e6f4f1;
-    }
+
+    /* Tier accent colors */
+    .tier-1 { --t-bg: #e0f2fe; --t-text: #0369a1; --t-grad: linear-gradient(135deg, #0ea5e9, #38bdf8); }
+    .tier-2 { --t-bg: #dcfce7; --t-text: #15803d; --t-grad: linear-gradient(135deg, #10b981, #34d399); }
+    .tier-3 { --t-bg: #fef3c7; --t-text: #b45309; --t-grad: linear-gradient(135deg, #f59e0b, #fbbf24); }
+    .tier-4 { --t-bg: #f3e8ff; --t-text: #7e22ce; --t-grad: linear-gradient(135deg, #8b5cf6, #a855f7); }
+    .tier-5 { --t-bg: #ffe4e6; --t-text: #be123c; --t-grad: linear-gradient(135deg, #f43f5e, #ec4899); }
+    .tier-6 { --t-bg: #e0e7ff; --t-text: #3730a3; --t-grad: linear-gradient(135deg, #4f46e5, #7c3aed); }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      background: var(--bg);
+      font-family: var(--font);
+      background-color: var(--bg-base);
+      background-image:
+        radial-gradient(circle at 12% 10%, var(--mesh-1) 0%, transparent 38%),
+        radial-gradient(circle at 88% 18%, var(--mesh-2) 0%, transparent 40%),
+        radial-gradient(circle at 50% 90%, var(--mesh-3) 0%, transparent 45%);
+      background-attachment: fixed;
       color: var(--text);
       line-height: 1.55;
-      padding-bottom: 60px;
+      padding-bottom: 64px;
+      min-height: 100vh;
     }
 
+    /* Glassmorphic Vibrant Header */
     header {
-      background: linear-gradient(135deg, var(--primary), #1e293b);
+      background: var(--hero-grad);
       color: #fff;
       padding: 18px 24px;
       position: sticky;
       top: 0;
-      z-index: 40;
-      box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+      z-index: 50;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.16);
+      backdrop-filter: blur(12px);
     }
     .header-inner {
-      max-width: 1200px;
+      max-width: 1240px;
       margin: 0 auto;
       display: flex;
       flex-wrap: wrap;
@@ -60,231 +98,452 @@
       justify-content: space-between;
       gap: 14px;
     }
-    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand { display: flex; align-items: center; gap: 14px; }
     .brand-icon {
-      width: 44px; height: 44px; border-radius: 12px;
-      background: rgba(255,255,255,0.18);
-      display: grid; place-items: center; font-size: 22px;
+      width: 48px; height: 48px; border-radius: 16px;
+      background: rgba(255, 255, 255, 0.22);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      display: grid; place-items: center; font-size: 24px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
     }
-    .brand h1 { font-size: 1.22rem; font-weight: 800; letter-spacing: -0.02em; }
-    .brand p { font-size: 0.82rem; opacity: 0.92; }
+    .brand h1 { font-size: 1.25rem; font-weight: 900; letter-spacing: -0.02em; }
+    .brand p { font-size: 0.82rem; opacity: 0.92; font-weight: 500; }
 
-    .header-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    .header-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
     .lang-switcher {
-      display: inline-flex; background: rgba(255,255,255,0.16);
+      display: inline-flex;
+      background: rgba(15, 23, 42, 0.24);
+      border: 1px solid rgba(255, 255, 255, 0.22);
       padding: 4px; border-radius: 999px; gap: 4px;
     }
     .lang-btn {
-      border: none; background: transparent; color: #fff;
-      padding: 7px 14px; border-radius: 999px; font-size: 0.85rem;
-      font-weight: 700; cursor: pointer; transition: all 0.2s;
+      border: none; background: transparent; color: rgba(255,255,255,0.9);
+      padding: 8px 15px; border-radius: 999px; font-size: 0.84rem;
+      font-weight: 700; cursor: pointer; transition: all 0.22s ease;
+      font-family: var(--font);
     }
+    .lang-btn:hover { color: #fff; background: rgba(255,255,255,0.12); }
     .lang-btn.active {
       background: #fff; color: var(--text);
-      box-shadow: 0 2px 8px rgba(0,0,0,0.16);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+      transform: translateY(-1px);
     }
-    .progress-pill {
-      background: rgba(255,255,255,0.18);
+
+    .progress-box {
+      display: flex; align-items: center; gap: 10px;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.28);
       padding: 7px 14px; border-radius: 999px;
-      font-size: 0.84rem; font-weight: 700;
+      font-size: 0.82rem; font-weight: 700;
+    }
+    .progress-bar-wrap {
+      width: 72px; height: 7px; background: rgba(255,255,255,0.28);
+      border-radius: 999px; overflow: hidden;
+    }
+    .progress-bar-fill {
+      height: 100%; width: 0%;
+      background: linear-gradient(90deg, #fde047, #4ade80);
+      border-radius: 999px; transition: width 0.35s ease;
     }
 
-    main { max-width: 1200px; margin: 20px auto 0; padding: 0 18px; }
+    main { max-width: 1240px; margin: 22px auto 0; padding: 0 18px; }
 
+    /* Mic Banner */
     .mic-banner {
-      background: #fffbeb; border: 1px solid #fcd34d; color: #92400e;
-      padding: 11px 16px; border-radius: 14px; margin-bottom: 16px;
-      font-size: 0.86rem; display: flex; flex-wrap: wrap;
+      background: linear-gradient(90deg, rgba(255,255,255,0.92), rgba(254, 249, 195, 0.72));
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      color: #78350f;
+      padding: 12px 18px; border-radius: 16px; margin-bottom: 18px;
+      font-size: 0.85rem; display: flex; flex-wrap: wrap;
       align-items: center; justify-content: space-between; gap: 10px;
+      box-shadow: var(--shadow-sm);
+      backdrop-filter: blur(8px);
     }
     .mic-status-badge {
-      display: inline-flex; align-items: center; gap: 6px;
-      padding: 4px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 700;
-      background: #dcfce7; color: #166534;
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 5px 12px; border-radius: 999px; font-size: 0.78rem; font-weight: 800;
+      background: linear-gradient(135deg, #10b981, #059669); color: #fff;
+      box-shadow: 0 4px 10px rgba(16, 185, 129, 0.28);
     }
-    .mic-status-badge.warn { background: #fee2e2; color: #991b1b; }
+    .mic-status-badge.warn {
+      background: linear-gradient(135deg, #ef4444, #dc2626);
+      box-shadow: 0 4px 10px rgba(239, 68, 68, 0.28);
+    }
 
-    .level-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    /* Colorful Level Pills */
+    .level-bar {
+      display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 20px;
+    }
     .level-pill {
-      border: 1px solid var(--border); background: var(--card); color: var(--text);
-      padding: 8px 14px; border-radius: 999px; font-size: 0.84rem;
-      font-weight: 700; cursor: pointer; transition: all 0.18s;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.85);
+      color: var(--text);
+      padding: 9px 15px; border-radius: 999px; font-size: 0.83rem;
+      font-weight: 700; cursor: pointer; transition: all 0.2s ease;
+      font-family: var(--font);
+      box-shadow: var(--shadow-sm);
     }
-    .level-pill:hover { border-color: var(--primary); color: var(--primary); }
-    .level-pill.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .level-pill:hover {
+      transform: translateY(-2px);
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+    .level-pill.active {
+      background: var(--t-grad, var(--btn-grad));
+      color: #fff;
+      border-color: transparent;
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.16);
+      transform: translateY(-1px);
+    }
 
+    /* Main 2-Column Layout */
     .layout-grid {
-      display: grid; grid-template-columns: 315px 1fr; gap: 20px; align-items: start;
+      display: grid; grid-template-columns: 325px 1fr; gap: 22px; align-items: start;
     }
-    @media (max-width: 920px) { .layout-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 940px) { .layout-grid { grid-template-columns: 1fr; } }
 
     .sidebar {
-      background: var(--card); border: 1px solid var(--border);
-      border-radius: var(--radius); padding: 14px; box-shadow: var(--shadow);
-      max-height: 78vh; overflow-y: auto;
+      background: var(--card-bg);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255,255,255,0.8);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow-md);
+      max-height: 78vh;
+      overflow-y: auto;
     }
+    .sidebar::-webkit-scrollbar { width: 6px; }
+    .sidebar::-webkit-scrollbar-thumb { background: rgba(148,163,184,0.4); border-radius: 999px; }
+
     .sidebar h2 {
-      font-size: 0.88rem; text-transform: uppercase; letter-spacing: 0.04em;
-      color: var(--muted); margin: 4px 6px 10px;
+      font-size: 0.84rem; text-transform: uppercase; letter-spacing: 0.06em;
+      color: var(--muted); margin: 2px 6px 12px; font-weight: 800;
     }
     .lesson-item {
-      width: 100%; text-align: left; border: 1px solid transparent;
-      background: transparent; padding: 11px 12px; border-radius: 12px;
+      width: 100%; text-align: left;
+      border: 1.5px solid transparent;
+      background: rgba(255,255,255,0.65);
+      padding: 12px 13px; border-radius: 15px;
       cursor: pointer; display: flex; align-items: flex-start;
-      justify-content: space-between; gap: 10px; margin-bottom: 6px;
-      transition: all 0.15s;
+      justify-content: space-between; gap: 10px; margin-bottom: 8px;
+      transition: all 0.18s ease; font-family: var(--font);
     }
-    .lesson-item:hover { background: #f8fafc; border-color: var(--border); }
-    .lesson-item.active { background: var(--primary-soft); border-color: var(--primary); }
+    .lesson-item:hover {
+      background: #fff;
+      border-color: rgba(148,163,184,0.35);
+      transform: translateX(3px);
+      box-shadow: var(--shadow-sm);
+    }
+    .lesson-item.active {
+      background: #fff;
+      border-color: var(--primary);
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+    }
     .lesson-meta {
-      display: inline-block; font-size: 0.72rem; font-weight: 800;
-      padding: 2px 7px; border-radius: 6px;
-      background: var(--amber-soft); color: #92400e; margin-bottom: 4px;
+      display: inline-block; font-size: 0.7rem; font-weight: 800;
+      padding: 3px 9px; border-radius: 999px;
+      background: var(--t-bg, var(--primary-soft));
+      color: var(--t-text, var(--primary));
+      margin-bottom: 5px;
     }
-    .lesson-title { font-size: 0.92rem; font-weight: 700; color: var(--text); }
-    .lesson-sub { font-size: 0.77rem; color: var(--muted); }
+    .lesson-title { font-size: 0.92rem; font-weight: 800; color: var(--text); }
+    .lesson-sub { font-size: 0.76rem; color: var(--muted); margin-top: 2px; }
 
+    /* Content Panel */
     .content-panel {
-      background: var(--card); border: 1px solid var(--border);
-      border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow);
+      background: var(--card-bg);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255,255,255,0.85);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow-md);
     }
+
     .lesson-header {
       display: flex; flex-wrap: wrap; justify-content: space-between;
-      align-items: flex-start; gap: 12px; padding-bottom: 16px;
-      border-bottom: 1px solid var(--border); margin-bottom: 16px;
+      align-items: flex-start; gap: 14px; padding-bottom: 18px;
+      border-bottom: 1.5px solid var(--border); margin-bottom: 18px;
     }
-    .lesson-header h2 { font-size: 1.38rem; font-weight: 800; margin-top: 2px; }
+    .lesson-header h2 {
+      font-size: 1.48rem; font-weight: 900; letter-spacing: -0.02em;
+      margin-top: 4px; color: var(--text);
+    }
     .grammar-badge {
-      display: inline-block; margin-top: 6px; font-size: 0.82rem;
-      padding: 4px 10px; border-radius: 8px;
-      background: var(--primary-soft); color: var(--primary); font-weight: 600;
+      display: inline-block; margin-top: 8px; font-size: 0.82rem;
+      padding: 5px 12px; border-radius: 10px;
+      background: var(--primary-soft); color: var(--primary); font-weight: 700;
     }
 
     .toggles { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
     .chip-btn {
-      border: 1px solid var(--border); background: #fff;
-      padding: 6px 12px; border-radius: 999px; font-size: 0.8rem;
-      font-weight: 600; cursor: pointer;
+      border: 1.5px solid var(--border); background: #fff; color: var(--text);
+      padding: 7px 13px; border-radius: 999px; font-size: 0.8rem;
+      font-weight: 700; cursor: pointer; transition: all 0.16s; font-family: var(--font);
     }
-    .chip-btn.active { background: var(--primary-soft); border-color: var(--primary); color: var(--primary); }
+    .chip-btn:hover { border-color: var(--primary); }
+    .chip-btn.active {
+      background: var(--primary-soft); border-color: var(--primary); color: var(--primary);
+    }
 
-    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
-    .tab-btn {
-      border: none; background: #f1f5f9; color: var(--text);
-      padding: 9px 14px; border-radius: 12px; font-size: 0.86rem;
-      font-weight: 700; cursor: pointer; transition: all 0.15s;
+    /* Colorful Tabs */
+    .tabs {
+      display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px;
+      background: rgba(241, 245, 249, 0.85);
+      padding: 6px; border-radius: 16px;
     }
-    .tab-btn.active { background: var(--primary); color: #fff; }
+    .tab-btn {
+      border: none; background: transparent; color: var(--muted);
+      padding: 10px 16px; border-radius: 12px; font-size: 0.86rem;
+      font-weight: 800; cursor: pointer; transition: all 0.2s; font-family: var(--font);
+    }
+    .tab-btn:hover { color: var(--text); background: rgba(255,255,255,0.6); }
+    .tab-btn.active {
+      background: var(--btn-grad); color: #fff;
+      box-shadow: 0 6px 14px rgba(15, 23, 42, 0.14);
+    }
 
     .voice-live-box {
-      background: #f8fafc; border: 1px dashed #cbd5e1; border-radius: 12px;
-      padding: 11px 14px; margin-bottom: 16px; font-size: 0.86rem;
+      background: linear-gradient(135deg, #f8fafc, #eef2ff);
+      border: 1.5px dashed rgba(99, 102, 241, 0.45);
+      border-radius: 14px;
+      padding: 12px 16px; margin-bottom: 18px; font-size: 0.86rem;
+      display: flex; align-items: center; gap: 10px;
     }
     .voice-live-box strong { color: var(--primary); }
 
-    /* Lesson Plan Grid */
+    /* Lesson Plan Cards */
     .plan-grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 14px; margin-bottom: 16px;
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+      gap: 15px; margin-bottom: 16px;
     }
     .plan-card {
-      background: #faf9f6; border: 1px solid var(--border);
-      border-radius: 14px; padding: 15px;
+      background: #fff; border: 1px solid var(--border);
+      border-radius: 18px; padding: 17px;
+      box-shadow: var(--shadow-sm);
+      border-top: 4px solid var(--p-accent, var(--primary));
     }
+    .plan-card.p-obj { --p-accent: #10b981; background: linear-gradient(180deg, #f0fdf4 0%, #ffffff 36%); }
+    .plan-card.p-gram { --p-accent: #6366f1; background: linear-gradient(180deg, #eef2ff 0%, #ffffff 36%); }
+    .plan-card.p-pron { --p-accent: #ec4899; background: linear-gradient(180deg, #fdf2f8 0%, #ffffff 36%); }
+    .plan-card.p-flow { --p-accent: #f59e0b; background: linear-gradient(180deg, #fffbeb 0%, #ffffff 28%); }
+
     .plan-card h3 {
-      font-size: 0.92rem; font-weight: 800; color: var(--primary);
-      margin-bottom: 8px; display: flex; align-items: center; gap: 6px;
+      font-size: 0.94rem; font-weight: 800; color: var(--text);
+      margin-bottom: 9px; display: flex; align-items: center; gap: 7px;
     }
     .plan-card ul { padding-left: 18px; font-size: 0.87rem; color: var(--text); }
-    .plan-card li { margin-bottom: 5px; }
+    .plan-card li { margin-bottom: 6px; }
+
     .flow-steps {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-      gap: 10px; margin-top: 10px;
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px; margin-top: 12px;
     }
     .flow-step {
-      background: #fff; border: 1px solid var(--border); border-radius: 12px;
-      padding: 10px 12px; font-size: 0.82rem;
+      background: #fff; border: 1px solid var(--border); border-radius: 14px;
+      padding: 12px 14px; font-size: 0.82rem; position: relative;
+      box-shadow: var(--shadow-sm);
     }
-    .flow-step strong { display: block; color: var(--primary); margin-bottom: 3px; }
+    .flow-num {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 24px; height: 24px; border-radius: 8px;
+      color: #fff; font-weight: 800; font-size: 0.75rem; margin-bottom: 6px;
+    }
+    .fn-1 { background: linear-gradient(135deg, #0ea5e9, #2563eb); }
+    .fn-2 { background: linear-gradient(135deg, #10b981, #0d9488); }
+    .fn-3 { background: linear-gradient(135deg, #8b5cf6, #ec4899); }
+    .fn-4 { background: linear-gradient(135deg, #f59e0b, #ef4444); }
+    .flow-step strong { display: block; color: var(--text); margin-bottom: 3px; font-size: 0.86rem; }
 
+    /* Vocab Cards */
     .vocab-grid {
-      display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px;
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(245px, 1fr)); gap: 15px;
     }
     .vocab-card {
-      border: 1px solid var(--border); border-radius: 16px; padding: 14px;
+      border: 1px solid var(--border); border-radius: 18px; padding: 15px;
       background: #fff; display: flex; flex-direction: column;
-      justify-content: space-between; gap: 10px;
-      transition: transform 0.15s, box-shadow 0.15s;
+      justify-content: space-between; gap: 11px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s;
     }
-    .vocab-card:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,0.06); }
-    .vocab-top { display: flex; align-items: center; gap: 10px; }
+    .vocab-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--primary);
+    }
+    .vocab-top { display: flex; align-items: center; gap: 12px; }
     .vocab-emoji {
-      width: 46px; height: 46px; border-radius: 12px;
-      background: var(--primary-soft); display: grid; place-items: center;
-      font-size: 24px; flex-shrink: 0;
+      width: 50px; height: 50px; border-radius: 15px;
+      display: grid; place-items: center; font-size: 26px; flex-shrink: 0;
+      box-shadow: 0 6px 14px rgba(15, 23, 42, 0.08);
     }
-    .vocab-word { font-size: 1.12rem; font-weight: 800; color: var(--text); }
-    .vocab-read { font-size: 0.82rem; color: var(--primary); font-weight: 600; }
-    .vocab-vi { font-size: 0.87rem; color: var(--muted); font-weight: 500; }
+    .em-0 { background: linear-gradient(135deg, #fef08a, #fde047); }
+    .em-1 { background: linear-gradient(135deg, #bae6fd, #7dd3fc); }
+    .em-2 { background: linear-gradient(135deg, #fbcfe8, #f9a8d4); }
+    .em-3 { background: linear-gradient(135deg, #bbf7d0, #86efac); }
+    .em-4 { background: linear-gradient(135deg, #ddd6fe, #c4b5fd); }
+    .em-5 { background: linear-gradient(135deg, #fed7aa, #fdba74); }
+
+    .vocab-word { font-size: 1.15rem; font-weight: 800; color: var(--text); }
+    .vocab-read { font-size: 0.82rem; color: var(--primary); font-weight: 700; }
+    .vocab-vi { font-size: 0.86rem; color: var(--muted); font-weight: 600; }
     .vocab-example {
-      background: #faf9f6; border-radius: 10px; padding: 8px 10px;
-      font-size: 0.83rem; border-left: 3px solid var(--primary);
+      background: #f8fafc; border-radius: 12px; padding: 9px 11px;
+      font-size: 0.83rem; border-left: 3.5px solid var(--primary); color: #334155;
     }
 
-    .card-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+    .card-actions { display: flex; flex-wrap: wrap; gap: 7px; }
     .btn {
-      border: none; padding: 7px 12px; border-radius: 9px;
-      font-size: 0.8rem; font-weight: 700; cursor: pointer;
+      border: none; padding: 8px 13px; border-radius: 11px;
+      font-size: 0.8rem; font-weight: 800; cursor: pointer;
       display: inline-flex; align-items: center; gap: 5px;
+      transition: transform 0.14s, box-shadow 0.14s, opacity 0.14s;
+      font-family: var(--font);
     }
+    .btn:hover { transform: translateY(-1px); opacity: 0.95; }
+    .btn:active { transform: scale(0.96); }
     .btn-listen { background: var(--primary-soft); color: var(--primary); }
-    .btn-speak { background: var(--primary); color: #fff; }
-    .btn-speak.recording { background: var(--accent); animation: pulse 1.1s infinite; }
+    .btn-speak {
+      background: var(--btn-grad); color: #fff;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.14);
+    }
+    .btn-speak.recording {
+      background: linear-gradient(135deg, #e11d48, #f43f5e);
+      animation: pulse 1.05s infinite;
+    }
     @keyframes pulse {
-      0%, 100% { box-shadow: 0 0 0 0 rgba(225,29,72,0.45); }
-      50% { box-shadow: 0 0 0 8px rgba(225,29,72,0); }
+      0%, 100% { box-shadow: 0 0 0 0 rgba(225, 29, 72, 0.5); }
+      50% { box-shadow: 0 0 0 10px rgba(225, 29, 72, 0); }
     }
+
     .score-tag {
-      font-size: 0.78rem; font-weight: 700; padding: 3px 8px;
-      border-radius: 6px; display: inline-block; margin-top: 6px;
+      font-size: 0.78rem; font-weight: 800; padding: 4px 10px;
+      border-radius: 8px; display: inline-block; margin-top: 7px;
     }
-    .score-good { background: #dcfce7; color: #166534; }
-    .score-mid { background: #fef3c7; color: #92400e; }
-    .score-low { background: #fee2e2; color: #991b1b; }
+    .score-good { background: #dcfce7; color: #15803d; border: 1px solid #86efac; }
+    .score-mid { background: #fef3c7; color: #b45309; border: 1px solid #fcd34d; }
+    .score-low { background: #fee2e2; color: #b91c1c; border: 1px solid #fca5a5; }
 
-    .dialogue-list { display: flex; flex-direction: column; gap: 12px; }
+    /* Chat Bubble Dialogues */
+    .dialogue-list { display: flex; flex-direction: column; gap: 14px; }
     .dialogue-row {
-      display: flex; gap: 12px; align-items: flex-start;
-      padding: 12px 14px; border-radius: 14px;
-      border: 1px solid var(--border); background: #faf9f6;
+      display: flex; gap: 13px; align-items: flex-start;
+      padding: 15px 16px; border-radius: 18px;
+      border: 1px solid var(--border);
+      background: #fff;
+      box-shadow: var(--shadow-sm);
     }
-    .dialogue-row.role-b { background: var(--primary-soft); border-color: rgba(0,0,0,0.08); }
+    .dialogue-row.role-b {
+      background: linear-gradient(135deg, rgba(255,255,255,0.95), var(--primary-soft));
+      border-color: rgba(15, 23, 42, 0.08);
+    }
     .avatar-badge {
-      width: 36px; height: 36px; border-radius: 50%;
-      background: var(--primary); color: #fff; font-weight: 800;
-      display: grid; place-items: center; flex-shrink: 0;
+      width: 40px; height: 40px; border-radius: 14px;
+      background: var(--btn-grad); color: #fff; font-weight: 900;
+      display: grid; place-items: center; flex-shrink: 0; font-size: 1rem;
+      box-shadow: 0 4px 10px rgba(15, 23, 42, 0.14);
     }
-    .dialogue-row.role-b .avatar-badge { background: #1e293b; }
+    .dialogue-row.role-b .avatar-badge {
+      background: linear-gradient(135deg, #ec4899, #8b5cf6);
+    }
 
+    /* Reflex & Quiz Studio */
     .reflex-box, .quiz-box {
-      background: #faf9f6; border: 1px solid var(--border);
-      border-radius: 16px; padding: 20px; text-align: center;
+      background: linear-gradient(180deg, #ffffff, #f8fafc);
+      border: 1.5px solid var(--border);
+      border-radius: 20px; padding: 26px 20px; text-align: center;
+      box-shadow: var(--shadow-sm);
     }
     .quiz-options {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 10px; margin-top: 16px;
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px; margin-top: 18px;
     }
     .quiz-opt {
-      border: 1px solid var(--border); background: #fff;
-      padding: 12px; border-radius: 12px; cursor: pointer;
-      font-weight: 700; font-size: 0.92rem;
+      border: 1.5px solid var(--border); background: #fff;
+      padding: 14px 12px; border-radius: 14px; cursor: pointer;
+      font-weight: 800; font-size: 0.92rem; transition: all 0.16s;
+      font-family: var(--font); box-shadow: var(--shadow-sm);
     }
+    .quiz-opt:hover { border-color: var(--primary); transform: translateY(-2px); }
     .quiz-opt.correct { background: #dcfce7; border-color: #16a34a; color: #166534; }
     .quiz-opt.wrong { background: #fee2e2; border-color: #dc2626; color: #991b1b; }
 
-    footer { text-align: center; color: var(--muted); font-size: 0.82rem; margin-top: 28px; padding: 0 16px; }
+    footer {
+      text-align: center; color: var(--muted); font-size: 0.82rem;
+      margin-top: 32px; padding: 0 16px; font-weight: 500;
+    }
     .hide-read .vocab-read, .hide-read .dial-read { display: none; }
     .hide-vi .vocab-vi, .hide-vi .dial-vi { display: none; }
+
+    /* AI Roleplay & AI Conversation Studio */
+    .roleplay-toolbar {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+      margin-bottom: 14px; padding: 12px 14px; border-radius: 16px;
+      background: linear-gradient(135deg, rgba(255,255,255,0.95), var(--primary-soft));
+      border: 1.5px solid var(--border);
+    }
+    .roleplay-banner {
+      background: linear-gradient(135deg, #fef3c7, #fffbeb);
+      border: 1.5px solid #fbbf24; color: #92400e;
+      padding: 12px 16px; border-radius: 14px; margin-bottom: 14px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+      font-size: 0.86rem; font-weight: 700;
+    }
+    .dialogue-row.rp-active {
+      border: 2px solid var(--primary);
+      box-shadow: 0 0 0 4px var(--primary-soft), var(--shadow-md);
+      transform: scale(1.01);
+      transition: all 0.2s ease;
+    }
+    .dialogue-row.rp-done { opacity: 0.78; }
+    .rp-summary {
+      background: linear-gradient(135deg, #dcfce7, #ecfdf5);
+      border: 1.5px solid #4ade80; color: #166534;
+      padding: 16px; border-radius: 16px; margin-bottom: 14px;
+      text-align: center; font-weight: 800;
+    }
+
+    .ai-chat-shell {
+      background: #fff; border: 1.5px solid var(--border);
+      border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-sm);
+      display: flex; flex-direction: column;
+    }
+    .ai-chat-header {
+      background: var(--btn-grad); color: #fff;
+      padding: 13px 18px; display: flex; flex-wrap: wrap;
+      align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .ai-chat-messages {
+      padding: 16px; max-height: 390px; overflow-y: auto;
+      display: flex; flex-direction: column; gap: 12px;
+      background: #f8fafc;
+    }
+    .chat-msg {
+      max-width: 86%; padding: 12px 15px; border-radius: 16px;
+      font-size: 0.9rem; box-shadow: var(--shadow-sm);
+    }
+    .chat-msg.ai {
+      align-self: flex-start; background: #fff;
+      border: 1px solid var(--border); border-bottom-left-radius: 4px;
+    }
+    .chat-msg.user {
+      align-self: flex-end; background: var(--btn-grad); color: #fff;
+      border-bottom-right-radius: 4px;
+    }
+    .chat-feedback {
+      margin-top: 8px; padding: 8px 10px; border-radius: 10px;
+      background: #f0fdf4; border: 1px solid #bbf7d0;
+      color: #166534; font-size: 0.8rem; font-weight: 600;
+    }
+    .ai-chat-inputbar {
+      padding: 12px 14px; background: #fff; border-top: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+    }
+    .chat-text-input {
+      flex: 1; min-width: 180px; padding: 10px 14px;
+      border-radius: 12px; border: 1.5px solid var(--border);
+      font-family: var(--font); font-size: 0.88rem; outline: none;
+    }
+    .chat-text-input:focus { border-color: var(--primary); }
   </style>
 </head>
 <body data-lang="ja">
@@ -293,7 +552,7 @@
       <div class="brand">
         <div class="brand-icon">🎙️</div>
         <div>
-          <h1 id="headerTitle">Polyglot Voice Studio — Tiếng Nhật (N6 → N1)</h1>
+          <h1 id="headerTitle">Polyglot Voice Studio — Tiếng Nhật (JLPT N6 → N1)</h1>
           <p id="headerSub">Kế hoạch dạy học & Luyện nghe – nói – phản xạ đa ngôn ngữ</p>
         </div>
       </div>
@@ -303,7 +562,10 @@
           <button class="lang-btn" data-lang="en">🇬🇧 Tiếng Anh</button>
           <button class="lang-btn" data-lang="zh">🇨🇳 Tiếng Trung</button>
         </div>
-        <div class="progress-pill" id="progressPill">Đã hoàn thành: 0 / 57</div>
+        <div class="progress-box">
+          <span id="progressPill">0 / 57</span>
+          <div class="progress-bar-wrap"><div class="progress-bar-fill" id="progressBarFill"></div></div>
+        </div>
       </div>
     </div>
   </header>
@@ -311,7 +573,7 @@
   <main>
     <div class="mic-banner">
       <div>
-        <strong>🎙️ Chế độ Giọng nói:</strong> Chọn đúng ngôn ngữ phía trên trước khi bấm Micro. Chạy tốt nhất trên <strong>Chrome / Edge</strong> qua GitHub Pages (<code>https://</code>).
+        <strong>✨ Mẹo luyện nói:</strong> Chọn ngôn ngữ ở thanh trên cùng trước khi bấm Micro. Chạy mượt nhất trên <strong>Chrome / Edge</strong> qua GitHub Pages (<code>https://</code>).
       </div>
       <span class="mic-status-badge" id="micSupportBadge">Đang kiểm tra Micro...</span>
     </div>
@@ -1011,7 +1273,18 @@ let state = {
   rate: 0.9,
   completed: JSON.parse(localStorage.getItem("polyglot_studio_v2_done") || "[]"),
   scores: {},
-  lastStatus: ""
+  lastStatus: "",
+  quizSeed: 0,
+  // AI Roleplay state
+  roleplayActive: false,
+  roleplayUserRole: "B",
+  roleplayStep: 0,
+  roleplayScores: [],
+  roleplayDone: false,
+  // AI Free Conversation state
+  aiChatKey: "",
+  aiChatTurn: 0,
+  aiChatMessages: []
 };
 
 const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
@@ -1020,42 +1293,35 @@ let recognition = null;
 function updateMicBadge() {
   const badge = document.getElementById("micSupportBadge");
   if (!SpeechRecognition) {
-    badge.textContent = "Chưa hỗ trợ Mic (hãy dùng Chrome/Edge)";
+    badge.textContent = "⚠️ Chưa hỗ trợ Mic (dùng Chrome/Edge)";
     badge.className = "mic-status-badge warn";
   } else {
-    badge.textContent = `Sẵn sàng Mic (${LANG_CONFIG[state.lang].code})`;
+    badge.textContent = `● Sẵn sàng Mic (${LANG_CONFIG[state.lang].code})`;
     badge.className = "mic-status-badge";
   }
 }
 
-function speakText(text) {
-  if (!("speechSynthesis" in window)) return;
+function speakText(text, onEnd = null) {
+  if (!("speechSynthesis" in window)) {
+    if (onEnd) setTimeout(onEnd, 400);
+    return;
+  }
   window.speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text);
   u.lang = LANG_CONFIG[state.lang].code;
   u.rate = state.rate;
+  if (onEnd) {
+    let called = false;
+    const finish = () => { if (!called) { called = true; onEnd(); } };
+    u.onend = finish;
+    u.onerror = finish;
+  }
   window.speechSynthesis.speak(u);
 }
 
-function normalizeStr(s) {
-  return (s || "").toLowerCase().replace(/[\s.,!?。、！？「」'"-]/g, "");
-}
-
-function calcSimilarity(target, spoken) {
-  const a = normalizeStr(target);
-  const b = normalizeStr(spoken);
-  if (!a || !b) return 0;
-  if (a === b || b.includes(a) || a.includes(b)) {
-    return Math.min(100, Math.round((Math.min(a.length, b.length) / Math.max(a.length, b.length)) * 100) + 15);
-  }
-  let matches = 0;
-  for (const ch of a) if (b.includes(ch)) matches++;
-  return Math.min(100, Math.round((matches / a.length) * 100));
-}
-
-function startRecognize(targetText, keyId, btnEl) {
+function startRecognize(targetText, keyId, btnEl, onResultCb = null) {
   if (!SpeechRecognition) {
-    state.lastStatus = "Trình duyệt không hỗ trợ Web Speech API. Vui lòng mở bằng Google Chrome hoặc Microsoft Edge.";
+    state.lastStatus = "Trình duyệt không hỗ trợ Web Speech API. Bạn có thể nhập văn bản vào ô chat dự phòng bên dưới.";
     renderContent();
     return;
   }
@@ -1065,25 +1331,29 @@ function startRecognize(targetText, keyId, btnEl) {
   recognition.interimResults = false;
   recognition.maxAlternatives = 1;
 
-  btnEl.classList.add("recording");
+  if (btnEl) btnEl.classList.add("recording");
   state.lastStatus = `Đang nghe (${LANG_CONFIG[state.lang].name})... hãy đọc rõ và ngừng 1–2 giây sau khi nói xong.`;
   const liveBox = document.getElementById("voiceLiveBox");
-  if (liveBox) liveBox.innerHTML = `<strong>🎙️ Đang nghe:</strong> ${state.lastStatus}`;
+  if (liveBox) liveBox.innerHTML = `<span>🔴</span><div><strong>Đang thu âm:</strong> ${state.lastStatus}</div>`;
 
   recognition.onresult = (e) => {
     const transcript = e.results[0][0].transcript;
-    const score = calcSimilarity(targetText, transcript);
-    state.scores[keyId] = { score, transcript };
+    const score = targetText ? calcSimilarity(targetText, transcript) : 100;
+    if (keyId) state.scores[keyId] = { score, transcript };
     state.lastStatus = `Bạn vừa đọc: "${transcript}" — Điểm khớp: ${score}%`;
     if (score >= 70) markCompleted(state.lessonId);
-    btnEl.classList.remove("recording");
-    renderContent();
+    if (btnEl) btnEl.classList.remove("recording");
+    if (onResultCb) {
+      onResultCb(transcript, score);
+    } else {
+      renderContent();
+    }
   };
 
   recognition.onerror = (e) => {
-    btnEl.classList.remove("recording");
+    if (btnEl) btnEl.classList.remove("recording");
     const errMap = {
-      "not-allowed": "Micro bị chặn quyền! Nhấn biểu tượng ổ khóa trên thanh địa chỉ → Cho phép Microphone.",
+      "not-allowed": "Micro bị chặn quyền! Nhấn biểu tượng ổ khóa trên thanh địa chỉ → Cho phép Microphone (hoặc gõ trực tiếp vào ô chat).",
       "no-speech": "Không nghe thấy âm thanh. Hãy kiểm tra micro và nói to hơn.",
       "network": "Lỗi kết nối mạng tới máy chủ nhận diện giọng nói.",
       "audio-capture": "Không tìm thấy thiết bị micro trên máy."
@@ -1092,11 +1362,232 @@ function startRecognize(targetText, keyId, btnEl) {
     renderContent();
   };
 
-  recognition.onend = () => btnEl.classList.remove("recording");
+  recognition.onend = () => { if (btnEl) btnEl.classList.remove("recording"); };
   try { recognition.start(); } catch (err) {
-    btnEl.classList.remove("recording");
+    if (btnEl) btnEl.classList.remove("recording");
     state.lastStatus = "Không thể khởi động micro: " + err.message;
     renderContent();
+  }
+}
+
+// ==================== AI ROLEPLAY ENGINE ====================
+function stopRoleplay() {
+  state.roleplayActive = false;
+  state.roleplayDone = false;
+  if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+  if (recognition) { try { recognition.abort(); } catch(e) {} }
+}
+
+function startRoleplay(userRole) {
+  stopRoleplay();
+  state.roleplayActive = true;
+  state.roleplayUserRole = userRole;
+  state.roleplayStep = 0;
+  state.roleplayScores = [];
+  state.roleplayDone = false;
+  state.lastStatus = `Bắt đầu đóng vai nhân vật ${userRole} cùng AI!`;
+  renderContent();
+  runRoleplayStep();
+}
+
+function runRoleplayStep() {
+  if (!state.roleplayActive) return;
+  const lesson = LESSONS.find(l => l.id === state.lessonId) || LESSONS[0];
+  const lang = state.lang;
+  if (state.roleplayStep >= lesson.dialogue.length) {
+    state.roleplayActive = false;
+    state.roleplayDone = true;
+    markCompleted(lesson.id);
+    renderContent();
+    return;
+  }
+  const line = lesson.dialogue[state.roleplayStep];
+  const [txt] = line[lang];
+  const keyId = `${lesson.id}_${lang}_d_${state.roleplayStep}`;
+
+  if (line.role !== state.roleplayUserRole) {
+    // AI's turn to speak
+    state.lastStatus = `🤖 AI (${line.role}) đang nói câu ${state.roleplayStep + 1}...`;
+    renderContent();
+    speakText(txt, () => {
+      if (!state.roleplayActive) return;
+      state.roleplayStep++;
+      setTimeout(runRoleplayStep, 450);
+    });
+  } else {
+    // Learner's turn
+    state.lastStatus = `🎙️ Đến lượt bạn (${line.role})! Hãy đọc câu ${state.roleplayStep + 1} vào Micro hoặc gõ bên dưới.`;
+    renderContent();
+    const micBtn = document.getElementById(`rpMic_${state.roleplayStep}`);
+    if (SpeechRecognition) {
+      setTimeout(() => {
+        if (!state.roleplayActive) return;
+        startRecognize(txt, keyId, micBtn, (transcript, score) => {
+          if (!state.roleplayActive) return;
+          state.roleplayScores.push(score);
+          state.roleplayStep++;
+          renderContent();
+          setTimeout(runRoleplayStep, 700);
+        });
+      }, 350);
+    }
+  }
+}
+
+function submitRoleplayFallback() {
+  const input = document.getElementById("rpFallbackInput");
+  if (!input || !input.value.trim() || !state.roleplayActive) return;
+  const lesson = LESSONS.find(l => l.id === state.lessonId) || LESSONS[0];
+  const line = lesson.dialogue[state.roleplayStep];
+  const [txt] = line[state.lang];
+  const spoken = input.value.trim();
+  const score = calcSimilarity(txt, spoken);
+  const keyId = `${lesson.id}_${state.lang}_d_${state.roleplayStep}`;
+  state.scores[keyId] = { score, transcript: spoken };
+  state.roleplayScores.push(score);
+  state.roleplayStep++;
+  renderContent();
+  setTimeout(runRoleplayStep, 500);
+}
+
+// ==================== AI TUTOR FREE CONVERSATION ====================
+function getAiTurns(lesson, lang) {
+  const exKey = lang === "ja" ? "exJa" : lang === "en" ? "exEn" : "exZh";
+  const w0 = lesson.words[0];
+  const w1 = lesson.words[1] || lesson.words[0];
+  const w2 = lesson.words[2] || lesson.words[0];
+
+  const scripts = {
+    ja: [
+      {
+        q: lesson.reflexQ.ja,
+        read: "Hãy trả lời câu hỏi mở đầu của Gia sư AI",
+        vi: lesson.reflexQ.vi,
+        hint: w0[exKey]
+      },
+      {
+        q: `なるほど！では、「${w1.ja[0]}」をつかって もう ひとこと いってみましょう。`,
+        read: `Naruhodo! Dewa, "${w1.ja[1]}" wo tsukatte mou hitokoto itte mimashou.`,
+        vi: `Ra vậy! Thế bây giờ bạn hãy thử nói thêm một câu có dùng từ "${w1.vi}" nhé.`,
+        hint: w1[exKey]
+      },
+      {
+        q: `すばらしいですね！さいごに、「${w2.ja[0]}」について どう おもいますか。`,
+        read: `Subarashii desu ne! Saigo ni, "${w2.ja[1]}" ni tsuite dou omoimasu ka.`,
+        vi: `Tuyệt vời! Cuối cùng, bạn nghĩ sao về "${w2.vi}"?`,
+        hint: w2[exKey]
+      }
+    ],
+    en: [
+      {
+        q: lesson.reflexQ.en,
+        read: "Answer the AI Tutor's opening question",
+        vi: lesson.reflexQ.vi,
+        hint: w0[exKey]
+      },
+      {
+        q: `Great! Now can you make a sentence using "${w1.en[0]}"?`,
+        read: `ɡreɪt! naʊ kæn juː meɪk ə ˈsentəns ˈjuːzɪŋ "${w1.en[1]}"?`,
+        vi: `Tuyệt! Bây giờ bạn có thể đặt một câu sử dụng từ "${w1.vi}" không?`,
+        hint: w1[exKey]
+      },
+      {
+        q: `Awesome job! One last question: what comes to mind when you hear "${w2.en[0]}"?`,
+        read: `ˈɔːsəm dʒɒb! wʌt kʌmz tə maɪnd wen juː hɪər "${w2.en[1]}"?`,
+        vi: `Làm tốt lắm! Câu cuối: bạn nghĩ đến điều gì khi nghe từ "${w2.vi}"?`,
+        hint: w2[exKey]
+      }
+    ],
+    zh: [
+      {
+        q: lesson.reflexQ.zh,
+        read: "Hãy trả lời câu hỏi mở đầu của Gia sư AI",
+        vi: lesson.reflexQ.vi,
+        hint: w0[exKey]
+      },
+      {
+        q: `很好！现在请你用“${w1.zh[0]}”再说一句话吧。`,
+        read: `Hěn hǎo! Xiànzài qǐng nǐ yòng "${w1.zh[1]}" zài shuō yī jù huà ba.`,
+        vi: `Rất tốt! Bây giờ bạn hãy dùng từ "${w1.vi}" để nói thêm một câu nhé.`,
+        hint: w1[exKey]
+      },
+      {
+        q: `太棒了！最后一个问题：你觉得“${w2.zh[0]}”怎么样？`,
+        read: `Tài bàng le! Zuìhòu yīgè wèntí: nǐ juéde "${w2.zh[1]}" zěnmeyàng?`,
+        vi: `Tuyệt vời! Câu hỏi cuối: bạn thấy "${w2.vi}" như thế nào?`,
+        hint: w2[exKey]
+      }
+    ]
+  };
+  return scripts[lang];
+}
+
+function ensureAiChatInitialized(lesson, lang, forceReset = false) {
+  const key = `${lang}:${lesson.id}`;
+  if (forceReset || state.aiChatKey !== key || state.aiChatMessages.length === 0) {
+    state.aiChatKey = key;
+    state.aiChatTurn = 0;
+    const turns = getAiTurns(lesson, lang);
+    state.aiChatMessages = [{
+      sender: "ai",
+      text: turns[0].q,
+      read: turns[0].read,
+      vi: turns[0].vi,
+      hint: turns[0].hint
+    }];
+  }
+}
+
+function handleAiChatReply(userText) {
+  const clean = (userText || "").trim();
+  if (!clean) return;
+  const lesson = LESSONS.find(l => l.id === state.lessonId) || LESSONS[0];
+  const lang = state.lang;
+  const turns = getAiTurns(lesson, lang);
+  const currentTurn = turns[Math.min(state.aiChatTurn, turns.length - 1)];
+
+  const sim = calcSimilarity(currentTurn.hint, clean);
+  const usedVocab = lesson.words.some(w => normalizeStr(clean).includes(normalizeStr(w[lang][0])));
+  const finalScore = Math.min(100, Math.max(sim, usedVocab ? 85 : 55));
+
+  const feedback = finalScore >= 80
+    ? `🌟 Phản xạ rất tự nhiên (${finalScore}%)! Gợi ý câu mẫu: ${currentTurn.hint}`
+    : `👍 Khá tốt (${finalScore}%)! Bạn có thể tham khảo cách nói tự nhiên hơn: ${currentTurn.hint}`;
+
+  state.aiChatMessages.push({
+    sender: "user",
+    text: clean,
+    feedback
+  });
+
+  state.aiChatTurn++;
+  if (state.aiChatTurn < turns.length) {
+    const next = turns[state.aiChatTurn];
+    state.aiChatMessages.push({
+      sender: "ai",
+      text: next.q,
+      read: next.read,
+      vi: next.vi,
+      hint: next.hint
+    });
+    renderContent();
+    speakText(next.q);
+  } else {
+    const doneMsg = lang === "ja"
+      ? "おつかれさまでした！とても じょうずに はなせましたね。"
+      : lang === "en"
+      ? "Well done! You completed this AI conversation session!"
+      : "辛苦了！你完成了本次AI自由对话练习！";
+    state.aiChatMessages.push({
+      sender: "ai",
+      text: doneMsg,
+      read: "Hoàn thành phiên giao tiếp với Gia sư AI",
+      vi: "Chúc mừng! Bạn đã hoàn thành xuất sắc phiên giao tiếp cùng AI.",
+      hint: ""
+    });
+    markCompleted(lesson.id);
+    renderContent();
+    speakText(doneMsg);
   }
 }
 
@@ -1111,7 +1602,11 @@ function markCompleted(lessonId) {
 }
 
 function updateProgress() {
-  document.getElementById("progressPill").textContent = `Đã hoàn thành: ${state.completed.length} / ${LESSONS.length * 3}`;
+  const total = LESSONS.length * 3;
+  const done = state.completed.length;
+  const pct = Math.min(100, Math.round((done / total) * 100));
+  document.getElementById("progressPill").textContent = `${done} / ${total}`;
+  document.getElementById("progressBarFill").style.width = `${pct}%`;
 }
 
 function getFilteredLessons() {
@@ -1122,13 +1617,13 @@ function getFilteredLessons() {
 function renderLevelBar() {
   const cfg = LANG_CONFIG[state.lang];
   const bar = document.getElementById("levelBar");
-  const pills = [{ id: "ALL", label: `Tất cả (${LESSONS.length})` }];
+  const pills = [{ id: "ALL", tierCls: "", label: `🌈 Tất cả (${LESSONS.length})` }];
   for (let t = 1; t <= 6; t++) {
     const count = LESSONS.filter(l => l.tier === t).length;
-    pills.push({ id: String(t), label: `${cfg.levels[t].code} ${cfg.levels[t].name} (${count})` });
+    pills.push({ id: String(t), tierCls: `tier-${t}`, label: `${cfg.levels[t].code} • ${cfg.levels[t].name} (${count})` });
   }
   bar.innerHTML = pills.map(p => `
-    <button class="level-pill ${String(state.tier) === p.id ? 'active' : ''}" data-tier="${p.id}">${p.label}</button>
+    <button class="level-pill ${p.tierCls} ${String(state.tier) === p.id ? 'active' : ''}" data-tier="${p.id}">${p.label}</button>
   `).join("");
   bar.querySelectorAll(".level-pill").forEach(btn => {
     btn.onclick = () => {
@@ -1151,18 +1646,19 @@ function renderSidebar() {
     const done = state.completed.includes(`${state.lang}:${l.id}`);
     const lv = cfg.levels[l.tier];
     return `
-      <button class="lesson-item ${state.lessonId === l.id ? 'active' : ''}" data-id="${l.id}">
+      <button class="lesson-item tier-${l.tier} ${state.lessonId === l.id ? 'active' : ''}" data-id="${l.id}">
         <div>
           <span class="lesson-meta">${lv.code} • ${lv.name}</span>
           <div class="lesson-title">${l.title[state.lang]}</div>
           <div class="lesson-sub">${l.words.length} từ vựng • Kế hoạch bài học</div>
         </div>
-        <span>${done ? '✅' : '⚪'}</span>
+        <span style="font-size:1.05rem;">${done ? '✅' : '⚪'}</span>
       </button>
     `;
   }).join("");
   container.querySelectorAll(".lesson-item").forEach(btn => {
     btn.onclick = () => {
+      stopRoleplay();
       state.lessonId = btn.dataset.id;
       state.lastStatus = "";
       renderSidebar();
@@ -1184,39 +1680,39 @@ function renderContent() {
   const cfg = LANG_CONFIG[lang];
   const lv = cfg.levels[lesson.tier];
   const panel = document.getElementById("contentPanel");
-  panel.className = `content-panel ${state.showRead ? '' : 'hide-read'} ${state.showVi ? '' : 'hide-vi'}`;
+  panel.className = `content-panel tier-${lesson.tier} ${state.showRead ? '' : 'hide-read'} ${state.showVi ? '' : 'hide-vi'}`;
   const exKey = lang === "ja" ? "exJa" : lang === "en" ? "exEn" : "exZh";
 
   let bodyHtml = "";
   if (state.tab === "plan") {
     bodyHtml = `
       <div class="plan-grid">
-        <div class="plan-card">
+        <div class="plan-card p-obj">
           <h3>🎯 Mục tiêu bài học</h3>
           <ul>
             ${lesson.plan.objectives.map(o => `<li>${o}</li>`).join("")}
           </ul>
         </div>
-        <div class="plan-card">
+        <div class="plan-card p-gram">
           <h3>📐 Ngữ pháp & Cấu trúc (${cfg.name})</h3>
-          <p style="font-size:0.88rem;">${lesson.grammar[lang]}</p>
+          <p style="font-size:0.88rem;color:#334155;">${lesson.grammar[lang]}</p>
         </div>
-        <div class="plan-card">
+        <div class="plan-card p-pron">
           <h3>🗣️ Trọng tâm phát âm (${cfg.readLabel})</h3>
-          <p style="font-size:0.88rem;">${lesson.plan.pronunciation[lang]}</p>
+          <p style="font-size:0.88rem;color:#334155;">${lesson.plan.pronunciation[lang]}</p>
         </div>
       </div>
-      <div class="plan-card">
+      <div class="plan-card p-flow">
         <h3>⏱️ Tiến trình dạy & tự học đề xuất (30 phút)</h3>
         <div class="flow-steps">
-          <div class="flow-step"><strong>1. Khởi động (5')</strong>Nghe trước đoạn hội thoại mẫu và đoán ngữ cảnh giao tiếp.</div>
-          <div class="flow-step"><strong>2. Từ vựng & Phát âm (10')</strong>Nghe chậm 0.7x, đọc lại từng từ vào Micro đến khi đạt ≥ 75%.</div>
-          <div class="flow-step"><strong>3. Đóng vai hội thoại (10')</strong>Nghe cả đoạn, sau đó bấm Micro đóng vai lần lượt nhân vật A và B.</div>
-          <div class="flow-step"><strong>4. Phản xạ & Kiểm tra (5')</strong>Tắt nghĩa Việt, trả lời câu hỏi phản xạ và hoàn thành bài trắc nghiệm.</div>
+          <div class="flow-step"><span class="flow-num fn-1">1</span><strong>Khởi động (5')</strong>Nghe trước đoạn hội thoại mẫu và đoán ngữ cảnh giao tiếp.</div>
+          <div class="flow-step"><span class="flow-num fn-2">2</span><strong>Từ vựng & Phát âm (10')</strong>Nghe chậm 0.7x, đọc lại từng từ vào Micro đến khi đạt ≥ 75%.</div>
+          <div class="flow-step"><span class="flow-num fn-3">3</span><strong>Đóng vai hội thoại (10')</strong>Nghe cả đoạn, sau đó bấm Micro đóng vai lần lượt nhân vật A và B.</div>
+          <div class="flow-step"><span class="flow-num fn-4">4</span><strong>Phản xạ & Kiểm tra (5')</strong>Tắt nghĩa Việt, trả lời câu hỏi phản xạ và hoàn thành bài trắc nghiệm.</div>
         </div>
       </div>
-      <div style="margin-top:14px;text-align:right;">
-        <button class="btn btn-speak" id="startVocabBtn">Bắt đầu học Từ vựng ngay →</button>
+      <div style="margin-top:16px;text-align:right;">
+        <button class="btn btn-speak" style="padding:10px 18px;font-size:0.88rem;" id="startVocabBtn">Bắt đầu học Từ vựng ngay →</button>
       </div>
     `;
   } else if (state.tab === "vocab") {
@@ -1230,7 +1726,7 @@ function renderContent() {
             <div class="vocab-card">
               <div>
                 <div class="vocab-top">
-                  <div class="vocab-emoji">${w.e}</div>
+                  <div class="vocab-emoji em-${i % 6}">${w.e}</div>
                   <div>
                     <div class="vocab-word">${txt}</div>
                     <div class="vocab-read">${read}</div>
@@ -1251,25 +1747,50 @@ function renderContent() {
       </div>
     `;
   } else if (state.tab === "dialogue") {
+    const avgScore = state.roleplayScores.length
+      ? Math.round(state.roleplayScores.reduce((a, b) => a + b, 0) / state.roleplayScores.length)
+      : 0;
     bodyHtml = `
-      <div style="margin-bottom:12px;">
-        <button class="btn btn-speak" id="playAllDial">▶️ Nghe cả đoạn hội thoại (${cfg.name})</button>
+      <div class="roleplay-toolbar">
+        <button class="btn btn-listen" id="playAllDial">▶️ Nghe cả đoạn</button>
+        <button class="btn btn-speak" id="startRpA">🤖 Đóng vai A (AI đóng B)</button>
+        <button class="btn btn-speak" id="startRpB">🤖 Đóng vai B (AI đóng A)</button>
+        ${state.roleplayActive ? `<button class="btn" style="background:#fee2e2;color:#b91c1c;" id="stopRpBtn">⏹️ Dừng đóng vai</button>` : ""}
       </div>
+
+      ${state.roleplayActive ? `
+        <div class="roleplay-banner">
+          <span>🎭 Đang đóng vai nhân vật <strong>${state.roleplayUserRole}</strong> • Lượt ${state.roleplayStep + 1} / ${lesson.dialogue.length}</span>
+          <div style="display:flex;gap:6px;flex:1;max-width:360px;">
+            <input type="text" id="rpFallbackInput" class="chat-text-input" placeholder="Hoặc gõ câu thoại nếu không dùng Mic..." />
+            <button class="btn btn-speak" id="rpFallbackSend">Gửi</button>
+          </div>
+        </div>
+      ` : ""}
+
+      ${state.roleplayDone ? `
+        <div class="rp-summary">
+          🎉 Hoàn thành đối thoại cùng AI! Điểm phát âm trung bình: ${avgScore}% • Đã lưu tiến độ bài học.
+        </div>
+      ` : ""}
+
       <div class="dialogue-list">
         ${lesson.dialogue.map((d, i) => {
           const [txt, read] = d[lang];
           const keyId = `${lesson.id}_${lang}_d_${i}`;
+          const isCurrent = state.roleplayActive && state.roleplayStep === i;
+          const isDone = state.roleplayActive && i < state.roleplayStep;
           return `
-            <div class="dialogue-row ${d.role === 'B' ? 'role-b' : ''}">
+            <div class="dialogue-row ${d.role === 'B' ? 'role-b' : ''} ${isCurrent ? 'rp-active' : ''} ${isDone ? 'rp-done' : ''}">
               <div class="avatar-badge">${d.role}</div>
               <div style="flex:1;">
-                <div style="font-size:1.04rem;font-weight:700;">${txt}</div>
-                <div class="dial-read" style="font-size:0.84rem;color:var(--primary);font-weight:600;">${read}</div>
+                <div style="font-size:1.05rem;font-weight:800;">${txt}</div>
+                <div class="dial-read" style="font-size:0.84rem;color:var(--primary);font-weight:700;">${read}</div>
                 <div class="dial-vi" style="font-size:0.87rem;color:var(--muted);">${d.vi}</div>
                 ${renderScoreTag(keyId)}
-                <div class="card-actions" style="margin-top:8px;">
+                <div class="card-actions" style="margin-top:9px;">
                   <button class="btn btn-listen" onclick="speakText('${txt.replace(/'/g,"\\'")}')">🔊 Nghe</button>
-                  <button class="btn btn-speak" onclick="startRecognize('${txt.replace(/'/g,"\\'")}', '${keyId}', this)">🎙️ Đóng vai đọc</button>
+                  <button id="rpMic_${i}" class="btn btn-speak" onclick="startRecognize('${txt.replace(/'/g,"\\'")}', '${keyId}', this)">🎙️ Đóng vai đọc</button>
                 </div>
               </div>
             </div>
@@ -1278,38 +1799,60 @@ function renderContent() {
       </div>
     `;
   } else if (state.tab === "reflex") {
-    const qTxt = lesson.reflexQ[lang];
-    const sample = lesson.words[0][exKey];
-    const keyId = `${lesson.id}_${lang}_reflex`;
+    ensureAiChatInitialized(lesson, lang);
+    const turns = getAiTurns(lesson, lang);
+    const activeTurn = turns[Math.min(state.aiChatTurn, turns.length - 1)];
     bodyHtml = `
-      <div class="reflex-box">
-        <div style="font-size:0.84rem;color:var(--muted);font-weight:700;margin-bottom:6px;">CÂU HỎI PHẢN XẠ (${cfg.name.toUpperCase()})</div>
-        <div style="font-size:1.3rem;font-weight:800;margin-bottom:4px;">${qTxt}</div>
-        <div class="dial-vi" style="color:var(--muted);margin-bottom:14px;">${lesson.reflexQ.vi}</div>
-        <div class="card-actions" style="justify-content:center;margin-bottom:14px;">
-          <button class="btn btn-listen" onclick="speakText('${qTxt.replace(/'/g,"\\'")}')">🔊 Nghe câu hỏi</button>
-          <button class="btn btn-speak" onclick="startRecognize('${sample.replace(/'/g,"\\'")}', '${keyId}', this)">🎙️ Nói câu trả lời</button>
+      <div class="ai-chat-shell">
+        <div class="ai-chat-header">
+          <div>
+            <strong>🤖 Gia sư AI — Giao tiếp tự do (${cfg.name})</strong>
+            <div style="font-size:0.78rem;opacity:0.9;">Chủ đề: ${lesson.title[lang]}</div>
+          </div>
+          <button class="btn" style="background:rgba(255,255,255,0.22);color:#fff;" id="resetAiChatBtn">🔄 Bắt đầu lại</button>
         </div>
-        <div style="font-size:0.88rem;background:#fff;border:1px solid var(--border);padding:10px;border-radius:10px;display:inline-block;">
-          <strong>Gợi ý trả lời:</strong> ${sample}
+        <div class="ai-chat-messages" id="aiChatMessages">
+          ${state.aiChatMessages.map(m => m.sender === "ai" ? `
+            <div class="chat-msg ai">
+              <div style="font-weight:800;font-size:0.98rem;">🤖 ${m.text}</div>
+              <div class="dial-read" style="font-size:0.8rem;color:var(--primary);margin-top:2px;">${m.read}</div>
+              <div class="dial-vi" style="font-size:0.82rem;color:var(--muted);margin-top:2px;">${m.vi}</div>
+              <div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+                <button class="btn btn-listen" onclick="speakText('${m.text.replace(/'/g,"\\'")}')">🔊 Nghe AI</button>
+                ${m.hint ? `<span style="font-size:0.78rem;color:var(--muted);">💡 Gợi ý: <strong>${m.hint}</strong></span>` : ""}
+              </div>
+            </div>
+          ` : `
+            <div class="chat-msg user">
+              <div style="font-weight:700;">👤 ${m.text}</div>
+              ${m.feedback ? `<div class="chat-feedback">${m.feedback}</div>` : ""}
+            </div>
+          `).join("")}
         </div>
-        <div style="margin-top:10px;">${renderScoreTag(keyId)}</div>
+        <div class="ai-chat-inputbar">
+          <button class="btn btn-speak" id="aiChatMicBtn">🎙️ Nói trả lời AI</button>
+          <input type="text" id="aiChatTextInput" class="chat-text-input" placeholder="Hoặc gõ câu trả lời bằng ${cfg.name} rồi nhấn Gửi..." />
+          <button class="btn btn-listen" id="aiChatSendBtn">Gửi ➤</button>
+        </div>
       </div>
     `;
   } else {
-    const idx = Math.floor(Math.random() * Math.min(4, lesson.words.length));
-    const correctWord = lesson.words[idx];
-    const options = [...lesson.words].slice(0, Math.min(4, lesson.words.length));
+    const pool = [...lesson.words].slice(0, Math.min(4, lesson.words.length));
+    const idx = state.quizSeed % pool.length;
+    const correctWord = pool[idx];
     bodyHtml = `
       <div class="quiz-box">
-        <div style="font-size:0.84rem;color:var(--muted);font-weight:700;margin-bottom:8px;">KIỂM TRA NGHE & CHỌN NGHĨA ĐÚNG (${cfg.name.toUpperCase()})</div>
-        <button class="btn btn-speak" style="font-size:1rem;padding:10px 20px;" onclick="speakText('${correctWord[lang][0].replace(/'/g,"\\'")}')">🔊 Bấm nghe từ cần tìm</button>
+        <div style="font-size:0.8rem;color:var(--primary);font-weight:800;letter-spacing:0.06em;margin-bottom:10px;">✅ KIỂM TRA NGHE & CHỌN NGHĨA ĐÚNG (${cfg.name.toUpperCase()})</div>
+        <button class="btn btn-speak" style="font-size:0.98rem;padding:12px 24px;" onclick="speakText('${correctWord[lang][0].replace(/'/g,"\\'")}')">🔊 Bấm nghe từ cần tìm</button>
         <div class="quiz-options">
-          ${options.map(opt => `
+          ${pool.map(opt => `
             <button class="quiz-opt" data-ok="${opt.vi === correctWord.vi ? '1' : '0'}">${opt.e} ${opt.vi}</button>
           `).join("")}
         </div>
-        <div id="quizResult" style="margin-top:14px;font-weight:700;"></div>
+        <div id="quizResult" style="margin-top:16px;font-weight:800;font-size:0.94rem;"></div>
+        <div style="margin-top:14px;">
+          <button class="btn btn-listen" id="nextQuizBtn">🔄 Đổi câu hỏi khác</button>
+        </div>
       </div>
     `;
   }
@@ -1319,25 +1862,26 @@ function renderContent() {
       <div>
         <span class="lesson-meta">${cfg.name} • ${lv.code} (${lv.name})</span>
         <h2>${lesson.title[lang]}</h2>
-        <span class="grammar-badge">${lesson.grammar[lang]}</span>
+        <span class="grammar-badge">📐 ${lesson.grammar[lang]}</span>
       </div>
       <div class="toggles">
-        <button class="chip-btn ${state.rate === 0.7 ? 'active' : ''}" id="rateBtn">Tốc độ: ${state.rate}x</button>
-        <button class="chip-btn ${state.showRead ? 'active' : ''}" id="readBtn">${cfg.readLabel}</button>
-        <button class="chip-btn ${state.showVi ? 'active' : ''}" id="viBtn">Nghĩa Việt</button>
+        <button class="chip-btn ${state.rate === 0.7 ? 'active' : ''}" id="rateBtn">🐢 Tốc độ: ${state.rate}x</button>
+        <button class="chip-btn ${state.showRead ? 'active' : ''}" id="readBtn">🔤 ${cfg.readLabel}</button>
+        <button class="chip-btn ${state.showVi ? 'active' : ''}" id="viBtn">🇻🇳 Nghĩa Việt</button>
       </div>
     </div>
 
     <div class="tabs">
       <button class="tab-btn ${state.tab==='plan'?'active':''}" data-tab="plan">📋 Kế hoạch bài học</button>
       <button class="tab-btn ${state.tab==='vocab'?'active':''}" data-tab="vocab">📚 Từ vựng (${lesson.words.length})</button>
-      <button class="tab-btn ${state.tab==='dialogue'?'active':''}" data-tab="dialogue">💬 Hội thoại</button>
-      <button class="tab-btn ${state.tab==='reflex'?'active':''}" data-tab="reflex">⚡ Phản xạ</button>
+      <button class="tab-btn ${state.tab==='dialogue'?'active':''}" data-tab="dialogue">💬 Hội thoại & Đóng vai AI</button>
+      <button class="tab-btn ${state.tab==='reflex'?'active':''}" data-tab="reflex">🤖 Giao tiếp với AI</button>
       <button class="tab-btn ${state.tab==='quiz'?'active':''}" data-tab="quiz">✅ Kiểm tra</button>
     </div>
 
     <div class="voice-live-box" id="voiceLiveBox">
-      <strong>🎙️ Trạng thái Micro (${cfg.name}):</strong> ${state.lastStatus || "Bấm nút Nói ở bất kỳ thẻ nào để bắt đầu chấm điểm phát âm."}
+      <span>🎙️</span>
+      <div><strong>Trạng thái Micro (${cfg.name}):</strong> ${state.lastStatus || "Bấm nút Nói ở bất kỳ thẻ nào để bắt đầu chấm điểm phát âm."}</div>
     </div>
 
     ${bodyHtml}
@@ -1351,14 +1895,52 @@ function renderContent() {
   const startVocabBtn = document.getElementById("startVocabBtn");
   if (startVocabBtn) startVocabBtn.onclick = () => { state.tab = "vocab"; renderContent(); };
 
+  const nextQuizBtn = document.getElementById("nextQuizBtn");
+  if (nextQuizBtn) nextQuizBtn.onclick = () => { state.quizSeed++; renderContent(); };
+
   const playAllBtn = document.getElementById("playAllDial");
   if (playAllBtn) {
     playAllBtn.onclick = () => {
+      stopRoleplay();
       const sep = lang === "en" ? ". " : "。";
       const fullText = lesson.dialogue.map(d => d[lang][0]).join(sep);
       speakText(fullText);
     };
   }
+
+  const startRpA = document.getElementById("startRpA");
+  if (startRpA) startRpA.onclick = () => startRoleplay("A");
+  const startRpB = document.getElementById("startRpB");
+  if (startRpB) startRpB.onclick = () => startRoleplay("B");
+  const stopRpBtn = document.getElementById("stopRpBtn");
+  if (stopRpBtn) stopRpBtn.onclick = () => { stopRoleplay(); renderContent(); };
+  const rpFallbackSend = document.getElementById("rpFallbackSend");
+  if (rpFallbackSend) rpFallbackSend.onclick = submitRoleplayFallback;
+
+  const resetAiChatBtn = document.getElementById("resetAiChatBtn");
+  if (resetAiChatBtn) {
+    resetAiChatBtn.onclick = () => {
+      ensureAiChatInitialized(lesson, lang, true);
+      renderContent();
+      speakText(state.aiChatMessages[0].text);
+    };
+  }
+  const aiChatMicBtn = document.getElementById("aiChatMicBtn");
+  if (aiChatMicBtn) {
+    aiChatMicBtn.onclick = () => {
+      const turns = getAiTurns(lesson, lang);
+      const cur = turns[Math.min(state.aiChatTurn, turns.length - 1)];
+      startRecognize(cur.hint, null, aiChatMicBtn, (transcript) => handleAiChatReply(transcript));
+    };
+  }
+  const aiChatSendBtn = document.getElementById("aiChatSendBtn");
+  const aiChatTextInput = document.getElementById("aiChatTextInput");
+  if (aiChatSendBtn && aiChatTextInput) {
+    aiChatSendBtn.onclick = () => handleAiChatReply(aiChatTextInput.value);
+    aiChatTextInput.onkeydown = (e) => { if (e.key === "Enter") handleAiChatReply(aiChatTextInput.value); };
+  }
+  const chatBox = document.getElementById("aiChatMessages");
+  if (chatBox) chatBox.scrollTop = chatBox.scrollHeight;
 
   panel.querySelectorAll(".quiz-opt").forEach(opt => {
     opt.onclick = () => {
@@ -1366,18 +1948,19 @@ function renderContent() {
       opt.classList.add(ok ? "correct" : "wrong");
       const res = document.getElementById("quizResult");
       if (ok) {
-        res.textContent = "Chính xác! Đã lưu hoàn thành bài học.";
-        res.style.color = "#166534";
+        res.textContent = "🎉 Chính xác! Đã lưu hoàn thành bài học.";
+        res.style.color = "#15803d";
         markCompleted(lesson.id);
       } else {
-        res.textContent = "Chưa đúng rồi, hãy bấm nghe lại nhé!";
-        res.style.color = "#991b1b";
+        res.textContent = "❌ Chưa đúng rồi, hãy bấm nghe lại nhé!";
+        res.style.color = "#b91c1c";
       }
     };
   });
 }
 
 function switchLanguage(newLang) {
+  stopRoleplay();
   state.lang = newLang;
   document.body.dataset.lang = newLang;
   document.getElementById("headerTitle").textContent = LANG_CONFIG[newLang].headerTitle;
