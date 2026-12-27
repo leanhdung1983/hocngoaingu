@@ -1,5 +1,21 @@
 import { useEffect, useState, type ChangeEvent } from "react";
 import { api, setAuthSession, type AuthUser, type SrsDueItem } from "./api";
+import {
+  IconBook,
+  IconBrand,
+  IconCheck,
+  IconClock,
+  IconDownload,
+  IconEye,
+  IconLayers,
+  IconLock,
+  IconSend,
+  IconSparkle,
+  IconSwap,
+  IconUpload,
+  IconUser,
+  IconVolume,
+} from "./components/Icons";
 import type {
   Curriculum,
   FlowStepState,
@@ -9,10 +25,10 @@ import type {
   VocabItem,
 } from "./types";
 
-const LANG_LABEL: Record<LanguageCode, string> = {
-  en: "English (CEFR)",
-  zh: "中文 (HSK 3.0)",
-  ja: "日本語 (JLPT)",
+const LANG_META: Record<LanguageCode, { label: string; short: string; color: string }> = {
+  en: { label: "English", short: "CEFR", color: "var(--lang-en)" },
+  zh: { label: "中文", short: "HSK 3.0", color: "var(--lang-zh)" },
+  ja: { label: "日本語", short: "JLPT", color: "var(--lang-ja)" },
 };
 
 type ViewTab = "learn" | "srs" | "account";
@@ -30,7 +46,7 @@ function speakText(text: string, locale: string, rate: number) {
 function formatPronunciation(item: VocabItem): string {
   const p = item.pronunciation;
   if (!p) return "";
-  return [p.ipa, p.pinyin, p.tone_pattern ? `[thanh ${p.tone_pattern}]` : "", p.kana, p.romaji]
+  return [p.ipa, p.pinyin, p.tone_pattern ? `Thanh ${p.tone_pattern}` : "", p.kana, p.romaji]
     .filter(Boolean)
     .join(" · ");
 }
@@ -60,11 +76,9 @@ export function App() {
     results: Array<{ question_id: string; correct: boolean; explanation_vi: string }>;
   } | null>(null);
 
-  // SRS state
   const [srsDue, setSrsDue] = useState<SrsDueItem[]>([]);
   const [srsRevealed, setSrsRevealed] = useState(false);
 
-  // Auth state (token kept in memory only per ADR-0004)
   const [user, setUser] = useState<AuthUser | null>(null);
   const [authMode, setAuthMode] = useState<"login" | "register">("register");
   const [email, setEmail] = useState("");
@@ -82,21 +96,15 @@ export function App() {
       .listLessons(lang)
       .then((list) => {
         setLessons(list);
-        if (list.length > 0) {
-          return loadLesson(list[0].lesson_id);
-        }
+        if (list.length > 0) return loadLesson(list[0].lesson_id);
         setLesson(null);
       })
       .catch((e) => setError(e.message));
-    if (view === "srs") {
-      refreshSrs(lang);
-    }
+    if (view === "srs") refreshSrs(lang);
   }, [lang]);
 
   useEffect(() => {
-    if (view === "srs") {
-      refreshSrs(lang);
-    }
+    if (view === "srs") refreshSrs(lang);
   }, [view]);
 
   async function loadLesson(lessonId: string) {
@@ -113,8 +121,7 @@ export function App() {
   async function refreshSrs(languageCode: LanguageCode) {
     setSrsRevealed(false);
     try {
-      const items = await api.getSrsDue(languageCode);
-      setSrsDue(items);
+      setSrsDue(await api.getSrsDue(languageCode));
     } catch (e) {
       setError((e as Error).message);
     }
@@ -209,7 +216,7 @@ export function App() {
       setAuthSession(res.access_token, res.user.user_id);
       setUser(res.user);
       setPassword("");
-      setStatusMsg(`Xin chào ${res.user.display_name}! Dữ liệu học cục bộ đã được gộp vào tài khoản JSON.`);
+      setStatusMsg(`Xin chào ${res.user.display_name}! Tiến trình học ẩn danh đã được gộp vào tài khoản.`);
       if (lesson) await loadLesson(lesson.lesson_id);
     } catch (e) {
       setError((e as Error).message);
@@ -220,64 +227,85 @@ export function App() {
     await api.logout().catch(() => {});
     setAuthSession(null, null);
     setUser(null);
-    setStatusMsg("Đã đăng xuất (quay về chế độ cục bộ ẩn danh).");
+    setStatusMsg("Đã đăng xuất — quay về chế độ cục bộ ẩn danh.");
   }
 
   const activeStep = lesson?.learning_flow.find((s) => s.step_id === activeStepId);
   const currentCurriculum = curricula.find((c) => c.language_code === lang);
+  const totalVocab = lesson?.vocabulary_set.length ?? 0;
+  const vocabPercent = totalVocab > 0 ? Math.round((seenIds.size / totalVocab) * 100) : 0;
   const currentDue = srsDue[0];
 
   return (
-    <div className="app">
-      <header className="header">
+    <div className="app-shell">
+      {/* Sticky Header */}
+      <header className="topbar">
         <div className="brand">
-          <h1>Polyglot Voice Studio 4.0</h1>
-          <p>
-            JSON-only (không SQL) · Vocabulary-first ·{" "}
-            {currentCurriculum
-              ? `${currentCurriculum.code} (${currentCurriculum.framework_version})`
-              : "Đang tải..."}
-            {user ? ` · ${user.display_name}` : " · Chế độ ẩn danh"}
-          </p>
+          <div className="brand-mark">
+            <IconBrand size={22} />
+          </div>
+          <div>
+            <h1>Polyglot Voice Studio</h1>
+            <p className="brand-sub">
+              <span>
+                {currentCurriculum
+                  ? `${currentCurriculum.code} (${currentCurriculum.framework_version})`
+                  : "Đang tải chương trình"}
+              </span>
+              <span>·</span>
+              <span>{user ? user.display_name : "Học cục bộ ẩn danh"}</span>
+            </p>
+          </div>
         </div>
-        <div className="lang-tabs" role="tablist" aria-label="Chọn ngôn ngữ">
+
+        <div className="lang-switcher" role="tablist" aria-label="Chọn ngôn ngữ học">
           {(["en", "zh", "ja"] as LanguageCode[]).map((code) => (
             <button
               key={code}
-              className={`btn ${lang === code ? "btn-active" : ""}`}
+              role="tab"
+              aria-selected={lang === code}
+              className={`lang-pill ${lang === code ? "active" : ""}`}
               onClick={() => setLang(code)}
             >
-              {LANG_LABEL[code]}
+              <span className="lang-dot" style={{ background: LANG_META[code].color }} />
+              <span>{LANG_META[code].label}</span>
             </button>
           ))}
         </div>
       </header>
 
-      <nav className="row" style={{ marginBottom: 14, marginTop: 0 }}>
-        <button className={`btn ${view === "learn" ? "btn-primary" : ""}`} onClick={() => setView("learn")}>
-          Học bài
+      {/* Primary Navigation */}
+      <nav className="main-nav" aria-label="Điều hướng chính">
+        <button className={`nav-tab ${view === "learn" ? "active" : ""}`} onClick={() => setView("learn")}>
+          <IconBook size={17} /> Học bài
         </button>
-        <button className={`btn ${view === "srs" ? "btn-primary" : ""}`} onClick={() => setView("srs")}>
-          Ôn tập SRS
+        <button className={`nav-tab ${view === "srs" ? "active" : ""}`} onClick={() => setView("srs")}>
+          <IconLayers size={17} /> Ôn tập SRS
         </button>
-        <button className={`btn ${view === "account" ? "btn-primary" : ""}`} onClick={() => setView("account")}>
-          Tài khoản & Sao lưu JSON
+        <button className={`nav-tab ${view === "account" ? "active" : ""}`} onClick={() => setView("account")}>
+          <IconUser size={17} /> Tài khoản & Sao lưu
         </button>
       </nav>
 
-      {error && <div className="error-box">Lỗi: {error}</div>}
+      {error && (
+        <div className="alert alert-error" role="alert">
+          Lỗi: {error}
+        </div>
+      )}
       {statusMsg && (
-        <div className="card" style={{ borderColor: "var(--success)", background: "var(--success-soft)", padding: "10px 14px" }}>
+        <div className="alert alert-success" role="status">
           {statusMsg}
         </div>
       )}
 
+      {/* VIEW: LEARN */}
       {view === "learn" && lessons.length > 0 && (
         <>
-          <div className="card">
-            <div className="row" style={{ justifyContent: "space-between", marginTop: 0 }}>
-              <div className="row" style={{ marginTop: 0 }}>
+          <section className="card hero-card">
+            <div className="hero-top">
+              <div className="row">
                 <select
+                  className="lesson-select"
                   aria-label="Chọn bài học"
                   value={lesson?.lesson_id ?? ""}
                   onChange={(e) => loadLesson(e.target.value)}
@@ -288,111 +316,179 @@ export function App() {
                     </option>
                   ))}
                 </select>
-                {lesson && (
-                  <span className="badge">
-                    {lesson.framework} {lesson.level} · {lesson.content_review_status}
-                  </span>
-                )}
               </div>
-              <span className="note">
-                Đã xem từ vựng: {seenIds.size}/{lesson?.vocabulary_set.length ?? 0}
-              </span>
+              {lesson && (
+                <div className="meta-badges">
+                  <span className="badge">
+                    {lesson.framework} {lesson.level}
+                  </span>
+                  {lesson.estimated_minutes && (
+                    <span className="badge">
+                      <IconClock size={13} /> {lesson.estimated_minutes} phút
+                    </span>
+                  )}
+                  <span className={`badge ${lesson.content_review_status === "published" ? "badge-ok" : "badge-warn"}`}>
+                    {lesson.content_review_status === "published" ? "Đã duyệt" : "Bản mẫu (draft)"}
+                  </span>
+                </div>
+              )}
             </div>
 
             {lesson && (
-              <ul style={{ margin: "8px 0 0", paddingLeft: 18, fontSize: "0.9rem" }}>
+              <ul className="can-do-list">
                 {lesson.can_do.map((c, i) => (
-                  <li key={i}>{c}</li>
+                  <li key={i} className="can-do-chip">
+                    <IconSparkle size={14} /> {c}
+                  </li>
                 ))}
               </ul>
             )}
 
-            <div className="step-bar">
-              {flow.map((st) => (
-                <button
-                  key={st.step_id}
-                  className={`btn ${activeStepId === st.step_id ? "btn-primary" : ""}`}
-                  disabled={!st.unlocked}
-                  onClick={() => setActiveStepId(st.step_id)}
-                  title={st.unlocked ? "" : "Hoàn thành bước trước và checkpoint từ vựng để mở"}
-                >
-                  {st.unlocked ? (st.status === "completed" ? "✓ " : "") : "🔒 "}
-                  {st.title || st.type}
-                </button>
-              ))}
+            <div className="progress-wrap">
+              <div className="progress-label">
+                <span>Tiến độ từ vựng bài này</span>
+                <span>
+                  {seenIds.size}/{totalVocab} từ ({vocabPercent}%)
+                </span>
+              </div>
+              <div className="progress-track" role="progressbar" aria-valuenow={vocabPercent} aria-valuemin={0} aria-valuemax={100}>
+                <div className="progress-fill" style={{ width: `${vocabPercent}%` }} />
+              </div>
             </div>
 
-            <div className="toggles">
-              <label>
-                <input type="checkbox" checked={showPron} onChange={(e) => setShowPron(e.target.checked)} />{" "}
+            <div className="stepper" role="tablist" aria-label="Các bước học">
+              {flow.map((st, idx) => {
+                const stateClass =
+                  activeStepId === st.step_id
+                    ? "active"
+                    : st.status === "completed"
+                      ? "completed"
+                      : st.unlocked
+                        ? "unlocked"
+                        : "";
+                return (
+                  <button
+                    key={st.step_id}
+                    className={`step-btn ${stateClass}`}
+                    disabled={!st.unlocked}
+                    onClick={() => setActiveStepId(st.step_id)}
+                    title={st.unlocked ? "" : "Hoàn thành bước trước và checkpoint từ vựng để mở"}
+                  >
+                    <span className="step-num">
+                      {!st.unlocked ? (
+                        <IconLock size={11} />
+                      ) : st.status === "completed" ? (
+                        <IconCheck size={12} />
+                      ) : (
+                        idx + 1
+                      )}
+                    </span>
+                    <span>{st.title || st.type}</span>
+                  </button>
+                );
+              })}
+            </div>
+
+            <div className="controls-bar">
+              <label className="switch-label">
+                <input type="checkbox" checked={showPron} onChange={(e) => setShowPron(e.target.checked)} />
                 Hiện phiên âm
               </label>
-              <label>
-                <input type="checkbox" checked={showVi} onChange={(e) => setShowVi(e.target.checked)} />{" "}
+              <label className="switch-label">
+                <input type="checkbox" checked={showVi} onChange={(e) => setShowVi(e.target.checked)} />
                 Hiện nghĩa Việt
               </label>
-              <label>
-                Tốc độ nghe:{" "}
+              <label className="row" style={{ gap: 6 }}>
+                <span>Tốc độ nghe</span>
                 <select value={rate} onChange={(e) => setRate(Number(e.target.value))}>
-                  <option value={0.7}>0.7x</option>
-                  <option value={0.9}>0.9x</option>
-                  <option value={1.0}>1.0x</option>
+                  <option value={0.7}>0.7x (Chậm)</option>
+                  <option value={0.9}>0.9x (Vừa)</option>
+                  <option value={1.0}>1.0x (Chuẩn)</option>
                 </select>
               </label>
             </div>
-          </div>
+          </section>
 
+          {/* STEP: VOCABULARY PREVIEW */}
           {lesson && activeStep?.type === "vocabulary_preview" && (
-            <div className="card">
-              <h2>Bước 1: Học từ vựng (bắt buộc trước hội thoại)</h2>
+            <section className="card">
+              <h2 className="card-title">Học từ vựng trước khi vào hội thoại</h2>
+              <p className="section-sub">
+                Chạm nút loa để nghe phát âm và đánh dấu tất cả {totalVocab} từ để mở bài kiểm tra nhanh.
+              </p>
               <div className="vocab-grid">
                 {lesson.vocabulary_set.map((item) => {
                   const isSeen = seenIds.has(item.vocabulary_id);
                   return (
-                    <div key={item.vocabulary_id} className={`vocab-card ${isSeen ? "seen" : ""}`}>
-                      <div className="vocab-term">{item.term}</div>
-                      {showPron && <div className="pron">{formatPronunciation(item)}</div>}
-                      {showVi && <div className="meaning">{item.meaning_vi}</div>}
-                      {item.pronunciation?.notes && <div className="note">{item.pronunciation.notes}</div>}
-                      {item.examples[0] && (
-                        <div className="note" style={{ marginTop: 8 }}>
-                          <div>Ví dụ: {item.examples[0].text}</div>
-                          {showVi && <div>→ {item.examples[0].translation_vi}</div>}
+                    <article key={item.vocabulary_id} className={`vocab-card ${isSeen ? "seen" : ""}`}>
+                      <div>
+                        <div className="vocab-head">
+                          <div className="vocab-term">{item.term}</div>
+                          <button
+                            className="audio-btn"
+                            aria-label={`Nghe phát âm ${item.term}`}
+                            onClick={() => {
+                              speakText(item.term, lesson.locale, rate);
+                              handleMarkSeen(item, true);
+                            }}
+                          >
+                            <IconVolume size={18} />
+                          </button>
                         </div>
-                      )}
-                      <div className="row">
+
+                        {showPron && <div className="pron-pill">{formatPronunciation(item)}</div>}
+                        {showVi && <div className="meaning-vi">{item.meaning_vi}</div>}
+                        {item.pronunciation?.notes && (
+                          <div className="phonetic-note">{item.pronunciation.notes}</div>
+                        )}
+                        {item.examples[0] && (
+                          <div className="example-box">
+                            <div>{item.examples[0].text}</div>
+                            {showVi && <div className="ex-vi">{item.examples[0].translation_vi}</div>}
+                          </div>
+                        )}
+                      </div>
+
+                      <div className="vocab-footer">
                         <button
-                          className="btn"
-                          onClick={() => {
-                            speakText(item.term, lesson.locale, rate);
-                            handleMarkSeen(item, true);
-                          }}
+                          className={`btn ${isSeen ? "btn-success" : "btn-soft"}`}
+                          onClick={() => handleMarkSeen(item, false)}
                         >
-                          Nghe từ
-                        </button>
-                        <button className="btn" onClick={() => handleMarkSeen(item, false)}>
-                          {isSeen ? "✓ Đã xem" : "Đánh dấu đã xem"}
+                          {isSeen ? (
+                            <>
+                              <IconCheck size={15} /> Đã xem
+                            </>
+                          ) : (
+                            "Đánh dấu đã xem"
+                          )}
                         </button>
                       </div>
-                    </div>
+                    </article>
                   );
                 })}
               </div>
-            </div>
+            </section>
           )}
 
+          {/* STEP: CHECKPOINT */}
           {lesson && activeStep?.type === "vocabulary_checkpoint" && (
-            <div className="card">
-              <h2>Kiểm tra nhanh từ vựng (ngưỡng mở khóa: {activeStep.payload?.pass_score ?? 80}%)</h2>
-              {(activeStep.payload?.questions ?? []).map((q) => (
-                <div key={q.question_id} className="turn-box">
-                  <strong>{q.prompt}</strong>
+            <section className="card">
+              <h2 className="card-title">Kiểm tra nhanh từ vựng</h2>
+              <p className="section-sub">
+                Đạt tối thiểu <strong>{activeStep.payload?.pass_score ?? 80}%</strong> để mở khóa ngữ pháp và hội thoại đóng vai A/B.
+              </p>
+
+              {(activeStep.payload?.questions ?? []).map((q, idx) => (
+                <div key={q.question_id} className="quiz-item">
+                  <div className="quiz-prompt">
+                    Câu {idx + 1}. {q.prompt}
+                  </div>
                   {q.kind === "listen_choose" && q.options && (
                     <div className="row">
                       {q.options.map((opt) => (
                         <button
                           key={opt.id}
-                          className={`btn ${cpAnswers[q.question_id] === opt.id ? "btn-active" : ""}`}
+                          className={`btn ${cpAnswers[q.question_id] === opt.id ? "btn-primary" : ""}`}
                           onClick={() => setCpAnswers((prev) => ({ ...prev, [q.question_id]: opt.id }))}
                         >
                           {opt.label}
@@ -401,23 +497,21 @@ export function App() {
                     </div>
                   )}
                   {q.kind === "fill_blank" && (
-                    <div className="row">
-                      <input
-                        type="text"
-                        placeholder="Nhập từ còn thiếu..."
-                        value={String(cpAnswers[q.question_id] ?? "")}
-                        onChange={(e) => setCpAnswers((prev) => ({ ...prev, [q.question_id]: e.target.value }))}
-                      />
-                    </div>
+                    <input
+                      type="text"
+                      placeholder="Nhập từ còn thiếu..."
+                      value={String(cpAnswers[q.question_id] ?? "")}
+                      onChange={(e) => setCpAnswers((prev) => ({ ...prev, [q.question_id]: e.target.value }))}
+                    />
                   )}
                   {q.kind === "match_pairs" && q.options && (
-                    <div style={{ marginTop: 8 }}>
+                    <div style={{ display: "grid", gap: 8 }}>
                       {q.options.map((opt) => {
                         const currentMap = (cpAnswers[q.question_id] as Record<string, string>) ?? {};
                         const possibleValues = Object.values((q.correct_answer as Record<string, string>) ?? {});
                         return (
                           <div key={opt.id} className="row">
-                            <span style={{ minWidth: 90, fontWeight: 600 }}>{opt.label}</span>
+                            <span style={{ minWidth: 110, fontWeight: 700 }}>{opt.label}</span>
                             <select
                               value={currentMap[opt.label] ?? ""}
                               onChange={(e) =>
@@ -441,77 +535,110 @@ export function App() {
                   )}
                 </div>
               ))}
+
               <button className="btn btn-primary" onClick={handleSubmitCheckpoint}>
-                Nộp bài kiểm tra
+                <IconCheck size={17} /> Nộp bài kiểm tra
               </button>
+
               {cpResult && (
-                <div style={{ marginTop: 12 }}>
-                  <span className={`badge ${cpResult.passed ? "badge-ok" : ""}`}>
-                    Điểm: {cpResult.score}% · {cpResult.passed ? "ĐẠT — Đã mở khóa bước tiếp theo" : "CHƯA ĐẠT — Thử lại"} ({cpResult.verified_by})
-                  </span>
-                  <ul>
+                <div className={`result-banner ${cpResult.passed ? "" : "fail"}`}>
+                  <strong>
+                    Điểm: {cpResult.score}% ·{" "}
+                    {cpResult.passed ? "Đạt! Đã mở khóa các bước tiếp theo." : "Chưa đạt — hãy xem lại và thử lại."}
+                  </strong>
+                  <ul style={{ margin: "8px 0 0", paddingLeft: 18 }}>
                     {cpResult.results.map((r) => (
                       <li key={r.question_id}>
-                        {r.correct ? "✓" : "✗"} {r.explanation_vi}
+                        {r.correct ? "Đúng: " : "Cần xem lại: "}
+                        {r.explanation_vi}
                       </li>
                     ))}
                   </ul>
                 </div>
               )}
-            </div>
+            </section>
           )}
 
+          {/* STEP: GRAMMAR */}
           {lesson && activeStep?.type === "grammar" && (
-            <div className="card">
-              <h2>Mẫu câu & ngữ pháp</h2>
+            <section className="card">
+              <h2 className="card-title">Mẫu câu & Ngữ pháp trọng tâm</h2>
+              <p className="section-sub">Lưu ý các điểm người học Việt Nam dễ nhầm lẫn.</p>
               {(activeStep.payload?.points ?? []).map((pt, i) => (
-                <div key={i} className="turn-box">
+                <div key={i} className="quiz-item">
                   <strong>{pt.title}</strong>
-                  <div className="pron">{pt.pattern}</div>
-                  <div className="note">{pt.note_vi}</div>
+                  <div className="pron-pill" style={{ display: "table", marginTop: 8 }}>
+                    {pt.pattern}
+                  </div>
+                  <p className="muted" style={{ marginBottom: 0 }}>
+                    {pt.note_vi}
+                  </p>
                 </div>
               ))}
-            </div>
+            </section>
           )}
 
+          {/* STEP: ROLEPLAY */}
           {lesson && activeStep?.type === "roleplay" && (
-            <div className="card">
-              <div className="row" style={{ justifyContent: "space-between", marginTop: 0 }}>
-                <h2>Đóng vai A/B — {activeStep.payload?.scenario}</h2>
-                <button className="btn" onClick={() => setLearnerRole((r) => (r === "A" ? "B" : "A"))}>
-                  Đổi vai (Bạn đang là vai {learnerRole})
+            <section className="card">
+              <div className="hero-top">
+                <div>
+                  <h2 className="card-title">Đóng vai A/B</h2>
+                  <p className="section-sub" style={{ marginBottom: 0 }}>
+                    {activeStep.payload?.scenario}
+                  </p>
+                </div>
+                <button
+                  className="btn btn-soft"
+                  onClick={() => setLearnerRole((r) => (r === "A" ? "B" : "A"))}
+                >
+                  <IconSwap size={16} /> Đổi vai (Bạn là vai {learnerRole})
                 </button>
               </div>
-              <p className="note">
-                Hệ thống chỉ phát lượt của vai {learnerRole === "A" ? "B" : "A"}, không tự đọc thay lượt của bạn.
-              </p>
-              {(activeStep.payload?.turns ?? []).map((t) => {
-                const isMine = t.speaker === learnerRole;
-                return (
-                  <div key={t.turn_id} className={`turn-box ${isMine ? "mine" : ""}`}>
-                    <strong>
-                      Vai {t.speaker} {isMine ? "(Lượt của bạn)" : "(Hệ thống)"}
-                    </strong>
-                    <div style={{ fontSize: "1.08rem", marginTop: 4 }}>{t.text}</div>
-                    {showPron && t.pronunciation && <div className="pron">{t.pronunciation}</div>}
-                    {showVi && <div className="note">{t.translation_vi}</div>}
-                    {!isMine && (
-                      <div className="row">
-                        <button className="btn" onClick={() => speakText(t.text, lesson.locale, rate)}>
-                          Nghe lượt hệ thống
-                        </button>
+
+              <div className="chat-list">
+                {(activeStep.payload?.turns ?? []).map((t) => {
+                  const isMine = t.speaker === learnerRole;
+                  return (
+                    <div key={t.turn_id} className={`bubble-row ${isMine ? "mine" : ""}`}>
+                      <div className="avatar">{t.speaker}</div>
+                      <div className="bubble">
+                        <div className="muted" style={{ fontSize: "0.75rem", fontWeight: 700, marginBottom: 4 }}>
+                          {isMine ? "Lượt của bạn" : "Hệ thống"}
+                        </div>
+                        <div className="bubble-text">{t.text}</div>
+                        {showPron && t.pronunciation && <div className="pron-pill">{t.pronunciation}</div>}
+                        {showVi && (
+                          <div className="muted" style={{ marginTop: 6 }}>
+                            {t.translation_vi}
+                          </div>
+                        )}
+                        {!isMine && (
+                          <div className="row" style={{ marginTop: 10 }}>
+                            <button className="btn" onClick={() => speakText(t.text, lesson.locale, rate)}>
+                              <IconVolume size={16} /> Nghe lượt này
+                            </button>
+                          </div>
+                        )}
                       </div>
-                    )}
-                  </div>
-                );
-              })}
-              <div className="row">
+                    </div>
+                  );
+                })}
+              </div>
+
+              <div className="composer">
                 <input
                   type="text"
                   style={{ flex: 1, minWidth: 220 }}
-                  placeholder="Nhập câu trả lời bằng văn bản (text fallback)..."
+                  placeholder="Nhập câu trả lời của bạn (text fallback khi không dùng micro)..."
                   value={roleplayInput}
                   onChange={(e) => setRoleplayInput(e.target.value)}
+                  onKeyDown={(e) => {
+                    if (e.key === "Enter" && roleplayInput.trim()) {
+                      setRoleplayLog((prev) => [...prev, roleplayInput.trim()]);
+                      setRoleplayInput("");
+                    }
+                  }}
                 />
                 <button
                   className="btn btn-primary"
@@ -521,166 +648,197 @@ export function App() {
                     setRoleplayInput("");
                   }}
                 >
-                  Gửi phản hồi
+                  <IconSend size={16} /> Gửi phản hồi
                 </button>
               </div>
+
               {roleplayLog.length > 0 && (
-                <div className="note" style={{ marginTop: 10 }}>
-                  <strong>Lịch sử phản hồi bạn đã nhập:</strong>
-                  <ul>
+                <div className="example-box">
+                  <strong>Lịch sử phản hồi bạn đã luyện:</strong>
+                  <ul style={{ margin: "6px 0 0", paddingLeft: 18 }}>
                     {roleplayLog.map((line, i) => (
                       <li key={i}>{line}</li>
                     ))}
                   </ul>
                 </div>
               )}
-            </div>
+            </section>
           )}
 
+          {/* STEP: SUMMARY */}
           {lesson && activeStep?.type === "summary" && (
-            <div className="card">
-              <h2>Tổng kết bài học</h2>
-              <p>
-                Bạn đã đi qua luồng Vocabulary-first của bài <strong>{lesson.title}</strong>.
+            <section className="card" style={{ textAlign: "center", padding: "34px 22px" }}>
+              <h2 className="card-title">Hoàn thành bài học</h2>
+              <p className="section-sub">
+                Tuyệt vời! Bạn đã đi qua trọn vẹn luồng Vocabulary-first của bài <strong>{lesson.title}</strong>.
               </p>
-              <div className="row">
-                <button className="btn btn-primary" onClick={handleEnqueueSrs}>
-                  Thêm từ vựng bài này vào lịch ôn SRS (SM-2)
+              <div className="row" style={{ justifyContent: "center" }}>
+                <button className="btn btn-success" onClick={handleEnqueueSrs}>
+                  <IconLayers size={17} /> Thêm từ vựng vào lịch ôn SRS (SM-2)
                 </button>
-                <button className="btn" onClick={() => setView("srs")}>
+                <button className="btn btn-primary" onClick={() => setView("srs")}>
                   Đi tới Ôn tập SRS
                 </button>
               </div>
-            </div>
+            </section>
           )}
         </>
       )}
 
+      {/* VIEW: SRS */}
       {view === "srs" && (
-        <div className="card">
-          <div className="row" style={{ justifyContent: "space-between", marginTop: 0 }}>
-            <h2>Ôn tập SRS (SM-2) — {LANG_LABEL[lang]}</h2>
-            <span className="badge">Đến hạn: {srsDue.length} mục</span>
+        <section className="card">
+          <div className="hero-top">
+            <div>
+              <h2 className="card-title">Ôn tập SRS (SM-2) — {LANG_META[lang].label}</h2>
+              <p className="section-sub" style={{ marginBottom: 0 }}>
+                Hệ thống tự tính lịch nhắc lại theo mức độ ghi nhớ của bạn.
+              </p>
+            </div>
+            <span className="badge badge-warn">Đến hạn: {srsDue.length} mục</span>
           </div>
+
           {!currentDue ? (
-            <p className="note">
-              Không có mục nào đến hạn ôn cho ngôn ngữ này. Hãy học một bài và bấm "Thêm từ vựng vào lịch ôn SRS".
-            </p>
+            <div className="srs-card">
+              <p className="muted" style={{ margin: 0 }}>
+                Chưa có từ nào đến hạn ôn cho ngôn ngữ này. Hãy hoàn thành một bài học và thêm từ vào lịch ôn SRS.
+              </p>
+              <div className="row" style={{ justifyContent: "center", marginTop: 18 }}>
+                <button className="btn btn-primary" onClick={() => setView("learn")}>
+                  <IconBook size={17} /> Quay lại học bài
+                </button>
+              </div>
+            </div>
           ) : (
-            <div className="turn-box" style={{ textAlign: "center", padding: 28 }}>
-              <div style={{ fontSize: "2rem", fontWeight: 700 }}>{currentDue.prompt}</div>
+            <div className="srs-card">
+              <div className="srs-term">{currentDue.prompt}</div>
               {srsRevealed ? (
                 <>
-                  <div className="pron" style={{ fontSize: "1.1rem", marginTop: 8 }}>
-                    {currentDue.pronunciation}
-                  </div>
-                  <div className="meaning" style={{ fontSize: "1.2rem", marginTop: 8 }}>
+                  {currentDue.pronunciation && (
+                    <div className="pron-pill" style={{ marginTop: 14, fontSize: "1.05rem" }}>
+                      {currentDue.pronunciation}
+                    </div>
+                  )}
+                  <div className="meaning-vi" style={{ fontSize: "1.3rem", marginTop: 12 }}>
                     {currentDue.answer_vi}
                   </div>
-                  <div className="row" style={{ justifyContent: "center", marginTop: 18 }}>
-                    <button className="btn" onClick={() => handleRateSrs(currentDue.key, 1)}>
+                  <div className="srs-ratings">
+                    <button className="btn rate-1" onClick={() => handleRateSrs(currentDue.key, 1)}>
                       Quên (1)
                     </button>
-                    <button className="btn" onClick={() => handleRateSrs(currentDue.key, 3)}>
+                    <button className="btn rate-3" onClick={() => handleRateSrs(currentDue.key, 3)}>
                       Khó (3)
                     </button>
-                    <button className="btn btn-primary" onClick={() => handleRateSrs(currentDue.key, 4)}>
+                    <button className="btn rate-4" onClick={() => handleRateSrs(currentDue.key, 4)}>
                       Nhớ (4)
                     </button>
-                    <button className="btn" onClick={() => handleRateSrs(currentDue.key, 5)}>
+                    <button className="btn rate-5" onClick={() => handleRateSrs(currentDue.key, 5)}>
                       Rất dễ (5)
                     </button>
                   </div>
                 </>
               ) : (
-                <div className="row" style={{ justifyContent: "center", marginTop: 18 }}>
+                <div className="row" style={{ justifyContent: "center", marginTop: 24 }}>
                   <button className="btn btn-primary" onClick={() => setSrsRevealed(true)}>
-                    Hiện phiên âm & nghĩa
+                    <IconEye size={17} /> Hiện phiên âm & nghĩa
                   </button>
                 </div>
               )}
             </div>
           )}
-        </div>
+        </section>
       )}
 
+      {/* VIEW: ACCOUNT & BACKUP */}
       {view === "account" && (
-        <div className="card">
-          <h2>Tài khoản & Sao lưu JSON (Zero SQL)</h2>
-          {user ? (
-            <div>
-              <p>
-                Đang đăng nhập: <strong>{user.display_name}</strong> ({user.email})
-              </p>
-              <button className="btn" onClick={handleLogout}>
-                Đăng xuất
-              </button>
-            </div>
-          ) : (
-            <div className="turn-box">
-              <div className="row" style={{ marginTop: 0 }}>
-                <button
-                  className={`btn ${authMode === "register" ? "btn-active" : ""}`}
-                  onClick={() => setAuthMode("register")}
-                >
-                  Đăng ký
-                </button>
-                <button
-                  className={`btn ${authMode === "login" ? "btn-active" : ""}`}
-                  onClick={() => setAuthMode("login")}
-                >
-                  Đăng nhập
-                </button>
-              </div>
-              <div className="row">
-                {authMode === "register" && (
-                  <input
-                    type="text"
-                    placeholder="Tên hiển thị"
-                    value={displayName}
-                    onChange={(e) => setDisplayName(e.target.value)}
-                  />
-                )}
-                <input
-                  type="email"
-                  placeholder="Email"
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                />
-                <input
-                  type="password"
-                  placeholder="Mật khẩu (>= 8 ký tự)"
-                  value={password}
-                  onChange={(e) => setPassword(e.target.value)}
-                />
-                <button className="btn btn-primary" onClick={handleAuthSubmit}>
-                  {authMode === "register" ? "Tạo tài khoản" : "Đăng nhập"}
-                </button>
-              </div>
-              <p className="note">
-                Khi đăng ký/đăng nhập, tiến trình học ẩn danh hiện tại sẽ tự động gộp vào tài khoản JSON của bạn.
-              </p>
-            </div>
-          )}
+        <section className="card">
+          <h2 className="card-title">Tài khoản & Sao lưu JSON</h2>
+          <p className="section-sub">
+            Dữ liệu lưu gọn nhẹ dạng JSON (không SQL). Bạn có thể xuất hoặc khôi phục file `.json` bất cứ lúc nào.
+          </p>
 
-          <div className="turn-box">
-            <strong>Sao lưu / Khôi phục bằng file JSON</strong>
-            <div className="row">
-              <button className="btn btn-primary" onClick={handleExportJson}>
-                Xuất sao lưu .json
-              </button>
-              <label className="btn" style={{ display: "inline-flex", alignItems: "center" }}>
-                Nhập sao lưu .json
-                <input
-                  type="file"
-                  accept="application/json,.json"
-                  style={{ display: "none" }}
-                  onChange={handleImportJson}
-                />
-              </label>
+          <div className="two-col">
+            <div className="sub-card">
+              <h3 style={{ margin: "0 0 10px", fontSize: "1.02rem" }}>Tài khoản đồng bộ</h3>
+              {user ? (
+                <>
+                  <p style={{ margin: "0 0 12px" }}>
+                    Đang đăng nhập: <strong>{user.display_name}</strong> ({user.email})
+                  </p>
+                  <button className="btn" onClick={handleLogout}>
+                    Đăng xuất
+                  </button>
+                </>
+              ) : (
+                <>
+                  <div className="row" style={{ marginBottom: 12 }}>
+                    <button
+                      className={`btn ${authMode === "register" ? "btn-primary" : ""}`}
+                      onClick={() => setAuthMode("register")}
+                    >
+                      Đăng ký
+                    </button>
+                    <button
+                      className={`btn ${authMode === "login" ? "btn-primary" : ""}`}
+                      onClick={() => setAuthMode("login")}
+                    >
+                      Đăng nhập
+                    </button>
+                  </div>
+                  <div style={{ display: "grid", gap: 10 }}>
+                    {authMode === "register" && (
+                      <input
+                        type="text"
+                        placeholder="Tên hiển thị"
+                        value={displayName}
+                        onChange={(e) => setDisplayName(e.target.value)}
+                      />
+                    )}
+                    <input
+                      type="email"
+                      placeholder="Email"
+                      value={email}
+                      onChange={(e) => setEmail(e.target.value)}
+                    />
+                    <input
+                      type="password"
+                      placeholder="Mật khẩu (tối thiểu 8 ký tự)"
+                      value={password}
+                      onChange={(e) => setPassword(e.target.value)}
+                    />
+                    <button className="btn btn-primary" onClick={handleAuthSubmit}>
+                      {authMode === "register" ? "Tạo tài khoản" : "Đăng nhập"}
+                    </button>
+                  </div>
+                  <p className="muted" style={{ marginTop: 10, marginBottom: 0 }}>
+                    Tiến trình ẩn danh trên máy sẽ tự động gộp vào tài khoản khi đăng ký/đăng nhập.
+                  </p>
+                </>
+              )}
+            </div>
+
+            <div className="sub-card">
+              <h3 style={{ margin: "0 0 10px", fontSize: "1.02rem" }}>Sao lưu / Khôi phục ngoại tuyến</h3>
+              <p className="muted" style={{ marginTop: 0 }}>
+                Đặc biệt hữu ích khi triển khai trên Render Free: tải bản `.json` về máy để giữ vĩnh viễn lịch sử học và SRS.
+              </p>
+              <div className="row">
+                <button className="btn btn-primary" onClick={handleExportJson}>
+                  <IconDownload size={17} /> Xuất sao lưu .json
+                </button>
+                <label className="btn btn-soft" style={{ cursor: "pointer" }}>
+                  <IconUpload size={17} /> Nhập sao lưu .json
+                  <input
+                    type="file"
+                    accept="application/json,.json"
+                    style={{ display: "none" }}
+                    onChange={handleImportJson}
+                  />
+                </label>
+              </div>
             </div>
           </div>
-        </div>
+        </section>
       )}
     </div>
   );
