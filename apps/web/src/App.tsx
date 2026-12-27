@@ -88,6 +88,7 @@ export function App() {
   const [view, setView] = useState<ViewTab>("learn");
   const [curricula, setCurricula] = useState<Curriculum[]>([]);
   const [lang, setLang] = useState<LanguageCode>("en");
+  const [selectedLevel, setSelectedLevel] = useState<string>("ALL");
   const [lessons, setLessons] = useState<LessonSummary[]>([]);
   const [lesson, setLesson] = useState<LessonDetail | null>(null);
   const [flow, setFlow] = useState<FlowStepState[]>([]);
@@ -127,6 +128,7 @@ export function App() {
   useEffect(() => {
     setError(null);
     setStatusMsg(null);
+    setSelectedLevel("ALL");
     api
       .listLessons(lang)
       .then((list) => {
@@ -258,6 +260,22 @@ export function App() {
     }
   }
 
+  async function handleMarkAllSeen() {
+    if (!lesson) return;
+    try {
+      const remaining = lesson.vocabulary_set.filter((v) => !seenIds.has(v.vocabulary_id));
+      for (const item of remaining) {
+        await api.markVocab(item.vocabulary_id, lesson.lesson_id, "seen", 0);
+      }
+      setSeenIds(new Set(lesson.vocabulary_set.map((v) => v.vocabulary_id)));
+      const flowData = await api.getFlow(lesson.lesson_id);
+      setFlow(flowData.steps);
+      setStatusMsg("Đã đánh dấu xem toàn bộ từ vựng — bạn đã có thể mở Kiểm tra nhanh từ vựng!");
+    } catch (e) {
+      setError((e as Error).message);
+    }
+  }
+
   async function handleSubmitCheckpoint() {
     if (!lesson) return;
     const step = lesson.learning_flow.find((s) => s.type === "vocabulary_checkpoint");
@@ -351,8 +369,12 @@ export function App() {
 
   const activeStep = lesson?.learning_flow.find((s) => s.step_id === activeStepId);
   const currentCurriculum = curricula.find((c) => c.language_code === lang);
+  const levelsAvailable = Array.from(new Set(lessons.map((l) => l.level)));
+  const filteredLessons =
+    selectedLevel === "ALL" ? lessons : lessons.filter((l) => l.level === selectedLevel);
   const totalVocab = lesson?.vocabulary_set.length ?? 0;
   const vocabPercent = totalVocab > 0 ? Math.round((seenIds.size / totalVocab) * 100) : 0;
+  const checkpointUnlocked = flow.some((s) => s.type === "vocabulary_checkpoint" && s.unlocked);
   const currentDue = srsDue[0];
 
   return (
@@ -420,62 +442,118 @@ export function App() {
       {/* VIEW: LEARN */}
       {view === "learn" && lessons.length > 0 && (
         <>
-          <section className="card hero-card">
-            <div className="hero-top">
-              <div className="row">
-                <select
-                  className="lesson-select"
-                  aria-label="Chọn bài học"
-                  value={lesson?.lesson_id ?? ""}
-                  onChange={(e) => loadLesson(e.target.value)}
+          <div className="level-filter-bar" role="group" aria-label="Lọc theo cấp độ">
+            <button
+              className={`level-pill ${selectedLevel === "ALL" ? "active" : ""}`}
+              onClick={() => setSelectedLevel("ALL")}
+            >
+              Tất cả ({lessons.length})
+            </button>
+            {levelsAvailable.map((lv) => {
+              const count = lessons.filter((l) => l.level === lv).length;
+              return (
+                <button
+                  key={lv}
+                  className={`level-pill ${selectedLevel === lv ? "active" : ""}`}
+                  onClick={() => {
+                    setSelectedLevel(lv);
+                    const first = lessons.find((l) => l.level === lv);
+                    if (first && first.lesson_id !== lesson?.lesson_id) loadLesson(first.lesson_id);
+                  }}
                 >
-                  {lessons.map((l) => (
-                    <option key={l.lesson_id} value={l.lesson_id}>
-                      [{l.level}] {l.title}
-                    </option>
-                  ))}
-                </select>
+                  {lv} ({count})
+                </button>
+              );
+            })}
+          </div>
+
+          <div className="learn-layout">
+            <aside className="lesson-sidebar" aria-label="Danh sách bài học">
+              <div className="sidebar-heading">
+                {LANG_META[lang].label} — {filteredLessons.length} bài
               </div>
-              {lesson && (
-                <div className="meta-badges">
-                  <span className="badge">
-                    {lesson.framework} {lesson.level}
-                  </span>
-                  {lesson.estimated_minutes && (
-                    <span className="badge">
-                      <IconClock size={13} /> {lesson.estimated_minutes} phút
+              {filteredLessons.map((l) => (
+                <button
+                  key={l.lesson_id}
+                  className={`lesson-item ${lesson?.lesson_id === l.lesson_id ? "active" : ""}`}
+                  onClick={() => loadLesson(l.lesson_id)}
+                >
+                  <div className="lesson-item-meta">
+                    <span className="badge" style={{ padding: "2px 8px", fontSize: "0.7rem" }}>
+                      {l.level}
                     </span>
+                    <span>{l.vocabulary_count} từ</span>
+                    {l.content_review_status === "published" && (
+                      <span className="badge badge-ok" style={{ padding: "2px 7px", fontSize: "0.68rem" }}>
+                        Chính thức
+                      </span>
+                    )}
+                  </div>
+                  <div className="lesson-item-title">{l.title}</div>
+                </button>
+              ))}
+            </aside>
+
+            <div>
+              <section className="card hero-card">
+                <div className="hero-top">
+                  <div>
+                    <h2 className="card-title" style={{ marginBottom: 2 }}>
+                      {lesson?.title}
+                    </h2>
+                    <span className="muted">{lesson?.topic}</span>
+                  </div>
+                  {lesson && (
+                    <div className="meta-badges">
+                      <span className="badge">
+                        {lesson.framework} {lesson.level}
+                      </span>
+                      {lesson.estimated_minutes && (
+                        <span className="badge">
+                          <IconClock size={13} /> {lesson.estimated_minutes} phút
+                        </span>
+                      )}
+                      <span className={`badge ${lesson.content_review_status === "published" ? "badge-ok" : "badge-warn"}`}>
+                        {lesson.content_review_status === "published" ? "Chính thức" : "Bản mẫu (draft)"}
+                      </span>
+                    </div>
                   )}
-                  <span className={`badge ${lesson.content_review_status === "published" ? "badge-ok" : "badge-warn"}`}>
-                    {lesson.content_review_status === "published" ? "Đã duyệt" : "Bản mẫu (draft)"}
-                  </span>
                 </div>
-              )}
-            </div>
 
-            {lesson && (
-              <ul className="can-do-list">
-                {lesson.can_do.map((c, i) => (
-                  <li key={i} className="can-do-chip">
-                    <IconSparkle size={14} /> {c}
-                  </li>
-                ))}
-              </ul>
-            )}
+                {lesson && (
+                  <ul className="can-do-list">
+                    {lesson.can_do.map((c, i) => (
+                      <li key={i} className="can-do-chip">
+                        <IconSparkle size={14} /> {c}
+                      </li>
+                    ))}
+                  </ul>
+                )}
 
-            <div className="progress-wrap">
-              <div className="progress-label">
-                <span>Tiến độ từ vựng bài này</span>
-                <span>
-                  {seenIds.size}/{totalVocab} từ ({vocabPercent}%)
-                </span>
-              </div>
-              <div className="progress-track" role="progressbar" aria-valuenow={vocabPercent} aria-valuemin={0} aria-valuemax={100}>
-                <div className="progress-fill" style={{ width: `${vocabPercent}%` }} />
-              </div>
-            </div>
+                <div className="progress-wrap">
+                  <div className="progress-label">
+                    <span>Tiến độ từ vựng bài này</span>
+                    <span>
+                      {seenIds.size}/{totalVocab} từ ({vocabPercent}%)
+                    </span>
+                  </div>
+                  <div className="progress-track" role="progressbar" aria-valuenow={vocabPercent} aria-valuemin={0} aria-valuemax={100}>
+                    <div className="progress-fill" style={{ width: `${vocabPercent}%` }} />
+                  </div>
+                </div>
 
-            <div className="stepper" role="tablist" aria-label="Các bước học">
+                {!checkpointUnlocked && totalVocab > 0 && (
+                  <div className="unlock-hint">
+                    <span>
+                      Cách mở khóa <strong>Kiểm tra nhanh</strong> &amp; <strong>Đóng vai A/B</strong>: xem đủ {seenIds.size}/{totalVocab} từ vựng, rồi đạt ≥ 80% bài kiểm tra.
+                    </span>
+                    <button className="btn btn-soft" style={{ minHeight: 36, padding: "5px 12px" }} onClick={handleMarkAllSeen}>
+                      Đã biết — đánh dấu đã xem tất cả
+                    </button>
+                  </div>
+                )}
+
+                <div className="stepper" role="tablist" aria-label="Các bước học">
               {flow.map((st, idx) => {
                 const stateClass =
                   activeStepId === st.step_id
@@ -815,6 +893,8 @@ export function App() {
               </div>
             </section>
           )}
+            </div>
+          </div>
         </>
       )}
 
