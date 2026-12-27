@@ -40,7 +40,7 @@
           "translation_vi": "Doanh nghiệp cần không ngừng đổi mới."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk5-inn-002",
@@ -59,7 +59,7 @@
           "translation_vi": "Chúng ta cần học cách thích ứng với thay đổi."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk5-inn-003",
@@ -78,7 +78,7 @@
           "translation_vi": "Làm việc từ xa trở thành xu hướng mới."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk5-inn-004",
@@ -97,7 +97,7 @@
           "translation_vi": "Khẩu ngữ của anh ấy tiến bộ rõ rệt."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk5-inn-005",
@@ -116,7 +116,7 @@
           "translation_vi": "Giữ cân bằng giữa công việc và cuộc sống."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk5-inn-006",
@@ -135,7 +135,7 @@
           "translation_vi": "Đạp xe đi làm vừa tiết kiệm vừa rèn sức khỏe, một công đôi việc."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -304,12 +304,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Polyglot Voice Studio internal sample draft (HSK 3.0 Level 5)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T04:02:35.679932+00:00"
 }

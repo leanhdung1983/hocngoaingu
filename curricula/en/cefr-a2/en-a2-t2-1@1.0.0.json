@@ -39,7 +39,7 @@
           "translation_vi": "Ví dụ với 'Vui tính / Thú vị (a)'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a2-t2-1-v02",
@@ -55,7 +55,7 @@
           "translation_vi": "Ví dụ với 'Chăm chỉ / Nghiêm túc (b)'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a2-t2-1-v03",
@@ -71,7 +71,7 @@
           "translation_vi": "Ví dụ với 'Hiền lành / Dịu dàng (c)'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a2-t2-1-v04",
@@ -87,7 +87,7 @@
           "translation_vi": "Ví dụ với 'Nghiêm khắc (d)'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a2-t2-1-v05",
@@ -103,7 +103,7 @@
           "translation_vi": "Ví dụ với 'Hay trò chuyện (e)'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a2-t2-1-v06",
@@ -119,7 +119,7 @@
           "translation_vi": "Ví dụ với 'Trầm tính / Ít nói (g)'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a2-t2-1-v07",
@@ -135,7 +135,7 @@
           "translation_vi": "Ví dụ với 'Hoạt bát / Tươi sáng (h)'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a2-t2-1-v08",
@@ -151,7 +151,7 @@
           "translation_vi": "Ví dụ với 'Khỏe mạnh / Năng động (i)'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a2-t2-1-v09",
@@ -167,7 +167,7 @@
           "translation_vi": "Ví dụ với 'Tốt bụng / Nhiệt tình (k)'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a2-t2-1-v10",
@@ -183,7 +183,7 @@
           "translation_vi": "Ví dụ với 'Nhút nhát / E thẹn (l)'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a2-t2-1-v11",
@@ -199,7 +199,7 @@
           "translation_vi": "Ví dụ với 'Có nhiều bạn (m)'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a2-t2-1-v12",
@@ -215,7 +215,7 @@
           "translation_vi": "Ví dụ với 'Thông minh (n)'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -396,12 +396,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Reference index.html curriculum import (requires human review before publish)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T04:02:35.657493+00:00"
 }

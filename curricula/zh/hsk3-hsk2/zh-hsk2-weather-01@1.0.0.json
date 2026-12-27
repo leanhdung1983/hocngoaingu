@@ -41,7 +41,7 @@
           "translation_vi": "Thời tiết hôm nay thế nào?"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk2-wth-002",
@@ -61,7 +61,7 @@
           "translation_vi": "Ngày mai rất lạnh."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk2-wth-003",
@@ -81,7 +81,7 @@
           "translation_vi": "Bên ngoài đang mưa."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk2-wth-004",
@@ -101,7 +101,7 @@
           "translation_vi": "Thứ Bảy là ngày nắng."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk2-wth-005",
@@ -121,7 +121,7 @@
           "translation_vi": "Hôm nay có gió rồi."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk2-wth-006",
@@ -141,7 +141,7 @@
           "translation_vi": "Cuối tuần bạn có kế hoạch gì?"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk2-wth-007",
@@ -161,7 +161,7 @@
           "translation_vi": "Tôi dự định đi công viên."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk2-wth-008",
@@ -181,7 +181,7 @@
           "translation_vi": "Chúng ta cùng đi công viên nhé!"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -354,12 +354,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Polyglot Voice Studio internal sample draft (HSK 3.0 Level 2)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T04:02:35.677570+00:00"
 }

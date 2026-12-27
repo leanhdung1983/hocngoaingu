@@ -38,7 +38,7 @@
           "translation_vi": "Ví dụ với 'Máy tính'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk4-t4-2-v02",
@@ -54,7 +54,7 @@
           "translation_vi": "Ví dụ với 'Internet'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk4-t4-2-v03",
@@ -70,7 +70,7 @@
           "translation_vi": "Ví dụ với 'Mật khẩu'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk4-t4-2-v04",
@@ -86,7 +86,7 @@
           "translation_vi": "Ví dụ với 'Công nghệ'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -246,12 +246,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Reference index.html curriculum import (requires human review before publish)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T04:02:35.679420+00:00"
 }

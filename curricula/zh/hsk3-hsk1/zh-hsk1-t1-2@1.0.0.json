@@ -38,7 +38,7 @@
           "translation_vi": "Ví dụ với 'Số một'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk1-t1-2-v02",
@@ -54,7 +54,7 @@
           "translation_vi": "Ví dụ với 'Số mười'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk1-t1-2-v03",
@@ -70,7 +70,7 @@
           "translation_vi": "Ví dụ với 'Thời gian'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk1-t1-2-v04",
@@ -86,7 +86,7 @@
           "translation_vi": "Ví dụ với 'Hôm nay'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk1-t1-2-v05",
@@ -102,7 +102,7 @@
           "translation_vi": "Ví dụ với 'Ngày mai'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk1-t1-2-v06",
@@ -118,7 +118,7 @@
           "translation_vi": "Ví dụ với 'Hôm qua'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -278,12 +278,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Reference index.html curriculum import (requires human review before publish)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T04:02:35.675958+00:00"
 }

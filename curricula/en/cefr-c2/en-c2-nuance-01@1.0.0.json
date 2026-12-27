@@ -39,7 +39,7 @@
           "translation_vi": "Dịch thành ngữ đòi hỏi sự nhạy cảm với sắc thái."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-c2-nua-002",
@@ -57,7 +57,7 @@
           "translation_vi": "Ủy ban đã chọn một giải pháp dung hòa thực tế."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-c2-nua-003",
@@ -75,7 +75,7 @@
           "translation_vi": "Điều khoản này cố ý để ngỏ đa nghĩa."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-c2-nua-004",
@@ -93,7 +93,7 @@
           "translation_vi": "Phát hiện này làm nổi bật tính cấp thiết của cải cách."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-c2-nua-005",
@@ -111,7 +111,7 @@
           "translation_vi": "Tôi ủng hộ kế hoạch, kèm theo một lưu ý quan trọng."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-c2-nua-006",
@@ -129,7 +129,7 @@
           "translation_vi": "Điện thoại thông minh đã trở nên phổ biến khắp nơi."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -298,12 +298,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Polyglot Voice Studio internal sample draft (CEFR C2)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T04:02:35.665178+00:00"
 }

@@ -40,7 +40,7 @@
           "translation_vi": "Thứ Bảy bạn có lịch gì không?"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-sch-002",
@@ -59,7 +59,7 @@
           "translation_vi": "Tôi có hẹn với bạn."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-sch-003",
@@ -78,7 +78,7 @@
           "translation_vi": "Tuần này tôi rất bận."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-sch-004",
@@ -97,7 +97,7 @@
           "translation_vi": "Chủ Nhật bạn có rảnh không?"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-sch-005",
@@ -116,7 +116,7 @@
           "translation_vi": "Ngày nào thuận tiện cho bạn ạ?"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-sch-006",
@@ -135,7 +135,7 @@
           "translation_vi": "Thế thì đáng tiếc quá nhỉ."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-sch-007",
@@ -154,7 +154,7 @@
           "translation_vi": "Dịp tới chúng ta lại đi nhé."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n4-sch-008",
@@ -173,7 +173,7 @@
           "translation_vi": "Nếu là Chủ Nhật thì tôi rảnh/ổn."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -346,12 +346,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Polyglot Voice Studio internal sample draft (JLPT N4 reference)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T04:02:35.671138+00:00"
 }

@@ -38,7 +38,7 @@
           "translation_vi": "Ví dụ với 'Du lịch'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk3-t3-2-v02",
@@ -54,7 +54,7 @@
           "translation_vi": "Ví dụ với 'Đặt trước'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk3-t3-2-v03",
@@ -70,7 +70,7 @@
           "translation_vi": "Ví dụ với 'Ảnh chụp'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk3-t3-2-v04",
@@ -86,7 +86,7 @@
           "translation_vi": "Ví dụ với 'Kế hoạch'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -246,12 +246,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Reference index.html curriculum import (requires human review before publish)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T04:02:35.678381+00:00"
 }

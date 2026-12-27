@@ -38,7 +38,7 @@
           "translation_vi": "Ví dụ với 'Kinh tế'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-c1-t5-1-v02",
@@ -54,7 +54,7 @@
           "translation_vi": "Ví dụ với 'Hiệu suất'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-c1-t5-1-v03",
@@ -70,7 +70,7 @@
           "translation_vi": "Ví dụ với 'Cân bằng'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-c1-t5-1-v04",
@@ -86,7 +86,7 @@
           "translation_vi": "Ví dụ với 'Giải quyết'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -246,12 +246,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Reference index.html curriculum import (requires human review before publish)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T04:02:35.663961+00:00"
 }

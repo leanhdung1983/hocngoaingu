@@ -64,10 +64,18 @@ class TestJsonOnlyApi(unittest.TestCase):
         self.assertNotIn("N6", ja_levels)
 
     def test_draft_lessons_hidden_in_production_mode(self) -> None:
+        temp_curricula = self.data_dir / "temp_curricula"
+        temp_curricula.mkdir(parents=True, exist_ok=True)
+        sample_draft = (
+            REPO_ROOT / "curricula" / "en" / "cefr-a1" / "en-a1-shopping-01@1.0.0.json"
+        ).read_text(encoding="utf-8")
+        draft_data = sample_draft.replace('"content_review_status": "published"', '"content_review_status": "draft"')
+        (temp_curricula / "draft-lesson@1.0.0.json").write_text(draft_data, encoding="utf-8")
+
         cfg = Settings(
             app_env="production",
             data_dir=self.data_dir,
-            curricula_dir=REPO_ROOT / "curricula",
+            curricula_dir=temp_curricula,
             curriculum_seed_path=REPO_ROOT / "database" / "seeds" / "curriculum_seed.json",
             include_draft_lessons=False,
             cors_origins=(),

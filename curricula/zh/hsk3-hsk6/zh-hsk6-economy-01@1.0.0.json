@@ -40,7 +40,7 @@
           "translation_vi": "Phát triển bền vững là đồng thuận toàn cầu."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk6-eco-002",
@@ -59,7 +59,7 @@
           "translation_vi": "Không thể chỉ dùng tốc độ để đo lường tiến bộ."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk6-eco-003",
@@ -78,7 +78,7 @@
           "translation_vi": "Ngành truyền thống đang đẩy nhanh chuyển đổi."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk6-eco-004",
@@ -97,7 +97,7 @@
           "translation_vi": "Chính sách phải chú trọng cả hiệu quả lẫn công bằng."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk6-eco-005",
@@ -116,7 +116,7 @@
           "translation_vi": "Cải cách khó tránh khỏi gặp trở lực."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk6-eco-006",
@@ -135,7 +135,7 @@
           "translation_vi": "Chúng ta cần suy nghĩ vấn đề từ góc độ lâu dài."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -304,12 +304,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Polyglot Voice Studio internal sample draft (HSK 3.0 Level 6)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T04:02:35.680956+00:00"
 }

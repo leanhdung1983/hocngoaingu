@@ -39,7 +39,7 @@
           "translation_vi": "Tôi muốn một tách cà phê."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a1-cafe-002",
@@ -57,7 +57,7 @@
           "translation_vi": "Cho tôi một ly trà đá."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a1-cafe-003",
@@ -75,7 +75,7 @@
           "translation_vi": "Tôi xem thực đơn được không?"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a1-cafe-004",
@@ -93,7 +93,7 @@
           "translation_vi": "Bạn sẵn sàng gọi món chưa?"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a1-cafe-005",
@@ -111,7 +111,7 @@
           "translation_vi": "Không đường ạ, cảm ơn."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a1-cafe-006",
@@ -129,7 +129,7 @@
           "translation_vi": "Cho thêm một chút sữa nhé."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a1-cafe-007",
@@ -147,7 +147,7 @@
           "translation_vi": "Dùng tại quán hay mang đi ạ?"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a1-cafe-008",
@@ -165,7 +165,7 @@
           "translation_vi": "Làm ơn cho tôi xin hóa đơn."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -338,12 +338,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Polyglot Voice Studio internal sample draft (CEFR A1)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T04:02:35.649578+00:00"
 }

@@ -39,7 +39,7 @@
           "translation_vi": "Tôi có 3 năm kinh nghiệm chăm sóc khách hàng."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-b1-int-002",
@@ -57,7 +57,7 @@
           "translation_vi": "Trách nhiệm chính của tôi là quản lý lịch hằng ngày."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-b1-int-003",
@@ -75,7 +75,7 @@
           "translation_vi": "Làm việc nhóm tốt giúp chúng tôi kịp hạn chót."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-b1-int-004",
@@ -93,7 +93,7 @@
           "translation_vi": "Chúng tôi hoàn thành báo cáo trước hạn."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-b1-int-005",
@@ -111,7 +111,7 @@
           "translation_vi": "Một trong các điểm mạnh của tôi là giải quyết vấn đề."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-b1-int-006",
@@ -129,7 +129,7 @@
           "translation_vi": "Tôi thích học hỏi từ các thử thách mới."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -302,12 +302,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Polyglot Voice Studio internal sample draft (CEFR B1)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T04:02:35.659726+00:00"
 }

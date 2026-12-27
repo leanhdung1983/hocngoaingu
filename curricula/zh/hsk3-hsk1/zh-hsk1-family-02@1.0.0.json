@@ -41,7 +41,7 @@
           "translation_vi": "Nhà tôi có 4 người."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk1-fam-002",
@@ -61,7 +61,7 @@
           "translation_vi": "Bố tôi là bác sĩ."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk1-fam-003",
@@ -81,7 +81,7 @@
           "translation_vi": "Mẹ tôi rất thích uống trà."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk1-fam-004",
@@ -101,7 +101,7 @@
           "translation_vi": "Đây là anh trai tôi."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk1-fam-005",
@@ -121,7 +121,7 @@
           "translation_vi": "Chị gái tôi làm việc ở Bắc Kinh."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk1-fam-006",
@@ -141,7 +141,7 @@
           "translation_vi": "Nhà bạn có mấy người?"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk1-fam-007",
@@ -161,7 +161,7 @@
           "translation_vi": "Cô ấy là bác sĩ giỏi."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk1-fam-008",
@@ -181,7 +181,7 @@
           "translation_vi": "Bạn làm việc ở đâu?"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -354,12 +354,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Polyglot Voice Studio internal sample draft (HSK 3.0 Level 1)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T04:02:35.675038+00:00"
 }

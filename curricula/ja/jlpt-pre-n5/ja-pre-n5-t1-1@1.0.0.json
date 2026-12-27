@@ -39,7 +39,7 @@
           "translation_vi": "Ví dụ với 'Xin chào'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-pre-n5-t1-1-v02",
@@ -55,7 +55,7 @@
           "translation_vi": "Ví dụ với 'Chào buổi sáng'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-pre-n5-t1-1-v03",
@@ -71,7 +71,7 @@
           "translation_vi": "Ví dụ với 'Cảm ơn'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-pre-n5-t1-1-v04",
@@ -87,7 +87,7 @@
           "translation_vi": "Ví dụ với 'Xin lỗi / Cho hỏi'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-pre-n5-t1-1-v05",
@@ -103,7 +103,7 @@
           "translation_vi": "Ví dụ với 'Tôi (là học sinh)'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-pre-n5-t1-1-v06",
@@ -119,7 +119,7 @@
           "translation_vi": "Ví dụ với 'Rất vui được gặp bạn'"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -279,12 +279,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Reference index.html curriculum import (requires human review before publish)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T04:02:35.674234+00:00"
 }

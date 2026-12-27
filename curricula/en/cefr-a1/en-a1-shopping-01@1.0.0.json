@@ -46,7 +46,7 @@
         "a white shirt",
         "try on a shirt"
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a1-shop-002",
@@ -65,7 +65,7 @@
           "translation_vi": "Chiếc túi này giá bao nhiêu?"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a1-shop-003",
@@ -88,7 +88,7 @@
         "small/medium/large size",
         "my size"
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a1-shop-004",
@@ -108,7 +108,7 @@
         }
       ],
       "usage_notes": "Khi dùng đại từ 'it', luôn đặt giữa: try it on (không nói try on it).",
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a1-shop-005",
@@ -127,7 +127,7 @@
           "translation_vi": "Phòng thử đồ ở đằng kia."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a1-shop-006",
@@ -146,7 +146,7 @@
           "translation_vi": "Xin lỗi, cái này giá bao nhiêu ạ?"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a1-shop-007",
@@ -165,7 +165,7 @@
           "translation_vi": "Chiếc áo khoác này đắt quá đối với tôi."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a1-shop-008",
@@ -184,7 +184,7 @@
           "translation_vi": "Đây là hóa đơn của bạn. Cảm ơn bạn!"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -394,12 +394,13 @@
       }
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Polyglot Voice Studio internal sample draft (CEFR 2020 Companion Volume)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T04:02:35.655190+00:00"
 }

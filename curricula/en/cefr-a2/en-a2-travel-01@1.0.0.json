@@ -40,7 +40,7 @@
           "translation_vi": "Cho tôi một vé khứ hồi đi trung tâm."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a2-trv-002",
@@ -58,7 +58,7 @@
           "translation_vi": "Tàu rời ga từ sân ga số 3."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a2-trv-003",
@@ -76,7 +76,7 @@
           "translation_vi": "Chuyển sang tuyến xanh ở ga Trung tâm."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a2-trv-004",
@@ -94,7 +94,7 @@
           "translation_vi": "Đi lối ra B để tới bảo tàng."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a2-trv-005",
@@ -112,7 +112,7 @@
           "translation_vi": "Vé khứ hồi có rẻ hơn không?"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a2-trv-006",
@@ -130,7 +130,7 @@
           "translation_vi": "Để tôi xem lại lịch tàu."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a2-trv-007",
@@ -148,7 +148,7 @@
           "translation_vi": "Chuyến tàu bị trễ 10 phút."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-a2-trv-008",
@@ -166,7 +166,7 @@
           "translation_vi": "Xe buýt thường đến đúng giờ."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -339,12 +339,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Polyglot Voice Studio internal sample draft (CEFR A2)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T04:02:35.659259+00:00"
 }

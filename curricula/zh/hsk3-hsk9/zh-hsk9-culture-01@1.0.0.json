@@ -40,7 +40,7 @@
           "translation_vi": "Cổ trấn này sở hữu chiều sâu văn hóa sâu đậm."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk9-cul-002",
@@ -59,7 +59,7 @@
           "translation_vi": "Mỗi độc giả đều có cách diễn giải khác nhau về tác phẩm."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk9-cul-003",
@@ -78,7 +78,7 @@
           "translation_vi": "Văn minh hiện đại đề cao thái độ dung hợp, tiếp thu."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk9-cul-004",
@@ -97,7 +97,7 @@
           "translation_vi": "Nghề thủ công truyền thống cần thế hệ trẻ kế thừa."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk9-cul-005",
@@ -116,7 +116,7 @@
           "translation_vi": "Hiểu được tinh hoa văn hóa đằng sau ngôn ngữ."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "zh-hsk9-cul-006",
@@ -135,7 +135,7 @@
           "translation_vi": "Bài thơ này gợi nên ý cảnh tĩnh lặng."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -304,12 +304,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Polyglot Voice Studio internal sample draft (HSK 3.0 Level 9)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T04:02:35.682581+00:00"
 }

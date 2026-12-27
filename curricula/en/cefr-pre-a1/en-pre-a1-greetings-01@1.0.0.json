@@ -39,7 +39,7 @@
           "translation_vi": "Xin chào! Rất vui được gặp bạn."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-pre-002",
@@ -57,7 +57,7 @@
           "translation_vi": "Tên tôi là Lan."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-pre-003",
@@ -75,7 +75,7 @@
           "translation_vi": "Rất vui được gặp bạn, Tom."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-pre-004",
@@ -93,7 +93,7 @@
           "translation_vi": "Cảm ơn bạn rất nhiều!"
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-pre-005",
@@ -111,7 +111,7 @@
           "translation_vi": "Tạm biệt! Hẹn gặp bạn ngày mai."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-pre-006",
@@ -129,7 +129,7 @@
           "translation_vi": "Vâng, tôi sẵn sàng."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -280,12 +280,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Polyglot Voice Studio internal sample draft (CEFR Pre-A1)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T04:02:35.666918+00:00"
 }

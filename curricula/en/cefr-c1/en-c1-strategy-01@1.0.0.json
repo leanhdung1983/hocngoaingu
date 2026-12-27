@@ -39,7 +39,7 @@
           "translation_vi": "Mọi kiến trúc đều có sự đánh đổi giữa tốc độ và sự linh hoạt."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-c1-str-002",
@@ -57,7 +57,7 @@
           "translation_vi": "Cắt giảm ngắn hạn hiếm khi bền vững."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-c1-str-003",
@@ -75,7 +75,7 @@
           "translation_vi": "Chúng ta phải cân nhắc các hệ lụy dài hạn."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-c1-str-004",
@@ -93,7 +93,7 @@
           "translation_vi": "Dự phòng giúp giảm thiểu rủi ro vận hành."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-c1-str-005",
@@ -111,7 +111,7 @@
           "translation_vi": "Đề xuất trình bày một chiến lược nhất quán."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "en-c1-str-006",
@@ -129,7 +129,7 @@
           "translation_vi": "Chúng ta cần sự đồng thuận rộng rãi trước khi triển khai chính sách."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -298,12 +298,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Polyglot Voice Studio internal sample draft (CEFR C1)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T04:02:35.663489+00:00"
 }

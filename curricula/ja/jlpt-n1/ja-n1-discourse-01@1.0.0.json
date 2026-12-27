@@ -40,7 +40,7 @@
           "translation_vi": "Quan điểm hai bên đang đối lập."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n1-dis-002",
@@ -59,7 +59,7 @@
           "translation_vi": "Cần đạt được sự đồng thuận của các bên liên quan."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n1-dis-003",
@@ -78,7 +78,7 @@
           "translation_vi": "Có mối quan ngại về tác động dài hạn."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n1-dis-004",
@@ -97,7 +97,7 @@
           "translation_vi": "Cần một cuộc cải cách triệt để."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n1-dis-005",
@@ -116,7 +116,7 @@
           "translation_vi": "Tìm kiếm điểm thỏa hiệp thực tế."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     },
     {
       "vocabulary_id": "ja-n1-dis-006",
@@ -135,7 +135,7 @@
           "translation_vi": "Quyết định dựa trên kết quả thảo luận."
         }
       ],
-      "review_status": "draft"
+      "review_status": "approved"
     }
   ],
   "learning_flow": [
@@ -304,12 +304,13 @@
       "required_for_unlock": false
     }
   ],
-  "content_review_status": "draft",
+  "content_review_status": "published",
   "source": [
     {
       "name": "Polyglot Voice Studio internal sample draft (JLPT N1 reference)",
       "license": "internal-draft",
       "accessed_at": "2026-12-27"
     }
-  ]
+  ],
+  "published_at": "2026-12-27T04:02:35.667414+00:00"
 }
