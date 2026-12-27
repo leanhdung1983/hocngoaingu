@@ -252,9 +252,13 @@ export function App() {
     if (!lesson) return;
     try {
       await api.markVocab(item.vocabulary_id, lesson.lesson_id, "seen", listened ? 1 : 0);
-      setSeenIds((prev) => new Set(prev).add(item.vocabulary_id));
+      const nextSeen = new Set(seenIds).add(item.vocabulary_id);
+      setSeenIds(nextSeen);
       const flowData = await api.getFlow(lesson.lesson_id);
       setFlow(flowData.steps);
+      if (nextSeen.size >= lesson.vocabulary_set.length) {
+        setStatusMsg("Hoàn thành từ vựng! Bước Kiểm tra nhanh từ vựng đã được mở khóa.");
+      }
     } catch (e) {
       setError((e as Error).message);
     }
@@ -270,7 +274,11 @@ export function App() {
       setSeenIds(new Set(lesson.vocabulary_set.map((v) => v.vocabulary_id)));
       const flowData = await api.getFlow(lesson.lesson_id);
       setFlow(flowData.steps);
-      setStatusMsg("Đã đánh dấu xem toàn bộ từ vựng — bạn đã có thể mở Kiểm tra nhanh từ vựng!");
+      const cpStep = flowData.steps.find((s) => s.type === "vocabulary_checkpoint" && s.unlocked);
+      if (cpStep) {
+        setActiveStepId(cpStep.step_id);
+      }
+      setStatusMsg("Đã hoàn thành xem từ vựng và tự động mở Kiểm tra nhanh từ vựng!");
     } catch (e) {
       setError((e as Error).message);
     }
@@ -549,6 +557,22 @@ export function App() {
                     </span>
                     <button className="btn btn-soft" style={{ minHeight: 36, padding: "5px 12px" }} onClick={handleMarkAllSeen}>
                       Đã biết — đánh dấu đã xem tất cả
+                    </button>
+                  </div>
+                )}
+
+                {checkpointUnlocked && activeStep?.type === "vocabulary_preview" && (
+                  <div className="unlock-hint" style={{ background: "var(--color-accent-soft)", borderColor: "#86efac", color: "#166534" }}>
+                    <span>Đã mở khóa <strong>Kiểm tra nhanh từ vựng</strong>!</span>
+                    <button
+                      className="btn btn-success"
+                      style={{ minHeight: 36, padding: "5px 14px" }}
+                      onClick={() => {
+                        const cp = flow.find((s) => s.type === "vocabulary_checkpoint");
+                        if (cp) setActiveStepId(cp.step_id);
+                      }}
+                    >
+                      Làm Kiểm tra nhanh ngay →
                     </button>
                   </div>
                 )}

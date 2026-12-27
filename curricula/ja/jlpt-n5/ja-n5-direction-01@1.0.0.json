@@ -201,9 +201,10 @@
       "order": 1,
       "required_for_unlock": true,
       "unlock_rule": {
-        "requires_step_ids": ["step-vocab-preview"],
-        "min_items_seen": 8,
-        "checkpoint_min_score": 80
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 8
       },
       "payload": {
         "pass_score": 80,
@@ -214,22 +215,42 @@
             "kind": "listen_choose",
             "prompt": "Nghe và chọn nghĩa đúng của 'まっすぐ'",
             "options": [
-              { "id": "a", "label": "đi thẳng" },
-              { "id": "b", "label": "bên phải" },
-              { "id": "c", "label": "nhà ga" }
+              {
+                "id": "a",
+                "label": "đi thẳng"
+              },
+              {
+                "id": "b",
+                "label": "bên phải"
+              },
+              {
+                "id": "c",
+                "label": "nhà ga"
+              }
             ],
             "correct_answer": "a",
             "explanation_vi": "'まっすぐ' có âm ngắt っ, nghĩa là đi thẳng.",
-            "vocabulary_ids": ["ja-n5-dir-005"]
+            "vocabulary_ids": [
+              "ja-n5-dir-005"
+            ]
           },
           {
             "question_id": "ja-q2",
             "kind": "match_pairs",
             "prompt": "Ghép Kanji/từ tiếng Nhật với nghĩa tiếng Việt",
             "options": [
-              { "id": "p1", "label": "駅" },
-              { "id": "p2", "label": "右" },
-              { "id": "p3", "label": "左" }
+              {
+                "id": "p1",
+                "label": "駅"
+              },
+              {
+                "id": "p2",
+                "label": "右"
+              },
+              {
+                "id": "p3",
+                "label": "左"
+              }
             ],
             "correct_answer": {
               "駅": "nhà ga",
@@ -237,7 +258,11 @@
               "左": "bên trái"
             },
             "explanation_vi": "右 (みぎ - phải), 左 (ひだり - trái), 駅 (えき - nhà ga).",
-            "vocabulary_ids": ["ja-n5-dir-001", "ja-n5-dir-003", "ja-n5-dir-004"]
+            "vocabulary_ids": [
+              "ja-n5-dir-001",
+              "ja-n5-dir-003",
+              "ja-n5-dir-004"
+            ]
           },
           {
             "question_id": "ja-q3",
@@ -245,7 +270,9 @@
             "prompt": "すみません、駅は ___ ですか。",
             "correct_answer": "どこ",
             "explanation_vi": "Dùng 'どこ' để hỏi vị trí (ở đâu).",
-            "vocabulary_ids": ["ja-n5-dir-002"]
+            "vocabulary_ids": [
+              "ja-n5-dir-002"
+            ]
           }
         ]
       }
@@ -257,7 +284,9 @@
       "order": 2,
       "required_for_unlock": false,
       "unlock_rule": {
-        "requires_step_ids": ["step-vocab-checkpoint"],
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
         "checkpoint_min_score": 80
       },
       "payload": {
@@ -277,7 +306,9 @@
       "order": 3,
       "required_for_unlock": false,
       "unlock_rule": {
-        "requires_step_ids": ["step-vocab-checkpoint"],
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
         "checkpoint_min_score": 80
       },
       "payload": {

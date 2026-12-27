@@ -15,54 +15,301 @@
     "Phân biệt dùng đúng tôn kính ngữ (尊敬語) và khiêm nhường ngữ (謙譲語) trong cuộc họp.",
     "Trình bày đề xuất, xin lỗi và cam kết phản hồi chuyên nghiệp."
   ],
-  "skills": ["vocabulary", "listening", "pronunciation", "speaking", "interaction"],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
   "vocabulary_set": [
-    { "vocabulary_id": "ja-n2-kei-001", "term": "承知", "meaning_vi": "tuân lệnh, đã rõ (khiêm nhường)", "part_of_speech": "noun", "is_required": true, "pronunciation": { "kana": "しょうち", "romaji": "shouchi", "notes": "承知いたしました là dạng kính ngữ chuẩn thay cho 分かりました." }, "examples": [{ "text": "承知いたしました。すぐに対応いたします。", "translation_vi": "Tôi đã rõ ạ. Tôi sẽ xử lý ngay." }], "review_status": "draft" },
-    { "vocabulary_id": "ja-n2-kei-002", "term": "検討", "meaning_vi": "xem xét, cân nhắc", "part_of_speech": "noun", "is_required": true, "pronunciation": { "kana": "けんとう", "romaji": "kentou", "notes": "Hán-Việt: kiểm thảo." }, "examples": [{ "text": "前向きに検討いたします。", "translation_vi": "Chúng tôi sẽ xem xét theo hướng tích cực." }], "review_status": "draft" },
-    { "vocabulary_id": "ja-n2-kei-003", "term": "提案", "meaning_vi": "đề xuất", "part_of_speech": "noun", "is_required": true, "pronunciation": { "kana": "ていあん", "romaji": "teian", "notes": "Hán-Việt: đề án." }, "examples": [{ "text": "新しいプランをご提案します。", "translation_vi": "Tôi xin đề xuất gói mới." }], "review_status": "draft" },
-    { "vocabulary_id": "ja-n2-kei-004", "term": "改善", "meaning_vi": "cải thiện", "part_of_speech": "noun", "is_required": true, "pronunciation": { "kana": "かいぜん", "romaji": "kaizen", "notes": "Hán-Việt: cải thiện." }, "examples": [{ "text": "品質の改善に努めております。", "translation_vi": "Chúng tôi đang nỗ lực cải thiện chất lượng." }], "review_status": "draft" },
-    { "vocabulary_id": "ja-n2-kei-005", "term": "状況", "meaning_vi": "tình hình, thực trạng", "part_of_speech": "noun", "is_required": true, "pronunciation": { "kana": "じょうきょう", "romaji": "joukyou", "notes": "Hai trường âm じょう / きょう." }, "examples": [{ "text": "現在の状況をご報告いたします。", "translation_vi": "Tôi xin báo cáo tình hình hiện tại." }], "review_status": "draft" },
-    { "vocabulary_id": "ja-n2-kei-006", "term": "お手数", "meaning_vi": "sự phiền hà (kính ngữ)", "part_of_speech": "noun", "is_required": true, "pronunciation": { "kana": "おてすう", "romaji": "otesuu", "notes": "Cụm quen thuộc: お手数をおかけしますが." }, "examples": [{ "text": "お手数ですが、ご確認ください。", "translation_vi": "Xin phiền quý vị kiểm tra giúp." }], "review_status": "draft" }
+    {
+      "vocabulary_id": "ja-n2-kei-001",
+      "term": "承知",
+      "meaning_vi": "tuân lệnh, đã rõ (khiêm nhường)",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "しょうち",
+        "romaji": "shouchi",
+        "notes": "承知いたしました là dạng kính ngữ chuẩn thay cho 分かりました."
+      },
+      "examples": [
+        {
+          "text": "承知いたしました。すぐに対応いたします。",
+          "translation_vi": "Tôi đã rõ ạ. Tôi sẽ xử lý ngay."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n2-kei-002",
+      "term": "検討",
+      "meaning_vi": "xem xét, cân nhắc",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "けんとう",
+        "romaji": "kentou",
+        "notes": "Hán-Việt: kiểm thảo."
+      },
+      "examples": [
+        {
+          "text": "前向きに検討いたします。",
+          "translation_vi": "Chúng tôi sẽ xem xét theo hướng tích cực."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n2-kei-003",
+      "term": "提案",
+      "meaning_vi": "đề xuất",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ていあん",
+        "romaji": "teian",
+        "notes": "Hán-Việt: đề án."
+      },
+      "examples": [
+        {
+          "text": "新しいプランをご提案します。",
+          "translation_vi": "Tôi xin đề xuất gói mới."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n2-kei-004",
+      "term": "改善",
+      "meaning_vi": "cải thiện",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "かいぜん",
+        "romaji": "kaizen",
+        "notes": "Hán-Việt: cải thiện."
+      },
+      "examples": [
+        {
+          "text": "品質の改善に努めております。",
+          "translation_vi": "Chúng tôi đang nỗ lực cải thiện chất lượng."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n2-kei-005",
+      "term": "状況",
+      "meaning_vi": "tình hình, thực trạng",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "じょうきょう",
+        "romaji": "joukyou",
+        "notes": "Hai trường âm じょう / きょう."
+      },
+      "examples": [
+        {
+          "text": "現在の状況をご報告いたします。",
+          "translation_vi": "Tôi xin báo cáo tình hình hiện tại."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n2-kei-006",
+      "term": "お手数",
+      "meaning_vi": "sự phiền hà (kính ngữ)",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "おてすう",
+        "romaji": "otesuu",
+        "notes": "Cụm quen thuộc: お手数をおかけしますが."
+      },
+      "examples": [
+        {
+          "text": "お手数ですが、ご確認ください。",
+          "translation_vi": "Xin phiền quý vị kiểm tra giúp."
+        }
+      ],
+      "review_status": "draft"
+    }
   ],
   "learning_flow": [
-    { "step_id": "step-vocab-preview", "title": "Học từ vựng", "type": "vocabulary_preview", "order": 0, "required_for_unlock": true },
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
     {
       "step_id": "step-vocab-checkpoint",
       "title": "Kiểm tra nhanh từ vựng",
       "type": "vocabulary_checkpoint",
       "order": 1,
       "required_for_unlock": true,
-      "unlock_rule": { "requires_step_ids": ["step-vocab-preview"], "min_items_seen": 6, "checkpoint_min_score": 80 },
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 6
+      },
       "payload": {
         "pass_score": 80,
         "questions": [
-          { "question_id": "ja-n2-q1", "kind": "listen_choose", "prompt": "Chọn nghĩa của '検討'", "options": [{ "id": "a", "label": "xem xét, cân nhắc" }, { "id": "b", "label": "đề xuất" }, { "id": "c", "label": "cải thiện" }], "correct_answer": "a", "explanation_vi": "検討 (けんとう) là xem xét kỹ trước khi quyết định.", "vocabulary_ids": ["ja-n2-kei-002"] },
-          { "question_id": "ja-n2-q2", "kind": "match_pairs", "prompt": "Ghép từ tiếng Nhật với nghĩa", "options": [{ "id": "p1", "label": "承知" }, { "id": "p2", "label": "提案" }, { "id": "p3", "label": "状況" }], "correct_answer": { "承知": "tuân lệnh, đã rõ (khiêm nhường)", "提案": "đề xuất", "状況": "tình hình, thực trạng" }, "explanation_vi": "Bộ từ kinh doanh trọng yếu của JLPT N2.", "vocabulary_ids": ["ja-n2-kei-001", "ja-n2-kei-003", "ja-n2-kei-005"] },
-          { "question_id": "ja-n2-q3", "kind": "fill_blank", "prompt": "品質の ___ に努めております。", "correct_answer": "改善", "explanation_vi": "改善 (かいぜん) nghĩa là cải thiện.", "vocabulary_ids": ["ja-n2-kei-004"] }
+          {
+            "question_id": "ja-n2-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa của '検討'",
+            "options": [
+              {
+                "id": "a",
+                "label": "xem xét, cân nhắc"
+              },
+              {
+                "id": "b",
+                "label": "đề xuất"
+              },
+              {
+                "id": "c",
+                "label": "cải thiện"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "検討 (けんとう) là xem xét kỹ trước khi quyết định.",
+            "vocabulary_ids": [
+              "ja-n2-kei-002"
+            ]
+          },
+          {
+            "question_id": "ja-n2-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ tiếng Nhật với nghĩa",
+            "options": [
+              {
+                "id": "p1",
+                "label": "承知"
+              },
+              {
+                "id": "p2",
+                "label": "提案"
+              },
+              {
+                "id": "p3",
+                "label": "状況"
+              }
+            ],
+            "correct_answer": {
+              "承知": "tuân lệnh, đã rõ (khiêm nhường)",
+              "提案": "đề xuất",
+              "状況": "tình hình, thực trạng"
+            },
+            "explanation_vi": "Bộ từ kinh doanh trọng yếu của JLPT N2.",
+            "vocabulary_ids": [
+              "ja-n2-kei-001",
+              "ja-n2-kei-003",
+              "ja-n2-kei-005"
+            ]
+          },
+          {
+            "question_id": "ja-n2-q3",
+            "kind": "fill_blank",
+            "prompt": "品質の ___ に努めております。",
+            "correct_answer": "改善",
+            "explanation_vi": "改善 (かいぜん) nghĩa là cải thiện.",
+            "vocabulary_ids": [
+              "ja-n2-kei-004"
+            ]
+          }
         ]
       }
     },
-    { "step_id": "step-grammar", "title": "Tránh nhầm Keigo (お〜いたします vs お〜になります)", "type": "grammar", "order": 2, "required_for_unlock": false, "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 }, "payload": { "points": [{ "title": "Khiêm nhường ngữ cho hành động của mình", "pattern": "ご報告いたします / ご提案いたします", "note_vi": "Không dùng 尊敬語 cho hành động của bản thân hoặc công ty mình trước khách hàng." }] } },
+    {
+      "step_id": "step-grammar",
+      "title": "Tránh nhầm Keigo (お〜いたします vs お〜になります)",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Khiêm nhường ngữ cho hành động của mình",
+            "pattern": "ご報告いたします / ご提案いたします",
+            "note_vi": "Không dùng 尊敬語 cho hành động của bản thân hoặc công ty mình trước khách hàng."
+          }
+        ]
+      }
+    },
     {
       "step_id": "step-roleplay",
       "title": "Đóng vai A/B làm việc với khách hàng",
       "type": "roleplay",
       "order": 3,
       "required_for_unlock": false,
-      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
       "payload": {
         "scenario": "Báo cáo tình hình cải thiện chất lượng cho đối tác Nhật.",
-        "roles": { "A": "Khách hàng", "B": "Đại diện nhóm dự án" },
+        "roles": {
+          "A": "Khách hàng",
+          "B": "Đại diện nhóm dự án"
+        },
         "turns": [
-          { "turn_id": "t1", "speaker": "A", "text": "現在の状況はいかがでしょうか。", "translation_vi": "Tình hình hiện tại thế nào rồi ạ?" },
-          { "turn_id": "t2", "speaker": "B", "text": "ご心配をおかけしております。品質の改善に努めており、新しい案をご提案いたします。", "translation_vi": "Xin lỗi đã khiến quý vị lo lắng. Chúng tôi đang nỗ lực cải thiện chất lượng và xin đề xuất phương án mới." },
-          { "turn_id": "t3", "speaker": "A", "text": "では、資料を共有してください。", "translation_vi": "Vậy hãy chia sẻ tài liệu nhé." },
-          { "turn_id": "t4", "speaker": "B", "text": "承知いたしました。お手数ですが、後ほどご確認ください。", "translation_vi": "Tôi đã rõ ạ. Xin phiền quý vị kiểm tra sau." }
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "現在の状況はいかがでしょうか。",
+            "translation_vi": "Tình hình hiện tại thế nào rồi ạ?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "ご心配をおかけしております。品質の改善に努めており、新しい案をご提案いたします。",
+            "translation_vi": "Xin lỗi đã khiến quý vị lo lắng. Chúng tôi đang nỗ lực cải thiện chất lượng và xin đề xuất phương án mới."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "では、資料を共有してください。",
+            "translation_vi": "Vậy hãy chia sẻ tài liệu nhé."
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "承知いたしました。お手数ですが、後ほどご確認ください。",
+            "translation_vi": "Tôi đã rõ ạ. Xin phiền quý vị kiểm tra sau."
+          }
         ]
       }
     },
-    { "step_id": "step-summary", "title": "Tổng kết & lịch ôn", "type": "summary", "order": 4, "required_for_unlock": false }
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
   ],
   "content_review_status": "draft",
-  "source": [{ "name": "Polyglot Voice Studio internal sample draft (JLPT N2 reference)", "license": "internal-draft", "accessed_at": "2026-12-27" }]
+  "source": [
+    {
+      "name": "Polyglot Voice Studio internal sample draft (JLPT N2 reference)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
 }

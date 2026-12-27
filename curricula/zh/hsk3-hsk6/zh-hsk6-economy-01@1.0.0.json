@@ -15,54 +15,301 @@
     "Phân biệt sắc thái từ gần nghĩa trong ngữ cảnh kinh tế – xã hội.",
     "Lập luận phản biện đa chiều bằng tiếng Trung trung cao cấp."
   ],
-  "skills": ["vocabulary", "listening", "pronunciation", "speaking", "interaction"],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
   "vocabulary_set": [
-    { "vocabulary_id": "zh-hsk6-eco-001", "term": "持续", "meaning_vi": "liên tục, bền vững", "part_of_speech": "verb", "is_required": true, "pronunciation": { "pinyin": "chíxù", "tone_pattern": "2-4", "notes": "Cụm cốt lõi: 可持续发展." }, "examples": [{ "text": "可持续发展是全球共识。", "translation_vi": "Phát triển bền vững là đồng thuận toàn cầu." }], "review_status": "draft" },
-    { "vocabulary_id": "zh-hsk6-eco-002", "term": "衡量", "meaning_vi": "đo lường, đánh giá", "part_of_speech": "verb", "is_required": true, "pronunciation": { "pinyin": "héngliáng", "tone_pattern": "2-2", "notes": "Hay đi với 标准 (tiêu chuẩn)." }, "examples": [{ "text": "不能只用速度来衡量进步。", "translation_vi": "Không thể chỉ dùng tốc độ để đo lường tiến bộ." }], "review_status": "draft" },
-    { "vocabulary_id": "zh-hsk6-eco-003", "term": "转型", "meaning_vi": "chuyển đổi mô hình", "part_of_speech": "verb", "is_required": true, "pronunciation": { "pinyin": "zhuǎnxíng", "tone_pattern": "3-2", "notes": "Dùng nhiều trong kinh tế/công nghiệp." }, "examples": [{ "text": "传统行业正在加速转型。", "translation_vi": "Ngành truyền thống đang đẩy nhanh chuyển đổi." }], "review_status": "draft" },
-    { "vocabulary_id": "zh-hsk6-eco-004", "term": "兼顾", "meaning_vi": "chú trọng song song hai mặt", "part_of_speech": "verb", "is_required": true, "pronunciation": { "pinyin": "jiāngù", "tone_pattern": "1-4", "notes": "Hán-Việt: kiêm cố." }, "examples": [{ "text": "政策必须兼顾效率与公平。", "translation_vi": "Chính sách phải chú trọng cả hiệu quả lẫn công bằng." }], "review_status": "draft" },
-    { "vocabulary_id": "zh-hsk6-eco-005", "term": "阻力", "meaning_vi": "trở lực, lực cản", "part_of_speech": "noun", "is_required": true, "pronunciation": { "pinyin": "zǔlì", "tone_pattern": "3-4", "notes": "Hán-Việt: trở lực." }, "examples": [{ "text": "改革难免会遇到阻力。", "translation_vi": "Cải cách khó tránh khỏi gặp trở lực." }], "review_status": "draft" },
-    { "vocabulary_id": "zh-hsk6-eco-006", "term": "长远", "meaning_vi": "lâu dài, dài hạn", "part_of_speech": "adjective", "is_required": true, "pronunciation": { "pinyin": "chángyuǎn", "tone_pattern": "2-3", "notes": "Collocation: 长远利益 (lợi ích lâu dài)." }, "examples": [{ "text": "我们要从长远角度思考问题。", "translation_vi": "Chúng ta cần suy nghĩ vấn đề từ góc độ lâu dài." }], "review_status": "draft" }
+    {
+      "vocabulary_id": "zh-hsk6-eco-001",
+      "term": "持续",
+      "meaning_vi": "liên tục, bền vững",
+      "part_of_speech": "verb",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "chíxù",
+        "tone_pattern": "2-4",
+        "notes": "Cụm cốt lõi: 可持续发展."
+      },
+      "examples": [
+        {
+          "text": "可持续发展是全球共识。",
+          "translation_vi": "Phát triển bền vững là đồng thuận toàn cầu."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk6-eco-002",
+      "term": "衡量",
+      "meaning_vi": "đo lường, đánh giá",
+      "part_of_speech": "verb",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "héngliáng",
+        "tone_pattern": "2-2",
+        "notes": "Hay đi với 标准 (tiêu chuẩn)."
+      },
+      "examples": [
+        {
+          "text": "不能只用速度来衡量进步。",
+          "translation_vi": "Không thể chỉ dùng tốc độ để đo lường tiến bộ."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk6-eco-003",
+      "term": "转型",
+      "meaning_vi": "chuyển đổi mô hình",
+      "part_of_speech": "verb",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "zhuǎnxíng",
+        "tone_pattern": "3-2",
+        "notes": "Dùng nhiều trong kinh tế/công nghiệp."
+      },
+      "examples": [
+        {
+          "text": "传统行业正在加速转型。",
+          "translation_vi": "Ngành truyền thống đang đẩy nhanh chuyển đổi."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk6-eco-004",
+      "term": "兼顾",
+      "meaning_vi": "chú trọng song song hai mặt",
+      "part_of_speech": "verb",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "jiāngù",
+        "tone_pattern": "1-4",
+        "notes": "Hán-Việt: kiêm cố."
+      },
+      "examples": [
+        {
+          "text": "政策必须兼顾效率与公平。",
+          "translation_vi": "Chính sách phải chú trọng cả hiệu quả lẫn công bằng."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk6-eco-005",
+      "term": "阻力",
+      "meaning_vi": "trở lực, lực cản",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "zǔlì",
+        "tone_pattern": "3-4",
+        "notes": "Hán-Việt: trở lực."
+      },
+      "examples": [
+        {
+          "text": "改革难免会遇到阻力。",
+          "translation_vi": "Cải cách khó tránh khỏi gặp trở lực."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk6-eco-006",
+      "term": "长远",
+      "meaning_vi": "lâu dài, dài hạn",
+      "part_of_speech": "adjective",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "chángyuǎn",
+        "tone_pattern": "2-3",
+        "notes": "Collocation: 长远利益 (lợi ích lâu dài)."
+      },
+      "examples": [
+        {
+          "text": "我们要从长远角度思考问题。",
+          "translation_vi": "Chúng ta cần suy nghĩ vấn đề từ góc độ lâu dài."
+        }
+      ],
+      "review_status": "draft"
+    }
   ],
   "learning_flow": [
-    { "step_id": "step-vocab-preview", "title": "Học từ vựng", "type": "vocabulary_preview", "order": 0, "required_for_unlock": true },
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
     {
       "step_id": "step-vocab-checkpoint",
       "title": "Kiểm tra nhanh từ vựng",
       "type": "vocabulary_checkpoint",
       "order": 1,
       "required_for_unlock": true,
-      "unlock_rule": { "requires_step_ids": ["step-vocab-preview"], "min_items_seen": 6, "checkpoint_min_score": 80 },
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 6
+      },
       "payload": {
         "pass_score": 80,
         "questions": [
-          { "question_id": "zh-hsk6-q1", "kind": "listen_choose", "prompt": "Chọn nghĩa của '兼顾'", "options": [{ "id": "a", "label": "chú trọng song song hai mặt" }, { "id": "b", "label": "lực cản" }, { "id": "c", "label": "đo lường" }], "correct_answer": "a", "explanation_vi": "兼顾 dùng khi cân bằng hai mục tiêu đồng thời.", "vocabulary_ids": ["zh-hsk6-eco-004"] },
-          { "question_id": "zh-hsk6-q2", "kind": "match_pairs", "prompt": "Ghép từ với nghĩa", "options": [{ "id": "p1", "label": "转型" }, { "id": "p2", "label": "阻力" }, { "id": "p3", "label": "衡量" }], "correct_answer": { "转型": "chuyển đổi mô hình", "阻力": "trở lực, lực cản", "衡量": "đo lường, đánh giá" }, "explanation_vi": "Nhóm từ nghị luận xã hội HSK 6.", "vocabulary_ids": ["zh-hsk6-eco-002", "zh-hsk6-eco-003", "zh-hsk6-eco-005"] },
-          { "question_id": "zh-hsk6-q3", "kind": "fill_blank", "prompt": "从 ___ 角度看，这值得投资。", "correct_answer": "长远", "explanation_vi": "从长远角度看: nhìn từ góc độ dài hạn.", "vocabulary_ids": ["zh-hsk6-eco-006"] }
+          {
+            "question_id": "zh-hsk6-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa của '兼顾'",
+            "options": [
+              {
+                "id": "a",
+                "label": "chú trọng song song hai mặt"
+              },
+              {
+                "id": "b",
+                "label": "lực cản"
+              },
+              {
+                "id": "c",
+                "label": "đo lường"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "兼顾 dùng khi cân bằng hai mục tiêu đồng thời.",
+            "vocabulary_ids": [
+              "zh-hsk6-eco-004"
+            ]
+          },
+          {
+            "question_id": "zh-hsk6-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa",
+            "options": [
+              {
+                "id": "p1",
+                "label": "转型"
+              },
+              {
+                "id": "p2",
+                "label": "阻力"
+              },
+              {
+                "id": "p3",
+                "label": "衡量"
+              }
+            ],
+            "correct_answer": {
+              "转型": "chuyển đổi mô hình",
+              "阻力": "trở lực, lực cản",
+              "衡量": "đo lường, đánh giá"
+            },
+            "explanation_vi": "Nhóm từ nghị luận xã hội HSK 6.",
+            "vocabulary_ids": [
+              "zh-hsk6-eco-002",
+              "zh-hsk6-eco-003",
+              "zh-hsk6-eco-005"
+            ]
+          },
+          {
+            "question_id": "zh-hsk6-q3",
+            "kind": "fill_blank",
+            "prompt": "从 ___ 角度看，这值得投资。",
+            "correct_answer": "长远",
+            "explanation_vi": "从长远角度看: nhìn từ góc độ dài hạn.",
+            "vocabulary_ids": [
+              "zh-hsk6-eco-006"
+            ]
+          }
         ]
       }
     },
-    { "step_id": "step-grammar", "title": "Cấu trúc 难免 (khó tránh khỏi)", "type": "grammar", "order": 2, "required_for_unlock": false, "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 }, "payload": { "points": [{ "title": "难免 + Động từ / Mệnh đề", "pattern": "转型过程中难免会遇到短期阻力。", "note_vi": "Thể hiện thái độ khách quan khi thừa nhận khó khăn tất yếu." }] } },
+    {
+      "step_id": "step-grammar",
+      "title": "Cấu trúc 难免 (khó tránh khỏi)",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "难免 + Động từ / Mệnh đề",
+            "pattern": "转型过程中难免会遇到短期阻力。",
+            "note_vi": "Thể hiện thái độ khách quan khi thừa nhận khó khăn tất yếu."
+          }
+        ]
+      }
+    },
     {
       "step_id": "step-roleplay",
       "title": "Đóng vai A/B tọa đàm kinh tế",
       "type": "roleplay",
       "order": 3,
       "required_for_unlock": false,
-      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
       "payload": {
         "scenario": "Bàn luận cách dung hòa tăng trưởng và môi trường.",
-        "roles": { "A": "Người dẫn", "B": "Nhà kinh tế" },
+        "roles": {
+          "A": "Người dẫn",
+          "B": "Nhà kinh tế"
+        },
         "turns": [
-          { "turn_id": "t1", "speaker": "A", "text": "企业转型为何常常面临阻力？", "translation_vi": "Vì sao doanh nghiệp chuyển đổi thường gặp trở lực?" },
-          { "turn_id": "t2", "speaker": "B", "text": "因为短期成本上升，很多机构仍只用利润衡量成果。", "translation_vi": "Vì chi phí ngắn hạn tăng, nhiều đơn vị vẫn chỉ lấy lợi nhuận để đo lường kết quả." },
-          { "turn_id": "t3", "speaker": "A", "text": "那么应该如何实现可持续发展？", "translation_vi": "Vậy cần làm thế nào để phát triển bền vững?" },
-          { "turn_id": "t4", "speaker": "B", "text": "关键是兼顾环保与效益，着眼于长远价值。", "translation_vi": "Mấu chốt là chú trọng song song môi trường và hiệu quả, hướng tới giá trị lâu dài." }
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "企业转型为何常常面临阻力？",
+            "translation_vi": "Vì sao doanh nghiệp chuyển đổi thường gặp trở lực?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "因为短期成本上升，很多机构仍只用利润衡量成果。",
+            "translation_vi": "Vì chi phí ngắn hạn tăng, nhiều đơn vị vẫn chỉ lấy lợi nhuận để đo lường kết quả."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "那么应该如何实现可持续发展？",
+            "translation_vi": "Vậy cần làm thế nào để phát triển bền vững?"
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "关键是兼顾环保与效益，着眼于长远价值。",
+            "translation_vi": "Mấu chốt là chú trọng song song môi trường và hiệu quả, hướng tới giá trị lâu dài."
+          }
         ]
       }
     },
-    { "step_id": "step-summary", "title": "Tổng kết & lịch ôn", "type": "summary", "order": 4, "required_for_unlock": false }
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
   ],
   "content_review_status": "draft",
-  "source": [{ "name": "Polyglot Voice Studio internal sample draft (HSK 3.0 Level 6)", "license": "internal-draft", "accessed_at": "2026-12-27" }]
+  "source": [
+    {
+      "name": "Polyglot Voice Studio internal sample draft (HSK 3.0 Level 6)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
 }

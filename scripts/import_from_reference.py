@@ -209,7 +209,6 @@ def convert_lesson(raw: dict, lang: str) -> tuple[Path, dict]:
                 "unlock_rule": {
                     "requires_step_ids": ["step-vocab-preview"],
                     "min_items_seen": len(vocab_set),
-                    "checkpoint_min_score": 80,
                 },
                 "payload": {
                     "pass_score": 80,

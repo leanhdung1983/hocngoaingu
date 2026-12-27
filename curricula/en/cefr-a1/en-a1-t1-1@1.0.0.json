@@ -140,8 +140,7 @@
         "requires_step_ids": [
           "step-vocab-preview"
         ],
-        "min_items_seen": 6,
-        "checkpoint_min_score": 80
+        "min_items_seen": 6
       },
       "payload": {
         "pass_score": 80,

@@ -201,9 +201,10 @@
       "order": 1,
       "required_for_unlock": true,
       "unlock_rule": {
-        "requires_step_ids": ["step-vocab-preview"],
-        "min_items_seen": 8,
-        "checkpoint_min_score": 80
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 8
       },
       "payload": {
         "pass_score": 80,
@@ -214,22 +215,42 @@
             "kind": "listen_choose",
             "prompt": "Nghe và chọn nghĩa đúng của '茶 (chá)'",
             "options": [
-              { "id": "a", "label": "trà" },
-              { "id": "b", "label": "cà phê" },
-              { "id": "c", "label": "nóng" }
+              {
+                "id": "a",
+                "label": "trà"
+              },
+              {
+                "id": "b",
+                "label": "cà phê"
+              },
+              {
+                "id": "c",
+                "label": "nóng"
+              }
             ],
             "correct_answer": "a",
             "explanation_vi": "茶 (chá) nghĩa là trà, thanh 2 đi lên.",
-            "vocabulary_ids": ["zh-hsk1-ord-001"]
+            "vocabulary_ids": [
+              "zh-hsk1-ord-001"
+            ]
           },
           {
             "question_id": "zh-q2",
             "kind": "match_pairs",
             "prompt": "Ghép chữ Hán với nghĩa tiếng Việt",
             "options": [
-              { "id": "p1", "label": "喝" },
-              { "id": "p2", "label": "热" },
-              { "id": "p3", "label": "多少钱" }
+              {
+                "id": "p1",
+                "label": "喝"
+              },
+              {
+                "id": "p2",
+                "label": "热"
+              },
+              {
+                "id": "p3",
+                "label": "多少钱"
+              }
             ],
             "correct_answer": {
               "喝": "uống",
@@ -237,7 +258,11 @@
               "多少钱": "bao nhiêu tiền"
             },
             "explanation_vi": "Phân biệt 喝 (hē - uống) với 渴 (kě - khát).",
-            "vocabulary_ids": ["zh-hsk1-ord-003", "zh-hsk1-ord-005", "zh-hsk1-ord-006"]
+            "vocabulary_ids": [
+              "zh-hsk1-ord-003",
+              "zh-hsk1-ord-005",
+              "zh-hsk1-ord-006"
+            ]
           },
           {
             "question_id": "zh-q3",
@@ -245,7 +270,9 @@
             "prompt": "我要一 ___ 咖啡。",
             "correct_answer": "杯",
             "explanation_vi": "Lượng từ cho đồ uống đựng trong cốc/ly là 杯 (bēi).",
-            "vocabulary_ids": ["zh-hsk1-ord-004"]
+            "vocabulary_ids": [
+              "zh-hsk1-ord-004"
+            ]
           }
         ]
       }
@@ -257,7 +284,9 @@
       "order": 2,
       "required_for_unlock": false,
       "unlock_rule": {
-        "requires_step_ids": ["step-vocab-checkpoint"],
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
         "checkpoint_min_score": 80
       },
       "payload": {
@@ -277,7 +306,9 @@
       "order": 3,
       "required_for_unlock": false,
       "unlock_rule": {
-        "requires_step_ids": ["step-vocab-checkpoint"],
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
         "checkpoint_min_score": 80
       },
       "payload": {

@@ -15,7 +15,13 @@
     "Hỏi lịch rảnh/bận và mời bạn đi chơi lịch sự hoặc thân mật.",
     "Nêu lý do từ chối khéo bằng 〜ので / ちょっと."
   ],
-  "skills": ["vocabulary", "listening", "pronunciation", "speaking", "interaction"],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
   "vocabulary_set": [
     {
       "vocabulary_id": "ja-n4-sch-001",
@@ -23,8 +29,17 @@
       "meaning_vi": "dự định, lịch trình",
       "part_of_speech": "noun",
       "is_required": true,
-      "pronunciation": { "kana": "よてい", "romaji": "yotei", "notes": "Hán-Việt: dự định (đồng nghĩa gần)." },
-      "examples": [{ "text": "土曜日の予定はありますか。", "translation_vi": "Thứ Bảy bạn có lịch gì không?" }],
+      "pronunciation": {
+        "kana": "よてい",
+        "romaji": "yotei",
+        "notes": "Hán-Việt: dự định (đồng nghĩa gần)."
+      },
+      "examples": [
+        {
+          "text": "土曜日の予定はありますか。",
+          "translation_vi": "Thứ Bảy bạn có lịch gì không?"
+        }
+      ],
       "review_status": "draft"
     },
     {
@@ -33,8 +48,17 @@
       "meaning_vi": "cuộc hẹn, lời hứa",
       "part_of_speech": "noun",
       "is_required": true,
-      "pronunciation": { "kana": "やくそく", "romaji": "yakusoku", "notes": "Hán-Việt: ước thúc." },
-      "examples": [{ "text": "友達と約束があります。", "translation_vi": "Tôi có hẹn với bạn." }],
+      "pronunciation": {
+        "kana": "やくそく",
+        "romaji": "yakusoku",
+        "notes": "Hán-Việt: ước thúc."
+      },
+      "examples": [
+        {
+          "text": "友達と約束があります。",
+          "translation_vi": "Tôi có hẹn với bạn."
+        }
+      ],
       "review_status": "draft"
     },
     {
@@ -43,8 +67,17 @@
       "meaning_vi": "bận rộn",
       "part_of_speech": "i-adjective",
       "is_required": true,
-      "pronunciation": { "kana": "いそがしい", "romaji": "isogashii", "notes": "Chú ý trường âm しい (shii)." },
-      "examples": [{ "text": "今週はとても忙しいです。", "translation_vi": "Tuần này tôi rất bận." }],
+      "pronunciation": {
+        "kana": "いそがしい",
+        "romaji": "isogashii",
+        "notes": "Chú ý trường âm しい (shii)."
+      },
+      "examples": [
+        {
+          "text": "今週はとても忙しいです。",
+          "translation_vi": "Tuần này tôi rất bận."
+        }
+      ],
       "review_status": "draft"
     },
     {
@@ -53,8 +86,17 @@
       "meaning_vi": "rảnh rỗi",
       "part_of_speech": "na-adjective",
       "is_required": true,
-      "pronunciation": { "kana": "ひま", "romaji": "hima", "notes": "Là tính từ đuôi な (暇な時間)." },
-      "examples": [{ "text": "日曜日は暇ですか。", "translation_vi": "Chủ Nhật bạn có rảnh không?" }],
+      "pronunciation": {
+        "kana": "ひま",
+        "romaji": "hima",
+        "notes": "Là tính từ đuôi な (暇な時間)."
+      },
+      "examples": [
+        {
+          "text": "日曜日は暇ですか。",
+          "translation_vi": "Chủ Nhật bạn có rảnh không?"
+        }
+      ],
       "review_status": "draft"
     },
     {
@@ -63,8 +105,17 @@
       "meaning_vi": "sự thuận tiện (giờ giấc)",
       "part_of_speech": "noun",
       "is_required": true,
-      "pronunciation": { "kana": "つごう", "romaji": "tsugou", "notes": "Trường âm ごう (gō)." },
-      "examples": [{ "text": "都合がいい日はいつですか。", "translation_vi": "Ngày nào thuận tiện cho bạn ạ?" }],
+      "pronunciation": {
+        "kana": "つごう",
+        "romaji": "tsugou",
+        "notes": "Trường âm ごう (gō)."
+      },
+      "examples": [
+        {
+          "text": "都合がいい日はいつですか。",
+          "translation_vi": "Ngày nào thuận tiện cho bạn ạ?"
+        }
+      ],
       "review_status": "draft"
     },
     {
@@ -73,8 +124,17 @@
       "meaning_vi": "đáng tiếc",
       "part_of_speech": "na-adjective",
       "is_required": true,
-      "pronunciation": { "kana": "ざんねん", "romaji": "zannen", "notes": "2 âm ん rõ nhịp." },
-      "examples": [{ "text": "それは残念ですね。", "translation_vi": "Thế thì đáng tiếc quá nhỉ." }],
+      "pronunciation": {
+        "kana": "ざんねん",
+        "romaji": "zannen",
+        "notes": "2 âm ん rõ nhịp."
+      },
+      "examples": [
+        {
+          "text": "それは残念ですね。",
+          "translation_vi": "Thế thì đáng tiếc quá nhỉ."
+        }
+      ],
       "review_status": "draft"
     },
     {
@@ -83,8 +143,17 @@
       "meaning_vi": "lần tới, dịp tới",
       "part_of_speech": "noun",
       "is_required": true,
-      "pronunciation": { "kana": "こんど", "romaji": "kondo", "notes": "Dùng nhiều khi hẹn lại dịp sau." },
-      "examples": [{ "text": "また今度行きましょう。", "translation_vi": "Dịp tới chúng ta lại đi nhé." }],
+      "pronunciation": {
+        "kana": "こんど",
+        "romaji": "kondo",
+        "notes": "Dùng nhiều khi hẹn lại dịp sau."
+      },
+      "examples": [
+        {
+          "text": "また今度行きましょう。",
+          "translation_vi": "Dịp tới chúng ta lại đi nhé."
+        }
+      ],
       "review_status": "draft"
     },
     {
@@ -93,20 +162,40 @@
       "meaning_vi": "không sao, ổn",
       "part_of_speech": "na-adjective",
       "is_required": true,
-      "pronunciation": { "kana": "だいじょうぶ", "romaji": "daijoubu", "notes": "Tránh nhầm với 'đại trượng phu' tiếng Việt; nghĩa thường ngày là 'ổn'." },
-      "examples": [{ "text": "日曜日なら大丈夫です。", "translation_vi": "Nếu là Chủ Nhật thì tôi rảnh/ổn." }],
+      "pronunciation": {
+        "kana": "だいじょうぶ",
+        "romaji": "daijoubu",
+        "notes": "Tránh nhầm với 'đại trượng phu' tiếng Việt; nghĩa thường ngày là 'ổn'."
+      },
+      "examples": [
+        {
+          "text": "日曜日なら大丈夫です。",
+          "translation_vi": "Nếu là Chủ Nhật thì tôi rảnh/ổn."
+        }
+      ],
       "review_status": "draft"
     }
   ],
   "learning_flow": [
-    { "step_id": "step-vocab-preview", "title": "Học từ vựng", "type": "vocabulary_preview", "order": 0, "required_for_unlock": true },
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
     {
       "step_id": "step-vocab-checkpoint",
       "title": "Kiểm tra nhanh từ vựng",
       "type": "vocabulary_checkpoint",
       "order": 1,
       "required_for_unlock": true,
-      "unlock_rule": { "requires_step_ids": ["step-vocab-preview"], "min_items_seen": 8, "checkpoint_min_score": 80 },
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 8
+      },
       "payload": {
         "pass_score": 80,
         "questions": [
@@ -115,26 +204,54 @@
             "kind": "listen_choose",
             "prompt": "Chọn nghĩa của '約束'",
             "options": [
-              { "id": "a", "label": "cuộc hẹn, lời hứa" },
-              { "id": "b", "label": "đáng tiếc" },
-              { "id": "c", "label": "bận rộn" }
+              {
+                "id": "a",
+                "label": "cuộc hẹn, lời hứa"
+              },
+              {
+                "id": "b",
+                "label": "đáng tiếc"
+              },
+              {
+                "id": "c",
+                "label": "bận rộn"
+              }
             ],
             "correct_answer": "a",
             "explanation_vi": "約束 (やくそく) nghĩa là cuộc hẹn.",
-            "vocabulary_ids": ["ja-n4-sch-002"]
+            "vocabulary_ids": [
+              "ja-n4-sch-002"
+            ]
           },
           {
             "question_id": "ja-sch-q2",
             "kind": "match_pairs",
             "prompt": "Ghép từ tiếng Nhật với nghĩa tiếng Việt",
             "options": [
-              { "id": "p1", "label": "予定" },
-              { "id": "p2", "label": "忙しい" },
-              { "id": "p3", "label": "暇" }
+              {
+                "id": "p1",
+                "label": "予定"
+              },
+              {
+                "id": "p2",
+                "label": "忙しい"
+              },
+              {
+                "id": "p3",
+                "label": "暇"
+              }
             ],
-            "correct_answer": { "予定": "dự định, lịch trình", "忙しい": "bận rộn", "暇": "rảnh rỗi" },
+            "correct_answer": {
+              "予定": "dự định, lịch trình",
+              "忙しい": "bận rộn",
+              "暇": "rảnh rỗi"
+            },
             "explanation_vi": "Cặp trái nghĩa: 忙しい (bận) ↔ 暇 (rảnh).",
-            "vocabulary_ids": ["ja-n4-sch-001", "ja-n4-sch-003", "ja-n4-sch-004"]
+            "vocabulary_ids": [
+              "ja-n4-sch-001",
+              "ja-n4-sch-003",
+              "ja-n4-sch-004"
+            ]
           },
           {
             "question_id": "ja-sch-q3",
@@ -142,7 +259,9 @@
             "prompt": "日曜日なら ___ です。(Chủ Nhật thì ổn ạ.)",
             "correct_answer": "大丈夫",
             "explanation_vi": "大丈夫 (だいじょうぶ) nghĩa là ổn / không sao.",
-            "vocabulary_ids": ["ja-n4-sch-008"]
+            "vocabulary_ids": [
+              "ja-n4-sch-008"
+            ]
           }
         ]
       }
@@ -153,7 +272,12 @@
       "type": "grammar",
       "order": 2,
       "required_for_unlock": false,
-      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
       "payload": {
         "points": [
           {
@@ -170,20 +294,64 @@
       "type": "roleplay",
       "order": 3,
       "required_for_unlock": false,
-      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
       "payload": {
         "scenario": "Thứ Bảy bận nên đổi sang Chủ Nhật cùng ăn trưa.",
-        "roles": { "A": "Sato", "B": "Lan" },
+        "roles": {
+          "A": "Sato",
+          "B": "Lan"
+        },
         "turns": [
-          { "turn_id": "t1", "speaker": "A", "text": "土曜日の予定はありますか。", "pronunciation": "doyoubi no yotei wa arimasu ka.", "translation_vi": "Thứ Bảy bạn có dự định gì không?" },
-          { "turn_id": "t2", "speaker": "B", "text": "すみません、土曜日はちょっと約束があるので…", "pronunciation": "sumimasen, doyoubi wa chotto yakusoku ga aru node...", "translation_vi": "Xin lỗi, thứ Bảy tôi có hẹn mất rồi..." },
-          { "turn_id": "t3", "speaker": "A", "text": "そうですか。じゃあ、日曜日は都合がいいですか。", "pronunciation": "sou desu ka. jaa, nichiyoubi wa tsugou ga ii desu ka.", "translation_vi": "Vậy à. Thế Chủ Nhật bạn có tiện không?" },
-          { "turn_id": "t4", "speaker": "B", "text": "はい、日曜日なら大丈夫です！", "pronunciation": "hai, nichiyoubi nara daijoubu desu!", "translation_vi": "Vâng, Chủ Nhật thì được ạ!" }
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "土曜日の予定はありますか。",
+            "pronunciation": "doyoubi no yotei wa arimasu ka.",
+            "translation_vi": "Thứ Bảy bạn có dự định gì không?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "すみません、土曜日はちょっと約束があるので…",
+            "pronunciation": "sumimasen, doyoubi wa chotto yakusoku ga aru node...",
+            "translation_vi": "Xin lỗi, thứ Bảy tôi có hẹn mất rồi..."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "そうですか。じゃあ、日曜日は都合がいいですか。",
+            "pronunciation": "sou desu ka. jaa, nichiyoubi wa tsugou ga ii desu ka.",
+            "translation_vi": "Vậy à. Thế Chủ Nhật bạn có tiện không?"
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "はい、日曜日なら大丈夫です！",
+            "pronunciation": "hai, nichiyoubi nara daijoubu desu!",
+            "translation_vi": "Vâng, Chủ Nhật thì được ạ!"
+          }
         ]
       }
     },
-    { "step_id": "step-summary", "title": "Tổng kết & lịch ôn", "type": "summary", "order": 4, "required_for_unlock": false }
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
   ],
   "content_review_status": "draft",
-  "source": [{ "name": "Polyglot Voice Studio internal sample draft (JLPT N4 reference)", "license": "internal-draft", "accessed_at": "2026-12-27" }]
+  "source": [
+    {
+      "name": "Polyglot Voice Studio internal sample draft (JLPT N4 reference)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
 }

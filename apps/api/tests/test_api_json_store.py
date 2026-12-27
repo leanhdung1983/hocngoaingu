@@ -113,7 +113,14 @@ class TestJsonOnlyApi(unittest.TestCase):
         )
         self.assertTrue(dup.json()["data"]["duplicate"])
 
-        # 3. Submit correct checkpoint answers -> unlocks grammar & roleplay
+        # After seeing all vocab, checkpoint MUST be automatically unlocked (before grading!)
+        flow_after_vocab = self.client.get(
+            f"/api/v1/lessons/{lesson_id}/learning-flow", headers=self.headers
+        ).json()["data"]
+        cp_step_state = next(s for s in flow_after_vocab["steps"] if s["type"] == "vocabulary_checkpoint")
+        self.assertTrue(cp_step_state["unlocked"])
+
+        # 3. Submit correct checkpoint answers -> unlocks grammar, roleplay, and summary
         cp_resp = self.client.post(
             f"/api/v1/lessons/{lesson_id}/vocabulary-checkpoints",
             headers=self.headers,
@@ -135,6 +142,7 @@ class TestJsonOnlyApi(unittest.TestCase):
         self.assertTrue(cp_data["checkpoint"]["passed"])
         self.assertEqual(cp_data["checkpoint"]["verified_by"], "server")
         self.assertIn("step-roleplay", cp_data["unlocked_step_ids"])
+        self.assertIn("step-summary", cp_data["unlocked_step_ids"])
 
         # 4. Now roleplay step accepts updates
         ok_resp = self.client.put(

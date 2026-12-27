@@ -42,7 +42,10 @@
           "translation_vi": "Tôi thích chiếc áo sơ mi màu xanh này."
         }
       ],
-      "collocations": ["a white shirt", "try on a shirt"],
+      "collocations": [
+        "a white shirt",
+        "try on a shirt"
+      ],
       "review_status": "draft"
     },
     {
@@ -81,7 +84,10 @@
           "translation_vi": "Bạn có cỡ vừa không?"
         }
       ],
-      "collocations": ["small/medium/large size", "my size"],
+      "collocations": [
+        "small/medium/large size",
+        "my size"
+      ],
       "review_status": "draft"
     },
     {
@@ -196,9 +202,10 @@
       "order": 1,
       "required_for_unlock": true,
       "unlock_rule": {
-        "requires_step_ids": ["step-vocab-preview"],
-        "min_items_seen": 8,
-        "checkpoint_min_score": 80
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 8
       },
       "payload": {
         "pass_score": 80,
@@ -209,22 +216,42 @@
             "kind": "listen_choose",
             "prompt": "Nghe và chọn nghĩa đúng của 'fitting room'",
             "options": [
-              { "id": "a", "label": "phòng thử đồ" },
-              { "id": "b", "label": "hóa đơn" },
-              { "id": "c", "label": "áo sơ mi" }
+              {
+                "id": "a",
+                "label": "phòng thử đồ"
+              },
+              {
+                "id": "b",
+                "label": "hóa đơn"
+              },
+              {
+                "id": "c",
+                "label": "áo sơ mi"
+              }
             ],
             "correct_answer": "a",
             "explanation_vi": "'Fitting room' là phòng thử đồ trong cửa hàng quần áo.",
-            "vocabulary_ids": ["en-a1-shop-005"]
+            "vocabulary_ids": [
+              "en-a1-shop-005"
+            ]
           },
           {
             "question_id": "en-q2",
             "kind": "match_pairs",
             "prompt": "Ghép từ tiếng Anh với nghĩa tiếng Việt",
             "options": [
-              { "id": "p1", "label": "shirt" },
-              { "id": "p2", "label": "receipt" },
-              { "id": "p3", "label": "expensive" }
+              {
+                "id": "p1",
+                "label": "shirt"
+              },
+              {
+                "id": "p2",
+                "label": "receipt"
+              },
+              {
+                "id": "p3",
+                "label": "expensive"
+              }
             ],
             "correct_answer": {
               "shirt": "áo sơ mi",
@@ -232,7 +259,11 @@
               "expensive": "đắt"
             },
             "explanation_vi": "Lưu ý chữ 'p' trong 'receipt' là âm câm (/rɪˈsiːt/).",
-            "vocabulary_ids": ["en-a1-shop-001", "en-a1-shop-007", "en-a1-shop-008"]
+            "vocabulary_ids": [
+              "en-a1-shop-001",
+              "en-a1-shop-007",
+              "en-a1-shop-008"
+            ]
           },
           {
             "question_id": "en-q3",
@@ -240,7 +271,9 @@
             "prompt": "Excuse me, can I ___ this shirt on?",
             "correct_answer": "try",
             "explanation_vi": "Cụm động từ 'try (something) on' nghĩa là mặc thử đồ.",
-            "vocabulary_ids": ["en-a1-shop-004"]
+            "vocabulary_ids": [
+              "en-a1-shop-004"
+            ]
           }
         ]
       }
@@ -252,7 +285,9 @@
       "order": 2,
       "required_for_unlock": false,
       "unlock_rule": {
-        "requires_step_ids": ["step-vocab-checkpoint"],
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
         "checkpoint_min_score": 80
       },
       "payload": {
@@ -272,7 +307,9 @@
       "order": 3,
       "required_for_unlock": false,
       "unlock_rule": {
-        "requires_step_ids": ["step-vocab-checkpoint"],
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
         "checkpoint_min_score": 80
       },
       "payload": {

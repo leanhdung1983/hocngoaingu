@@ -15,54 +15,301 @@
     "Hiểu và trình bày cấu trúc luận cứ học thuật theo chuẩn HSK 7–9.",
     "Dùng từ ngữ chính luận, khách quan trong thảo luận chuyên sâu."
   ],
-  "skills": ["vocabulary", "listening", "pronunciation", "speaking", "interaction"],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
   "vocabulary_set": [
-    { "vocabulary_id": "zh-hsk7-aca-001", "term": "论证", "meaning_vi": "lập luận, luận chứng", "part_of_speech": "verb", "is_required": true, "pronunciation": { "pinyin": "lùnzhèng", "tone_pattern": "4-4", "notes": "Hán-Việt: luận chứng." }, "examples": [{ "text": "该结论缺乏充分的论证。", "translation_vi": "Kết luận này thiếu luận chứng đầy đủ." }], "review_status": "draft" },
-    { "vocabulary_id": "zh-hsk7-aca-002", "term": "局限", "meaning_vi": "hạn chế, giới hạn", "part_of_speech": "noun", "is_required": true, "pronunciation": { "pinyin": "júxiàn", "tone_pattern": "2-4", "notes": "Hay đi với 局限性 (tính hạn chế)." }, "examples": [{ "text": "研究样本存在一定局限。", "translation_vi": "Mẫu nghiên cứu tồn tại một số hạn chế nhất định." }], "review_status": "draft" },
-    { "vocabulary_id": "zh-hsk7-aca-003", "term": "严谨", "meaning_vi": "nghiêm ngặt, chặt chẽ", "part_of_speech": "adjective", "is_required": true, "pronunciation": { "pinyin": "yánjǐn", "tone_pattern": "2-3", "notes": "Dùng cho thái độ nghiên cứu hoặc logic lập luận." }, "examples": [{ "text": "实验设计非常严谨。", "translation_vi": "Thiết kế thí nghiệm rất chặt chẽ." }], "review_status": "draft" },
-    { "vocabulary_id": "zh-hsk7-aca-004", "term": "契机", "meaning_vi": "cơ hội then chốt, thời cơ", "part_of_speech": "noun", "is_required": true, "pronunciation": { "pinyin": "qìjī", "tone_pattern": "4-1", "notes": "Trang trọng hơn 机会 (jīhuì)." }, "examples": [{ "text": "这是一次合作的重要契机。", "translation_vi": "Đây là cơ hội then chốt cho hợp tác." }], "review_status": "draft" },
-    { "vocabulary_id": "zh-hsk7-aca-005", "term": "剖析", "meaning_vi": "mổ xẻ, phân tích sâu", "part_of_speech": "verb", "is_required": true, "pronunciation": { "pinyin": "pōuxī", "tone_pattern": "1-1", "notes": "Chú ý 剖 đọc thanh 1 (pōu), không đọc pǒu." }, "examples": [{ "text": "文章深入剖析了问题的根源。", "translation_vi": "Bài viết phân tích sâu gốc rễ vấn đề." }], "review_status": "draft" },
-    { "vocabulary_id": "zh-hsk7-aca-006", "term": "共识", "meaning_vi": "sự đồng thuận", "part_of_speech": "noun", "is_required": true, "pronunciation": { "pinyin": "gòngshí", "tone_pattern": "4-2", "notes": "Collocation: 达成共识 (đạt được đồng thuận)." }, "examples": [{ "text": "学界对此已基本达成共识。", "translation_vi": "Giới học thuật về cơ bản đã đạt được đồng thuận." }], "review_status": "draft" }
+    {
+      "vocabulary_id": "zh-hsk7-aca-001",
+      "term": "论证",
+      "meaning_vi": "lập luận, luận chứng",
+      "part_of_speech": "verb",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "lùnzhèng",
+        "tone_pattern": "4-4",
+        "notes": "Hán-Việt: luận chứng."
+      },
+      "examples": [
+        {
+          "text": "该结论缺乏充分的论证。",
+          "translation_vi": "Kết luận này thiếu luận chứng đầy đủ."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk7-aca-002",
+      "term": "局限",
+      "meaning_vi": "hạn chế, giới hạn",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "júxiàn",
+        "tone_pattern": "2-4",
+        "notes": "Hay đi với 局限性 (tính hạn chế)."
+      },
+      "examples": [
+        {
+          "text": "研究样本存在一定局限。",
+          "translation_vi": "Mẫu nghiên cứu tồn tại một số hạn chế nhất định."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk7-aca-003",
+      "term": "严谨",
+      "meaning_vi": "nghiêm ngặt, chặt chẽ",
+      "part_of_speech": "adjective",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "yánjǐn",
+        "tone_pattern": "2-3",
+        "notes": "Dùng cho thái độ nghiên cứu hoặc logic lập luận."
+      },
+      "examples": [
+        {
+          "text": "实验设计非常严谨。",
+          "translation_vi": "Thiết kế thí nghiệm rất chặt chẽ."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk7-aca-004",
+      "term": "契机",
+      "meaning_vi": "cơ hội then chốt, thời cơ",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "qìjī",
+        "tone_pattern": "4-1",
+        "notes": "Trang trọng hơn 机会 (jīhuì)."
+      },
+      "examples": [
+        {
+          "text": "这是一次合作的重要契机。",
+          "translation_vi": "Đây là cơ hội then chốt cho hợp tác."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk7-aca-005",
+      "term": "剖析",
+      "meaning_vi": "mổ xẻ, phân tích sâu",
+      "part_of_speech": "verb",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "pōuxī",
+        "tone_pattern": "1-1",
+        "notes": "Chú ý 剖 đọc thanh 1 (pōu), không đọc pǒu."
+      },
+      "examples": [
+        {
+          "text": "文章深入剖析了问题的根源。",
+          "translation_vi": "Bài viết phân tích sâu gốc rễ vấn đề."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk7-aca-006",
+      "term": "共识",
+      "meaning_vi": "sự đồng thuận",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "gòngshí",
+        "tone_pattern": "4-2",
+        "notes": "Collocation: 达成共识 (đạt được đồng thuận)."
+      },
+      "examples": [
+        {
+          "text": "学界对此已基本达成共识。",
+          "translation_vi": "Giới học thuật về cơ bản đã đạt được đồng thuận."
+        }
+      ],
+      "review_status": "draft"
+    }
   ],
   "learning_flow": [
-    { "step_id": "step-vocab-preview", "title": "Học từ vựng", "type": "vocabulary_preview", "order": 0, "required_for_unlock": true },
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
     {
       "step_id": "step-vocab-checkpoint",
       "title": "Kiểm tra nhanh từ vựng",
       "type": "vocabulary_checkpoint",
       "order": 1,
       "required_for_unlock": true,
-      "unlock_rule": { "requires_step_ids": ["step-vocab-preview"], "min_items_seen": 6, "checkpoint_min_score": 80 },
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 6
+      },
       "payload": {
         "pass_score": 80,
         "questions": [
-          { "question_id": "zh-hsk7-q1", "kind": "listen_choose", "prompt": "Chọn nghĩa của '剖析'", "options": [{ "id": "a", "label": "mổ xẻ, phân tích sâu" }, { "id": "b", "label": "sự đồng thuận" }, { "id": "c", "label": "thời cơ" }], "correct_answer": "a", "explanation_vi": "剖析 (pōuxī) mang nghĩa phân tích sâu sát.", "vocabulary_ids": ["zh-hsk7-aca-005"] },
-          { "question_id": "zh-hsk7-q2", "kind": "match_pairs", "prompt": "Ghép từ với nghĩa", "options": [{ "id": "p1", "label": "论证" }, { "id": "p2", "label": "严谨" }, { "id": "p3", "label": "局限" }], "correct_answer": { "论证": "lập luận, luận chứng", "严谨": "nghiêm ngặt, chặt chẽ", "局限": "hạn chế, giới hạn" }, "explanation_vi": "Thuật ngữ chuẩn khi viết luận và báo cáo khoa học.", "vocabulary_ids": ["zh-hsk7-aca-001", "zh-hsk7-aca-002", "zh-hsk7-aca-003"] },
-          { "question_id": "zh-hsk7-q3", "kind": "fill_blank", "prompt": "双方终于达成了 ___ 。", "correct_answer": "共识", "explanation_vi": "达成共识: đạt được sự đồng thuận.", "vocabulary_ids": ["zh-hsk7-aca-006"] }
+          {
+            "question_id": "zh-hsk7-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa của '剖析'",
+            "options": [
+              {
+                "id": "a",
+                "label": "mổ xẻ, phân tích sâu"
+              },
+              {
+                "id": "b",
+                "label": "sự đồng thuận"
+              },
+              {
+                "id": "c",
+                "label": "thời cơ"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "剖析 (pōuxī) mang nghĩa phân tích sâu sát.",
+            "vocabulary_ids": [
+              "zh-hsk7-aca-005"
+            ]
+          },
+          {
+            "question_id": "zh-hsk7-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa",
+            "options": [
+              {
+                "id": "p1",
+                "label": "论证"
+              },
+              {
+                "id": "p2",
+                "label": "严谨"
+              },
+              {
+                "id": "p3",
+                "label": "局限"
+              }
+            ],
+            "correct_answer": {
+              "论证": "lập luận, luận chứng",
+              "严谨": "nghiêm ngặt, chặt chẽ",
+              "局限": "hạn chế, giới hạn"
+            },
+            "explanation_vi": "Thuật ngữ chuẩn khi viết luận và báo cáo khoa học.",
+            "vocabulary_ids": [
+              "zh-hsk7-aca-001",
+              "zh-hsk7-aca-002",
+              "zh-hsk7-aca-003"
+            ]
+          },
+          {
+            "question_id": "zh-hsk7-q3",
+            "kind": "fill_blank",
+            "prompt": "双方终于达成了 ___ 。",
+            "correct_answer": "共识",
+            "explanation_vi": "达成共识: đạt được sự đồng thuận.",
+            "vocabulary_ids": [
+              "zh-hsk7-aca-006"
+            ]
+          }
         ]
       }
     },
-    { "step_id": "step-grammar", "title": "Diễn đạt khách quan (有待 / 亟须)", "type": "grammar", "order": 2, "required_for_unlock": false, "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 }, "payload": { "points": [{ "title": "有待 + Động từ 2 âm tiết", "pattern": "该假设仍有待进一步验证。", "note_vi": "Nghĩa là 'vẫn còn chờ/cần được kiểm chứng thêm'." }] } },
+    {
+      "step_id": "step-grammar",
+      "title": "Diễn đạt khách quan (有待 / 亟须)",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "有待 + Động từ 2 âm tiết",
+            "pattern": "该假设仍有待进一步验证。",
+            "note_vi": "Nghĩa là 'vẫn còn chờ/cần được kiểm chứng thêm'."
+          }
+        ]
+      }
+    },
     {
       "step_id": "step-roleplay",
       "title": "Đóng vai A/B hội thảo học thuật",
       "type": "roleplay",
       "order": 3,
       "required_for_unlock": false,
-      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
       "payload": {
         "scenario": "Nhận xét luận văn tại hội thảo chuyên ngành.",
-        "roles": { "A": "Giáo sư phản biện", "B": "Nghiên cứu sinh" },
+        "roles": {
+          "A": "Giáo sư phản biện",
+          "B": "Nghiên cứu sinh"
+        },
         "turns": [
-          { "turn_id": "t1", "speaker": "A", "text": "这篇论文的思路严谨，但样本局限性仍有待剖析。", "translation_vi": "Mạch lập luận bài này chặt chẽ, nhưng hạn chế mẫu cần phân tích thêm." },
-          { "turn_id": "t2", "speaker": "B", "text": "感谢老师指正，我会在修订稿中补充实证论证。", "translation_vi": "Cảm ơn thầy/cô góp ý, em sẽ bổ sung luận chứng thực nghiệm ở bản sửa." },
-          { "turn_id": "t3", "speaker": "A", "text": "这样有助于学界达成共识。", "translation_vi": "Như vậy sẽ giúp giới học thuật đạt đồng thuận." },
-          { "turn_id": "t4", "speaker": "B", "text": "我也希望借此契机展开更深入的合作。", "translation_vi": "Em cũng mong nhân thời cơ này mở rộng hợp tác sâu hơn." }
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "这篇论文的思路严谨，但样本局限性仍有待剖析。",
+            "translation_vi": "Mạch lập luận bài này chặt chẽ, nhưng hạn chế mẫu cần phân tích thêm."
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "感谢老师指正，我会在修订稿中补充实证论证。",
+            "translation_vi": "Cảm ơn thầy/cô góp ý, em sẽ bổ sung luận chứng thực nghiệm ở bản sửa."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "这样有助于学界达成共识。",
+            "translation_vi": "Như vậy sẽ giúp giới học thuật đạt đồng thuận."
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "我也希望借此契机展开更深入的合作。",
+            "translation_vi": "Em cũng mong nhân thời cơ này mở rộng hợp tác sâu hơn."
+          }
         ]
       }
     },
-    { "step_id": "step-summary", "title": "Tổng kết & lịch ôn", "type": "summary", "order": 4, "required_for_unlock": false }
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
   ],
   "content_review_status": "draft",
-  "source": [{ "name": "Polyglot Voice Studio internal sample draft (HSK 3.0 Level 7)", "license": "internal-draft", "accessed_at": "2026-12-27" }]
+  "source": [
+    {
+      "name": "Polyglot Voice Studio internal sample draft (HSK 3.0 Level 7)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
 }

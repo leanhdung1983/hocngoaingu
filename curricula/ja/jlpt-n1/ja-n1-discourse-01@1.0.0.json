@@ -15,54 +15,301 @@
     "Hiểu và diễn đạt quan điểm trừu tượng, sắc thái đồng thuận/dè dặt kiểu Nhật.",
     "Đọc nhanh các cụm Hán-Nhật (漢語) trang trọng không cần Furigana."
   ],
-  "skills": ["vocabulary", "listening", "pronunciation", "speaking", "interaction"],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
   "vocabulary_set": [
-    { "vocabulary_id": "ja-n1-dis-001", "term": "見解", "meaning_vi": "quan điểm, nhận định", "part_of_speech": "noun", "is_required": true, "pronunciation": { "kana": "けんかい", "romaji": "kenkai", "notes": "Hán-Việt: kiến giải." }, "examples": [{ "text": "双方の見解が対立している。", "translation_vi": "Quan điểm hai bên đang đối lập." }], "review_status": "draft" },
-    { "vocabulary_id": "ja-n1-dis-002", "term": "合意", "meaning_vi": "sự đồng thuận, nhất trí", "part_of_speech": "noun", "is_required": true, "pronunciation": { "kana": "ごうい", "romaji": "goui", "notes": "Cụm hay gặp: 合意形成 (xây dựng đồng thuận)." }, "examples": [{ "text": "関係者の合意を得る必要がある。", "translation_vi": "Cần đạt được sự đồng thuận của các bên liên quan." }], "review_status": "draft" },
-    { "vocabulary_id": "ja-n1-dis-003", "term": "懸念", "meaning_vi": "mối quan ngại", "part_of_speech": "noun", "is_required": true, "pronunciation": { "kana": "けねん", "romaji": "kenen", "notes": "Trang trọng hơn 心配 (shinpai)." }, "examples": [{ "text": "長期的な影響に対する懸念がある。", "translation_vi": "Có mối quan ngại về tác động dài hạn." }], "review_status": "draft" },
-    { "vocabulary_id": "ja-n1-dis-004", "term": "抜本的", "meaning_vi": "triệt để, tận gốc", "part_of_speech": "na-adjective", "is_required": true, "pronunciation": { "kana": "ばっぽんてき", "romaji": "bapponteki", "notes": "Chú ý âm ngắt っ (ba-ppo-n)." }, "examples": [{ "text": "抜本的な改革が求められている。", "translation_vi": "Cần một cuộc cải cách triệt để." }], "review_status": "draft" },
-    { "vocabulary_id": "ja-n1-dis-005", "term": "妥協", "meaning_vi": "sự thỏa hiệp", "part_of_speech": "noun", "is_required": true, "pronunciation": { "kana": "だきょう", "romaji": "dakyou", "notes": "Hán-Việt: thỏa hiệp." }, "examples": [{ "text": "現実的な妥協点を探る。", "translation_vi": "Tìm kiếm điểm thỏa hiệp thực tế." }], "review_status": "draft" },
-    { "vocabulary_id": "ja-n1-dis-006", "term": "踏まえる", "meaning_vi": "dựa trên, căn cứ vào", "part_of_speech": "verb", "is_required": true, "pronunciation": { "kana": "ふまえる", "romaji": "fumaeru", "notes": "Dạng thường dùng trong văn bản N1: 〜を踏まえて." }, "examples": [{ "text": "議論の結果を踏まえて決定する。", "translation_vi": "Quyết định dựa trên kết quả thảo luận." }], "review_status": "draft" }
+    {
+      "vocabulary_id": "ja-n1-dis-001",
+      "term": "見解",
+      "meaning_vi": "quan điểm, nhận định",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "けんかい",
+        "romaji": "kenkai",
+        "notes": "Hán-Việt: kiến giải."
+      },
+      "examples": [
+        {
+          "text": "双方の見解が対立している。",
+          "translation_vi": "Quan điểm hai bên đang đối lập."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n1-dis-002",
+      "term": "合意",
+      "meaning_vi": "sự đồng thuận, nhất trí",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ごうい",
+        "romaji": "goui",
+        "notes": "Cụm hay gặp: 合意形成 (xây dựng đồng thuận)."
+      },
+      "examples": [
+        {
+          "text": "関係者の合意を得る必要がある。",
+          "translation_vi": "Cần đạt được sự đồng thuận của các bên liên quan."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n1-dis-003",
+      "term": "懸念",
+      "meaning_vi": "mối quan ngại",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "けねん",
+        "romaji": "kenen",
+        "notes": "Trang trọng hơn 心配 (shinpai)."
+      },
+      "examples": [
+        {
+          "text": "長期的な影響に対する懸念がある。",
+          "translation_vi": "Có mối quan ngại về tác động dài hạn."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n1-dis-004",
+      "term": "抜本的",
+      "meaning_vi": "triệt để, tận gốc",
+      "part_of_speech": "na-adjective",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ばっぽんてき",
+        "romaji": "bapponteki",
+        "notes": "Chú ý âm ngắt っ (ba-ppo-n)."
+      },
+      "examples": [
+        {
+          "text": "抜本的な改革が求められている。",
+          "translation_vi": "Cần một cuộc cải cách triệt để."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n1-dis-005",
+      "term": "妥協",
+      "meaning_vi": "sự thỏa hiệp",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "だきょう",
+        "romaji": "dakyou",
+        "notes": "Hán-Việt: thỏa hiệp."
+      },
+      "examples": [
+        {
+          "text": "現実的な妥協点を探る。",
+          "translation_vi": "Tìm kiếm điểm thỏa hiệp thực tế."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n1-dis-006",
+      "term": "踏まえる",
+      "meaning_vi": "dựa trên, căn cứ vào",
+      "part_of_speech": "verb",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ふまえる",
+        "romaji": "fumaeru",
+        "notes": "Dạng thường dùng trong văn bản N1: 〜を踏まえて."
+      },
+      "examples": [
+        {
+          "text": "議論の結果を踏まえて決定する。",
+          "translation_vi": "Quyết định dựa trên kết quả thảo luận."
+        }
+      ],
+      "review_status": "draft"
+    }
   ],
   "learning_flow": [
-    { "step_id": "step-vocab-preview", "title": "Học từ vựng", "type": "vocabulary_preview", "order": 0, "required_for_unlock": true },
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
     {
       "step_id": "step-vocab-checkpoint",
       "title": "Kiểm tra nhanh từ vựng",
       "type": "vocabulary_checkpoint",
       "order": 1,
       "required_for_unlock": true,
-      "unlock_rule": { "requires_step_ids": ["step-vocab-preview"], "min_items_seen": 6, "checkpoint_min_score": 80 },
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 6
+      },
       "payload": {
         "pass_score": 80,
         "questions": [
-          { "question_id": "ja-n1-q1", "kind": "listen_choose", "prompt": "Chọn nghĩa của '懸念'", "options": [{ "id": "a", "label": "mối quan ngại" }, { "id": "b", "label": "triệt để" }, { "id": "c", "label": "sự đồng thuận" }], "correct_answer": "a", "explanation_vi": "懸念 (けねん) là từ trang trọng chỉ sự lo ngại.", "vocabulary_ids": ["ja-n1-dis-003"] },
-          { "question_id": "ja-n1-q2", "kind": "match_pairs", "prompt": "Ghép từ Hán-Nhật với nghĩa", "options": [{ "id": "p1", "label": "見解" }, { "id": "p2", "label": "合意" }, { "id": "p3", "label": "妥協" }], "correct_answer": { "見解": "quan điểm, nhận định", "合意": "sự đồng thuận, nhất trí", "妥協": "sự thỏa hiệp" }, "explanation_vi": "Tận dụng gốc Hán-Việt để nhớ nhanh từ N1.", "vocabulary_ids": ["ja-n1-dis-001", "ja-n1-dis-002", "ja-n1-dis-005"] },
-          { "question_id": "ja-n1-q3", "kind": "fill_blank", "prompt": "議論の結果を ___ 決定する。", "correct_answer": "踏まえて", "explanation_vi": "〜を踏まえて nghĩa là căn cứ/dựa trên.", "vocabulary_ids": ["ja-n1-dis-006"] }
+          {
+            "question_id": "ja-n1-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa của '懸念'",
+            "options": [
+              {
+                "id": "a",
+                "label": "mối quan ngại"
+              },
+              {
+                "id": "b",
+                "label": "triệt để"
+              },
+              {
+                "id": "c",
+                "label": "sự đồng thuận"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "懸念 (けねん) là từ trang trọng chỉ sự lo ngại.",
+            "vocabulary_ids": [
+              "ja-n1-dis-003"
+            ]
+          },
+          {
+            "question_id": "ja-n1-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ Hán-Nhật với nghĩa",
+            "options": [
+              {
+                "id": "p1",
+                "label": "見解"
+              },
+              {
+                "id": "p2",
+                "label": "合意"
+              },
+              {
+                "id": "p3",
+                "label": "妥協"
+              }
+            ],
+            "correct_answer": {
+              "見解": "quan điểm, nhận định",
+              "合意": "sự đồng thuận, nhất trí",
+              "妥協": "sự thỏa hiệp"
+            },
+            "explanation_vi": "Tận dụng gốc Hán-Việt để nhớ nhanh từ N1.",
+            "vocabulary_ids": [
+              "ja-n1-dis-001",
+              "ja-n1-dis-002",
+              "ja-n1-dis-005"
+            ]
+          },
+          {
+            "question_id": "ja-n1-q3",
+            "kind": "fill_blank",
+            "prompt": "議論の結果を ___ 決定する。",
+            "correct_answer": "踏まえて",
+            "explanation_vi": "〜を踏まえて nghĩa là căn cứ/dựa trên.",
+            "vocabulary_ids": [
+              "ja-n1-dis-006"
+            ]
+          }
         ]
       }
     },
-    { "step_id": "step-grammar", "title": "Cấu trúc liên kết lập luận N1 (〜を踏まえて / 〜かねない)", "type": "grammar", "order": 2, "required_for_unlock": false, "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 }, "payload": { "points": [{ "title": "〜を踏まえて", "pattern": "現場の意見を踏まえて制度を見直す。", "note_vi": "Rất phổ biến trong báo cáo, xã luận và kỳ thi JLPT N1." }] } },
+    {
+      "step_id": "step-grammar",
+      "title": "Cấu trúc liên kết lập luận N1 (〜を踏まえて / 〜かねない)",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "〜を踏まえて",
+            "pattern": "現場の意見を踏まえて制度を見直す。",
+            "note_vi": "Rất phổ biến trong báo cáo, xã luận và kỳ thi JLPT N1."
+          }
+        ]
+      }
+    },
     {
       "step_id": "step-roleplay",
       "title": "Đóng vai A/B thảo luận chính sách",
       "type": "roleplay",
       "order": 3,
       "required_for_unlock": false,
-      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
       "payload": {
         "scenario": "Thảo luận tìm điểm đồng thuận trước một đề xuất cải cách.",
-        "roles": { "A": "Chủ tọa", "B": "Chuyên viên phân tích" },
+        "roles": {
+          "A": "Chủ tọa",
+          "B": "Chuyên viên phân tích"
+        },
         "turns": [
-          { "turn_id": "t1", "speaker": "A", "text": "今回の改革案について、どのような見解をお持ちですか。", "translation_vi": "Về đề xuất cải cách lần này, ông/bà có quan điểm thế nào?" },
-          { "turn_id": "t2", "speaker": "B", "text": "方向性は評価しますが、現場の負担に対する懸念を踏まえて議論すべきです。", "translation_vi": "Tôi đánh giá cao định hướng, nhưng cần thảo luận dựa trên mối quan ngại về gánh nặng thực tế." },
-          { "turn_id": "t3", "speaker": "A", "text": "抜本的な見直しと合意形成のバランスが課題ですね。", "translation_vi": "Sự cân bằng giữa cải cách triệt để và xây dựng đồng thuận quả là thách thức nhỉ." },
-          { "turn_id": "t4", "speaker": "B", "text": "はい、段階的に実施する現実的な妥協点を探りましょう。", "translation_vi": "Vâng, hãy tìm một điểm thỏa hiệp thực tế để triển khai theo từng giai đoạn." }
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "今回の改革案について、どのような見解をお持ちですか。",
+            "translation_vi": "Về đề xuất cải cách lần này, ông/bà có quan điểm thế nào?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "方向性は評価しますが、現場の負担に対する懸念を踏まえて議論すべきです。",
+            "translation_vi": "Tôi đánh giá cao định hướng, nhưng cần thảo luận dựa trên mối quan ngại về gánh nặng thực tế."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "抜本的な見直しと合意形成のバランスが課題ですね。",
+            "translation_vi": "Sự cân bằng giữa cải cách triệt để và xây dựng đồng thuận quả là thách thức nhỉ."
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "はい、段階的に実施する現実的な妥協点を探りましょう。",
+            "translation_vi": "Vâng, hãy tìm một điểm thỏa hiệp thực tế để triển khai theo từng giai đoạn."
+          }
         ]
       }
     },
-    { "step_id": "step-summary", "title": "Tổng kết & lịch ôn", "type": "summary", "order": 4, "required_for_unlock": false }
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
   ],
   "content_review_status": "draft",
-  "source": [{ "name": "Polyglot Voice Studio internal sample draft (JLPT N1 reference)", "license": "internal-draft", "accessed_at": "2026-12-27" }]
+  "source": [
+    {
+      "name": "Polyglot Voice Studio internal sample draft (JLPT N1 reference)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
 }

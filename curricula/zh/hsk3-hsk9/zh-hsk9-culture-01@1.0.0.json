@@ -15,54 +15,301 @@
     "Diễn đạt tinh tế các chủ đề văn hóa, lịch sử, thẩm mỹ ở trình độ cao nhất HSK 7–9.",
     "Vận dụng thành ngữ và từ cổ điển đúng ngữ cảnh hiện đại."
   ],
-  "skills": ["vocabulary", "listening", "pronunciation", "speaking", "interaction"],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
   "vocabulary_set": [
-    { "vocabulary_id": "zh-hsk9-cul-001", "term": "底蕴", "meaning_vi": "chiều sâu, nội hàm văn hóa", "part_of_speech": "noun", "is_required": true, "pronunciation": { "pinyin": "dǐyùn", "tone_pattern": "3-4", "notes": "Collocation: 文化底蕴." }, "examples": [{ "text": "这座古城拥有深厚的文化底蕴。", "translation_vi": "Cổ trấn này sở hữu chiều sâu văn hóa sâu đậm." }], "review_status": "draft" },
-    { "vocabulary_id": "zh-hsk9-cul-002", "term": "诠释", "meaning_vi": "diễn giải, lý giải sâu sắc", "part_of_speech": "verb", "is_required": true, "pronunciation": { "pinyin": "quánshì", "tone_pattern": "2-4", "notes": "Cao cấp hơn 解释 (giải thích)." }, "examples": [{ "text": "每位读者对作品都有不同的诠释。", "translation_vi": "Mỗi độc giả đều có cách diễn giải khác nhau về tác phẩm." }], "review_status": "draft" },
-    { "vocabulary_id": "zh-hsk9-cul-003", "term": "兼容并蓄", "meaning_vi": "dung hợp, tiếp thu chọn lọc (thành ngữ)", "part_of_speech": "idiom", "is_required": true, "pronunciation": { "pinyin": "jiān róng bìng xù", "tone_pattern": "1-2-4-4", "notes": "Thường dùng ca ngợi tinh thần cởi mở học thuật/văn hóa." }, "examples": [{ "text": "现代文明倡导兼容并蓄的态度。", "translation_vi": "Văn minh hiện đại đề cao thái độ dung hợp, tiếp thu." }], "review_status": "draft" },
-    { "vocabulary_id": "zh-hsk9-cul-004", "term": "传承", "meaning_vi": "kế thừa và truyền nối", "part_of_speech": "verb", "is_required": true, "pronunciation": { "pinyin": "chuánchéng", "tone_pattern": "2-2", "notes": "Hay đi với 文化 / 技艺." }, "examples": [{ "text": "传统手艺需要年轻一代来传承。", "translation_vi": "Nghề thủ công truyền thống cần thế hệ trẻ kế thừa." }], "review_status": "draft" },
-    { "vocabulary_id": "zh-hsk9-cul-005", "term": "精髓", "meaning_vi": "tinh túy, tinh hoa cốt lõi", "part_of_speech": "noun", "is_required": true, "pronunciation": { "pinyin": "jīngsuǐ", "tone_pattern": "1-3", "notes": "Chú ý 髓 đọc thanh 3 (suǐ)." }, "examples": [{ "text": "理解语言背后的文化精髓。", "translation_vi": "Hiểu được tinh hoa văn hóa đằng sau ngôn ngữ." }], "review_status": "draft" },
-    { "vocabulary_id": "zh-hsk9-cul-006", "term": "意境", "meaning_vi": "ý cảnh (thẩm mỹ thơ ca/nghệ thuật)", "part_of_speech": "noun", "is_required": true, "pronunciation": { "pinyin": "yìjìng", "tone_pattern": "4-4", "notes": "Thuật ngữ mỹ học đặc trưng Á Đông." }, "examples": [{ "text": "这首诗营造出宁静的意境。", "translation_vi": "Bài thơ này gợi nên ý cảnh tĩnh lặng." }], "review_status": "draft" }
+    {
+      "vocabulary_id": "zh-hsk9-cul-001",
+      "term": "底蕴",
+      "meaning_vi": "chiều sâu, nội hàm văn hóa",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "dǐyùn",
+        "tone_pattern": "3-4",
+        "notes": "Collocation: 文化底蕴."
+      },
+      "examples": [
+        {
+          "text": "这座古城拥有深厚的文化底蕴。",
+          "translation_vi": "Cổ trấn này sở hữu chiều sâu văn hóa sâu đậm."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk9-cul-002",
+      "term": "诠释",
+      "meaning_vi": "diễn giải, lý giải sâu sắc",
+      "part_of_speech": "verb",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "quánshì",
+        "tone_pattern": "2-4",
+        "notes": "Cao cấp hơn 解释 (giải thích)."
+      },
+      "examples": [
+        {
+          "text": "每位读者对作品都有不同的诠释。",
+          "translation_vi": "Mỗi độc giả đều có cách diễn giải khác nhau về tác phẩm."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk9-cul-003",
+      "term": "兼容并蓄",
+      "meaning_vi": "dung hợp, tiếp thu chọn lọc (thành ngữ)",
+      "part_of_speech": "idiom",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "jiān róng bìng xù",
+        "tone_pattern": "1-2-4-4",
+        "notes": "Thường dùng ca ngợi tinh thần cởi mở học thuật/văn hóa."
+      },
+      "examples": [
+        {
+          "text": "现代文明倡导兼容并蓄的态度。",
+          "translation_vi": "Văn minh hiện đại đề cao thái độ dung hợp, tiếp thu."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk9-cul-004",
+      "term": "传承",
+      "meaning_vi": "kế thừa và truyền nối",
+      "part_of_speech": "verb",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "chuánchéng",
+        "tone_pattern": "2-2",
+        "notes": "Hay đi với 文化 / 技艺."
+      },
+      "examples": [
+        {
+          "text": "传统手艺需要年轻一代来传承。",
+          "translation_vi": "Nghề thủ công truyền thống cần thế hệ trẻ kế thừa."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk9-cul-005",
+      "term": "精髓",
+      "meaning_vi": "tinh túy, tinh hoa cốt lõi",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "jīngsuǐ",
+        "tone_pattern": "1-3",
+        "notes": "Chú ý 髓 đọc thanh 3 (suǐ)."
+      },
+      "examples": [
+        {
+          "text": "理解语言背后的文化精髓。",
+          "translation_vi": "Hiểu được tinh hoa văn hóa đằng sau ngôn ngữ."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk9-cul-006",
+      "term": "意境",
+      "meaning_vi": "ý cảnh (thẩm mỹ thơ ca/nghệ thuật)",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "yìjìng",
+        "tone_pattern": "4-4",
+        "notes": "Thuật ngữ mỹ học đặc trưng Á Đông."
+      },
+      "examples": [
+        {
+          "text": "这首诗营造出宁静的意境。",
+          "translation_vi": "Bài thơ này gợi nên ý cảnh tĩnh lặng."
+        }
+      ],
+      "review_status": "draft"
+    }
   ],
   "learning_flow": [
-    { "step_id": "step-vocab-preview", "title": "Học từ vựng", "type": "vocabulary_preview", "order": 0, "required_for_unlock": true },
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
     {
       "step_id": "step-vocab-checkpoint",
       "title": "Kiểm tra nhanh từ vựng",
       "type": "vocabulary_checkpoint",
       "order": 1,
       "required_for_unlock": true,
-      "unlock_rule": { "requires_step_ids": ["step-vocab-preview"], "min_items_seen": 6, "checkpoint_min_score": 80 },
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 6
+      },
       "payload": {
         "pass_score": 80,
         "questions": [
-          { "question_id": "zh-hsk9-q1", "kind": "listen_choose", "prompt": "Chọn nghĩa của '精髓'", "options": [{ "id": "a", "label": "tinh túy, tinh hoa cốt lõi" }, { "id": "b", "label": "ý cảnh" }, { "id": "c", "label": "kế thừa" }], "correct_answer": "a", "explanation_vi": "精髓 (jīngsuǐ) chỉ phần cốt lõi tinh hoa nhất.", "vocabulary_ids": ["zh-hsk9-cul-005"] },
-          { "question_id": "zh-hsk9-q2", "kind": "match_pairs", "prompt": "Ghép từ với nghĩa", "options": [{ "id": "p1", "label": "底蕴" }, { "id": "p2", "label": "诠释" }, { "id": "p3", "label": "兼容并蓄" }], "correct_answer": { "底蕴": "chiều sâu, nội hàm văn hóa", "诠释": "diễn giải, lý giải sâu sắc", "兼容并蓄": "dung hợp, tiếp thu chọn lọc (thành ngữ)" }, "explanation_vi": "Từ vựng tinh hoa HSK 9.", "vocabulary_ids": ["zh-hsk9-cul-001", "zh-hsk9-cul-002", "zh-hsk9-cul-003"] },
-          { "question_id": "zh-hsk9-q3", "kind": "fill_blank", "prompt": "我们需要在创新中 ___ 传统文化。", "correct_answer": "传承", "explanation_vi": "传承: kế thừa và phát huy qua các thế hệ.", "vocabulary_ids": ["zh-hsk9-cul-004"] }
+          {
+            "question_id": "zh-hsk9-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa của '精髓'",
+            "options": [
+              {
+                "id": "a",
+                "label": "tinh túy, tinh hoa cốt lõi"
+              },
+              {
+                "id": "b",
+                "label": "ý cảnh"
+              },
+              {
+                "id": "c",
+                "label": "kế thừa"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "精髓 (jīngsuǐ) chỉ phần cốt lõi tinh hoa nhất.",
+            "vocabulary_ids": [
+              "zh-hsk9-cul-005"
+            ]
+          },
+          {
+            "question_id": "zh-hsk9-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa",
+            "options": [
+              {
+                "id": "p1",
+                "label": "底蕴"
+              },
+              {
+                "id": "p2",
+                "label": "诠释"
+              },
+              {
+                "id": "p3",
+                "label": "兼容并蓄"
+              }
+            ],
+            "correct_answer": {
+              "底蕴": "chiều sâu, nội hàm văn hóa",
+              "诠释": "diễn giải, lý giải sâu sắc",
+              "兼容并蓄": "dung hợp, tiếp thu chọn lọc (thành ngữ)"
+            },
+            "explanation_vi": "Từ vựng tinh hoa HSK 9.",
+            "vocabulary_ids": [
+              "zh-hsk9-cul-001",
+              "zh-hsk9-cul-002",
+              "zh-hsk9-cul-003"
+            ]
+          },
+          {
+            "question_id": "zh-hsk9-q3",
+            "kind": "fill_blank",
+            "prompt": "我们需要在创新中 ___ 传统文化。",
+            "correct_answer": "传承",
+            "explanation_vi": "传承: kế thừa và phát huy qua các thế hệ.",
+            "vocabulary_ids": [
+              "zh-hsk9-cul-004"
+            ]
+          }
         ]
       }
     },
-    { "step_id": "step-grammar", "title": "Văn phong bốn chữ & nhịp đối ngẫu", "type": "grammar", "order": 2, "required_for_unlock": false, "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 }, "payload": { "points": [{ "title": "Kết hợp thành ngữ tự nhiên", "pattern": "在传承中创新，在交流中兼容并蓄。", "note_vi": "Nhịp câu đối cân xứng tạo sức thuyết phục cao trong diễn thuyết." }] } },
+    {
+      "step_id": "step-grammar",
+      "title": "Văn phong bốn chữ & nhịp đối ngẫu",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Kết hợp thành ngữ tự nhiên",
+            "pattern": "在传承中创新，在交流中兼容并蓄。",
+            "note_vi": "Nhịp câu đối cân xứng tạo sức thuyết phục cao trong diễn thuyết."
+          }
+        ]
+      }
+    },
     {
       "step_id": "step-roleplay",
       "title": "Đóng vai A/B tọa đàm văn hóa",
       "type": "roleplay",
       "order": 3,
       "required_for_unlock": false,
-      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
       "payload": {
         "scenario": "Trao đổi về việc bảo tồn và diễn giải văn hóa truyền thống.",
-        "roles": { "A": "Học giả", "B": "Biên tập viên" },
+        "roles": {
+          "A": "Học giả",
+          "B": "Biên tập viên"
+        },
         "turns": [
-          { "turn_id": "t1", "speaker": "B", "text": "在国际化背景下，如何守护本土文化底蕴？", "translation_vi": "Trong bối cảnh toàn cầu hóa, làm sao gìn giữ chiều sâu văn hóa bản địa?" },
-          { "turn_id": "t2", "speaker": "A", "text": "关键在于提炼其精髓，用当代视角重新诠释。", "translation_vi": "Mấu chốt là chắt lọc tinh hoa và diễn giải lại bằng góc nhìn đương đại." },
-          { "turn_id": "t3", "speaker": "B", "text": "这是否意味着要保持兼容并蓄的胸怀？", "translation_vi": "Điều đó có nghĩa là cần giữ tinh thần dung hợp, cởi mở?" },
-          { "turn_id": "t4", "speaker": "A", "text": "正是如此，唯有传承与创新并行，艺术意境才能历久弥新。", "translation_vi": "Chính là như vậy, chỉ khi kế thừa song hành đổi mới thì ý cảnh nghệ thuật mới mãi tươi mới." }
+          {
+            "turn_id": "t1",
+            "speaker": "B",
+            "text": "在国际化背景下，如何守护本土文化底蕴？",
+            "translation_vi": "Trong bối cảnh toàn cầu hóa, làm sao gìn giữ chiều sâu văn hóa bản địa?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "A",
+            "text": "关键在于提炼其精髓，用当代视角重新诠释。",
+            "translation_vi": "Mấu chốt là chắt lọc tinh hoa và diễn giải lại bằng góc nhìn đương đại."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "B",
+            "text": "这是否意味着要保持兼容并蓄的胸怀？",
+            "translation_vi": "Điều đó có nghĩa là cần giữ tinh thần dung hợp, cởi mở?"
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "A",
+            "text": "正是如此，唯有传承与创新并行，艺术意境才能历久弥新。",
+            "translation_vi": "Chính là như vậy, chỉ khi kế thừa song hành đổi mới thì ý cảnh nghệ thuật mới mãi tươi mới."
+          }
         ]
       }
     },
-    { "step_id": "step-summary", "title": "Tổng kết & lịch ôn", "type": "summary", "order": 4, "required_for_unlock": false }
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
   ],
   "content_review_status": "draft",
-  "source": [{ "name": "Polyglot Voice Studio internal sample draft (HSK 3.0 Level 9)", "license": "internal-draft", "accessed_at": "2026-12-27" }]
+  "source": [
+    {
+      "name": "Polyglot Voice Studio internal sample draft (HSK 3.0 Level 9)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
 }

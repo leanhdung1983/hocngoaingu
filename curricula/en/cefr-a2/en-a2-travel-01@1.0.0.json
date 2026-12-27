@@ -15,7 +15,14 @@
     "Hỏi tuyến tàu điện, số sân ga và thời gian di chuyển.",
     "Hiểu chỉ dẫn chuyển tuyến (transfer) và ra cửa (exit)."
   ],
-  "skills": ["vocabulary", "listening", "pronunciation", "speaking", "interaction", "reading"],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction",
+    "reading"
+  ],
   "vocabulary_set": [
     {
       "vocabulary_id": "en-a2-trv-001",
@@ -23,8 +30,16 @@
       "meaning_vi": "vé",
       "part_of_speech": "noun",
       "is_required": true,
-      "pronunciation": { "ipa": "/ˈtɪkɪt/", "notes": "Nhấn âm đầu: TICK-et." },
-      "examples": [{ "text": "A round-trip ticket to downtown, please.", "translation_vi": "Cho tôi một vé khứ hồi đi trung tâm." }],
+      "pronunciation": {
+        "ipa": "/ˈtɪkɪt/",
+        "notes": "Nhấn âm đầu: TICK-et."
+      },
+      "examples": [
+        {
+          "text": "A round-trip ticket to downtown, please.",
+          "translation_vi": "Cho tôi một vé khứ hồi đi trung tâm."
+        }
+      ],
       "review_status": "draft"
     },
     {
@@ -33,8 +48,16 @@
       "meaning_vi": "sân ga",
       "part_of_speech": "noun",
       "is_required": true,
-      "pronunciation": { "ipa": "/ˈplætfɔːrm/", "notes": "Âm /æ/ mở miệng rộng ở 'plat'." },
-      "examples": [{ "text": "The train leaves from platform three.", "translation_vi": "Tàu rời ga từ sân ga số 3." }],
+      "pronunciation": {
+        "ipa": "/ˈplætfɔːrm/",
+        "notes": "Âm /æ/ mở miệng rộng ở 'plat'."
+      },
+      "examples": [
+        {
+          "text": "The train leaves from platform three.",
+          "translation_vi": "Tàu rời ga từ sân ga số 3."
+        }
+      ],
       "review_status": "draft"
     },
     {
@@ -43,8 +66,16 @@
       "meaning_vi": "chuyển tuyến",
       "part_of_speech": "verb",
       "is_required": true,
-      "pronunciation": { "ipa": "/trænsˈfɜːr/", "notes": "Động từ nhấn âm 2; danh từ nhấn âm 1." },
-      "examples": [{ "text": "Transfer to the blue line at Central Station.", "translation_vi": "Chuyển sang tuyến xanh ở ga Trung tâm." }],
+      "pronunciation": {
+        "ipa": "/trænsˈfɜːr/",
+        "notes": "Động từ nhấn âm 2; danh từ nhấn âm 1."
+      },
+      "examples": [
+        {
+          "text": "Transfer to the blue line at Central Station.",
+          "translation_vi": "Chuyển sang tuyến xanh ở ga Trung tâm."
+        }
+      ],
       "review_status": "draft"
     },
     {
@@ -53,8 +84,16 @@
       "meaning_vi": "lối ra",
       "part_of_speech": "noun",
       "is_required": true,
-      "pronunciation": { "ipa": "/ˈeksɪt/", "notes": "Giữ rõ cụm /ks/ và âm /t/ cuối." },
-      "examples": [{ "text": "Take Exit B to reach the museum.", "translation_vi": "Đi lối ra B để tới bảo tàng." }],
+      "pronunciation": {
+        "ipa": "/ˈeksɪt/",
+        "notes": "Giữ rõ cụm /ks/ và âm /t/ cuối."
+      },
+      "examples": [
+        {
+          "text": "Take Exit B to reach the museum.",
+          "translation_vi": "Đi lối ra B để tới bảo tàng."
+        }
+      ],
       "review_status": "draft"
     },
     {
@@ -63,8 +102,16 @@
       "meaning_vi": "khứ hồi",
       "part_of_speech": "adjective",
       "is_required": true,
-      "pronunciation": { "ipa": "/ˌraʊnd ˈtrɪp/", "notes": "Trái nghĩa với one-way (một chiều)." },
-      "examples": [{ "text": "Is a round-trip ticket cheaper?", "translation_vi": "Vé khứ hồi có rẻ hơn không?" }],
+      "pronunciation": {
+        "ipa": "/ˌraʊnd ˈtrɪp/",
+        "notes": "Trái nghĩa với one-way (một chiều)."
+      },
+      "examples": [
+        {
+          "text": "Is a round-trip ticket cheaper?",
+          "translation_vi": "Vé khứ hồi có rẻ hơn không?"
+        }
+      ],
       "review_status": "draft"
     },
     {
@@ -73,8 +120,16 @@
       "meaning_vi": "lịch trình, giờ tàu",
       "part_of_speech": "noun",
       "is_required": true,
-      "pronunciation": { "ipa": "/ˈskedʒuːl/", "notes": "Anh-Mỹ đọc /sk-/; Anh-Anh đọc /ʃ-/." },
-      "examples": [{ "text": "Let me check the train schedule.", "translation_vi": "Để tôi xem lại lịch tàu." }],
+      "pronunciation": {
+        "ipa": "/ˈskedʒuːl/",
+        "notes": "Anh-Mỹ đọc /sk-/; Anh-Anh đọc /ʃ-/."
+      },
+      "examples": [
+        {
+          "text": "Let me check the train schedule.",
+          "translation_vi": "Để tôi xem lại lịch tàu."
+        }
+      ],
       "review_status": "draft"
     },
     {
@@ -83,8 +138,16 @@
       "meaning_vi": "bị trễ",
       "part_of_speech": "adjective",
       "is_required": true,
-      "pronunciation": { "ipa": "/dɪˈleɪd/", "notes": "Đuôi '-ed' đọc là /d/." },
-      "examples": [{ "text": "The train is delayed by ten minutes.", "translation_vi": "Chuyến tàu bị trễ 10 phút." }],
+      "pronunciation": {
+        "ipa": "/dɪˈleɪd/",
+        "notes": "Đuôi '-ed' đọc là /d/."
+      },
+      "examples": [
+        {
+          "text": "The train is delayed by ten minutes.",
+          "translation_vi": "Chuyến tàu bị trễ 10 phút."
+        }
+      ],
       "review_status": "draft"
     },
     {
@@ -93,20 +156,39 @@
       "meaning_vi": "đúng giờ",
       "part_of_speech": "phrase",
       "is_required": true,
-      "pronunciation": { "ipa": "/ɑːn taɪm/", "notes": "Phân biệt với 'in time' (kịp giờ)." },
-      "examples": [{ "text": "The bus usually arrives on time.", "translation_vi": "Xe buýt thường đến đúng giờ." }],
+      "pronunciation": {
+        "ipa": "/ɑːn taɪm/",
+        "notes": "Phân biệt với 'in time' (kịp giờ)."
+      },
+      "examples": [
+        {
+          "text": "The bus usually arrives on time.",
+          "translation_vi": "Xe buýt thường đến đúng giờ."
+        }
+      ],
       "review_status": "draft"
     }
   ],
   "learning_flow": [
-    { "step_id": "step-vocab-preview", "title": "Học từ vựng", "type": "vocabulary_preview", "order": 0, "required_for_unlock": true },
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
     {
       "step_id": "step-vocab-checkpoint",
       "title": "Kiểm tra nhanh từ vựng",
       "type": "vocabulary_checkpoint",
       "order": 1,
       "required_for_unlock": true,
-      "unlock_rule": { "requires_step_ids": ["step-vocab-preview"], "min_items_seen": 8, "checkpoint_min_score": 80 },
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 8
+      },
       "payload": {
         "pass_score": 80,
         "questions": [
@@ -115,26 +197,54 @@
             "kind": "listen_choose",
             "prompt": "Chọn nghĩa của 'platform'",
             "options": [
-              { "id": "a", "label": "sân ga" },
-              { "id": "b", "label": "lối ra" },
-              { "id": "c", "label": "vé khứ hồi" }
+              {
+                "id": "a",
+                "label": "sân ga"
+              },
+              {
+                "id": "b",
+                "label": "lối ra"
+              },
+              {
+                "id": "c",
+                "label": "vé khứ hồi"
+              }
             ],
             "correct_answer": "a",
             "explanation_vi": "'Platform' là sân ga nơi đón tàu.",
-            "vocabulary_ids": ["en-a2-trv-002"]
+            "vocabulary_ids": [
+              "en-a2-trv-002"
+            ]
           },
           {
             "question_id": "en-trv-q2",
             "kind": "match_pairs",
             "prompt": "Ghép từ với nghĩa tiếng Việt",
             "options": [
-              { "id": "p1", "label": "exit" },
-              { "id": "p2", "label": "delayed" },
-              { "id": "p3", "label": "schedule" }
+              {
+                "id": "p1",
+                "label": "exit"
+              },
+              {
+                "id": "p2",
+                "label": "delayed"
+              },
+              {
+                "id": "p3",
+                "label": "schedule"
+              }
             ],
-            "correct_answer": { "exit": "lối ra", "delayed": "bị trễ", "schedule": "lịch trình, giờ tàu" },
+            "correct_answer": {
+              "exit": "lối ra",
+              "delayed": "bị trễ",
+              "schedule": "lịch trình, giờ tàu"
+            },
             "explanation_vi": "Nắm vững các từ thông báo ở nhà ga.",
-            "vocabulary_ids": ["en-a2-trv-004", "en-a2-trv-006", "en-a2-trv-007"]
+            "vocabulary_ids": [
+              "en-a2-trv-004",
+              "en-a2-trv-006",
+              "en-a2-trv-007"
+            ]
           },
           {
             "question_id": "en-trv-q3",
@@ -142,7 +252,9 @@
             "prompt": "The train is usually ___ time.",
             "correct_answer": "on",
             "explanation_vi": "'On time' nghĩa là đúng giờ.",
-            "vocabulary_ids": ["en-a2-trv-008"]
+            "vocabulary_ids": [
+              "en-a2-trv-008"
+            ]
           }
         ]
       }
@@ -153,7 +265,12 @@
       "type": "grammar",
       "order": 2,
       "required_for_unlock": false,
-      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
       "payload": {
         "points": [
           {
@@ -170,20 +287,64 @@
       "type": "roleplay",
       "order": 3,
       "required_for_unlock": false,
-      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
       "payload": {
         "scenario": "Hỏi cách chuyển tuyến đi sân bay tại ga trung tâm.",
-        "roles": { "A": "Nhân viên nhà ga", "B": "Hành khách" },
+        "roles": {
+          "A": "Nhân viên nhà ga",
+          "B": "Hành khách"
+        },
         "turns": [
-          { "turn_id": "t1", "speaker": "B", "text": "Excuse me, how do I get to the airport?", "pronunciation": "/ɪkˈskjuːz miː haʊ duː aɪ ɡet tə ði ˈerpɔːrt/", "translation_vi": "Xin lỗi, tôi đi đến sân bay bằng cách nào ạ?" },
-          { "turn_id": "t2", "speaker": "A", "text": "Take the green line from platform two, then transfer at Central Station.", "pronunciation": "/teɪk ðə ɡriːn laɪn frəm ˈplætfɔːrm tuː ðen trænsˈfɜːr æt ˈsentrəl ˈsteɪʃən/", "translation_vi": "Đi tuyến xanh lá từ sân ga số 2, rồi chuyển tuyến ở ga Trung tâm." },
-          { "turn_id": "t3", "speaker": "B", "text": "How long does it take?", "pronunciation": "/haʊ lɔːŋ dʌz ɪt teɪk/", "translation_vi": "Mất khoảng bao lâu ạ?" },
-          { "turn_id": "t4", "speaker": "A", "text": "About forty minutes. The next train is on time.", "pronunciation": "/əˈbaʊt ˈfɔːrti ˈmɪnɪts ðə nekst treɪn ɪz ɑːn taɪm/", "translation_vi": "Khoảng 40 phút. Chuyến tiếp theo đúng giờ." }
+          {
+            "turn_id": "t1",
+            "speaker": "B",
+            "text": "Excuse me, how do I get to the airport?",
+            "pronunciation": "/ɪkˈskjuːz miː haʊ duː aɪ ɡet tə ði ˈerpɔːrt/",
+            "translation_vi": "Xin lỗi, tôi đi đến sân bay bằng cách nào ạ?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "A",
+            "text": "Take the green line from platform two, then transfer at Central Station.",
+            "pronunciation": "/teɪk ðə ɡriːn laɪn frəm ˈplætfɔːrm tuː ðen trænsˈfɜːr æt ˈsentrəl ˈsteɪʃən/",
+            "translation_vi": "Đi tuyến xanh lá từ sân ga số 2, rồi chuyển tuyến ở ga Trung tâm."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "B",
+            "text": "How long does it take?",
+            "pronunciation": "/haʊ lɔːŋ dʌz ɪt teɪk/",
+            "translation_vi": "Mất khoảng bao lâu ạ?"
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "A",
+            "text": "About forty minutes. The next train is on time.",
+            "pronunciation": "/əˈbaʊt ˈfɔːrti ˈmɪnɪts ðə nekst treɪn ɪz ɑːn taɪm/",
+            "translation_vi": "Khoảng 40 phút. Chuyến tiếp theo đúng giờ."
+          }
         ]
       }
     },
-    { "step_id": "step-summary", "title": "Tổng kết & lịch ôn", "type": "summary", "order": 4, "required_for_unlock": false }
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
   ],
   "content_review_status": "draft",
-  "source": [{ "name": "Polyglot Voice Studio internal sample draft (CEFR A2)", "license": "internal-draft", "accessed_at": "2026-12-27" }]
+  "source": [
+    {
+      "name": "Polyglot Voice Studio internal sample draft (CEFR A2)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
 }

@@ -122,15 +122,21 @@ class ProgressRepository:
             rule = step.get("unlock_rule") or {}
             reqs = rule.get("requires_step_ids", [])
             min_seen = rule.get("min_items_seen", 0)
-            min_score = rule.get("checkpoint_min_score", 0)
+            # Never self-gate the vocabulary_checkpoint step on its own score!
+            min_score = 0 if step.get("type") == "vocabulary_checkpoint" else rule.get("checkpoint_min_score", 0)
 
             reqs_ok = all(r in completed for r in reqs)
             seen_ok = seen_total >= min_seen
             score_ok = best_checkpoint >= min_score
 
-            # Fallback: if no unlock_rule is declared, keep previous required step completed
+            # Fallback for summary/review or steps without explicit unlock_rule:
+            # unlock once vocabulary_checkpoint is passed (or previous step completed)
             if not rule:
-                reqs_ok = flow[idx - 1]["step_id"] in completed
+                cp_step = next((s["step_id"] for s in flow if s.get("type") == "vocabulary_checkpoint"), None)
+                if step.get("type") in {"summary", "review"} and cp_step:
+                    reqs_ok = cp_step in completed
+                else:
+                    reqs_ok = flow[idx - 1]["step_id"] in completed
 
             if reqs_ok and seen_ok and score_ok:
                 unlocked.add(sid)
