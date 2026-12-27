@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://polyglot.local/schemas/user_profile.schema.json",
+  "title": "Polyglot User Profile (JSON Store)",
+  "type": "object",
+  "required": ["schema_version", "user_id", "display_name", "status", "languages", "created_at", "updated_at"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "user_id": { "type": "string", "minLength": 3 },
+    "email": { "type": ["string", "null"], "format": "email" },
+    "password_hash": { "type": ["string", "null"] },
+    "display_name": { "type": "string" },
+    "roles": {
+      "type": "array",
+      "items": { "enum": ["learner", "editor", "reviewer", "admin"] },
+      "default": ["learner"]
+    },
+    "status": { "enum": ["active", "disabled", "pending_delete"] },
+    "is_anonymous": { "type": "boolean", "default": true },
+    "devices": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["device_id", "last_seen_at"],
+        "properties": {
+          "device_id": { "type": "string", "format": "uuid" },
+          "device_label": { "type": "string" },
+          "app_version": { "type": "string" },
+          "last_seen_at": { "type": "string", "format": "date-time" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "languages": {
+      "type": "array",
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["language_code", "priority", "framework", "framework_version", "current_level"],
+        "properties": {
+          "language_code": { "enum": ["en", "zh", "ja"] },
+          "priority": { "type": "integer", "minimum": 1, "maximum": 3 },
+          "framework": { "enum": ["CEFR", "HSK", "JLPT"] },
+          "framework_version": { "type": "string" },
+          "current_level": { "type": "string" },
+          "goal": { "type": "string" },
+          "target_date": { "type": ["string", "null"], "format": "date" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "preferences": {
+      "type": "object",
+      "properties": {
+        "show_pronunciation": { "type": "boolean", "default": true },
+        "show_translation_vi": { "type": "boolean", "default": true },
+        "playback_rate": { "type": "number", "minimum": 0.5, "maximum": 2.0, "default": 1.0 },
+        "theme": { "enum": ["light", "dark", "system"], "default": "system" },
+        "save_audio_history": { "type": "boolean", "default": false }
+      },
+      "additionalProperties": false
+    },
+    "consents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["consent_id", "consent_type", "policy_version", "granted_at"],
+        "properties": {
+          "consent_id": { "type": "string" },
+          "consent_type": { "type": "string" },
+          "policy_version": { "type": "string" },
+          "granted_at": { "type": "string", "format": "date-time" },
+          "revoked_at": { "type": ["string", "null"], "format": "date-time" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "created_at": { "type": "string", "format": "date-time" },
+    "updated_at": { "type": "string", "format": "date-time" }
+  },
+  "additionalProperties": false
+}

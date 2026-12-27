@@ -1,0 +1,164 @@
+{
+  "lesson_id": "en-pre-a1-greetings-01",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "en",
+  "locale": "en-US",
+  "framework": "CEFR",
+  "framework_version": "2020-companion",
+  "level": "Pre-A1",
+  "is_internal_level": false,
+  "topic": "First Greetings",
+  "title": "Hello, my name is... (Chào hỏi cơ bản)",
+  "estimated_minutes": 12,
+  "can_do": [
+    "Chào hỏi và giới thiệu tên bằng câu ngắn đơn giản.",
+    "Nói lời tạm biệt và cảm ơn lịch sự."
+  ],
+  "skills": ["vocabulary", "listening", "pronunciation", "speaking", "interaction"],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "en-pre-001",
+      "term": "hello",
+      "meaning_vi": "xin chào",
+      "part_of_speech": "interjection",
+      "is_required": true,
+      "pronunciation": { "ipa": "/həˈloʊ/", "notes": "Trọng âm ở âm tiết thứ hai." },
+      "examples": [{ "text": "Hello! Nice to meet you.", "translation_vi": "Xin chào! Rất vui được gặp bạn." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-pre-002",
+      "term": "name",
+      "meaning_vi": "tên",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": { "ipa": "/neɪm/", "notes": "Khép môi rõ âm /m/ cuối." },
+      "examples": [{ "text": "My name is Lan.", "translation_vi": "Tên tôi là Lan." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-pre-003",
+      "term": "nice to meet you",
+      "meaning_vi": "rất vui được gặp bạn",
+      "part_of_speech": "phrase",
+      "is_required": true,
+      "pronunciation": { "ipa": "/naɪs tə miːt juː/", "notes": "Đọc lướt 'to' thành /tə/." },
+      "examples": [{ "text": "Nice to meet you, Tom.", "translation_vi": "Rất vui được gặp bạn, Tom." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-pre-004",
+      "term": "thank you",
+      "meaning_vi": "cảm ơn bạn",
+      "part_of_speech": "phrase",
+      "is_required": true,
+      "pronunciation": { "ipa": "/θæŋk juː/", "notes": "Âm đầu /θ/: đầu lưỡi chạm nhẹ răng trên, thổi hơi." },
+      "examples": [{ "text": "Thank you very much!", "translation_vi": "Cảm ơn bạn rất nhiều!" }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-pre-005",
+      "term": "goodbye",
+      "meaning_vi": "tạm biệt",
+      "part_of_speech": "interjection",
+      "is_required": true,
+      "pronunciation": { "ipa": "/ˌɡʊdˈbaɪ/", "notes": "Âm /d/ đọc nhẹ, không tách thành 'gút-đơ-bai'." },
+      "examples": [{ "text": "Goodbye! See you tomorrow.", "translation_vi": "Tạm biệt! Hẹn gặp bạn ngày mai." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-pre-006",
+      "term": "yes",
+      "meaning_vi": "vâng, có",
+      "part_of_speech": "adverb",
+      "is_required": true,
+      "pronunciation": { "ipa": "/jes/", "notes": "Giữ rõ âm /s/ cuối." },
+      "examples": [{ "text": "Yes, I am ready.", "translation_vi": "Vâng, tôi sẵn sàng." }],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-preview"], "min_items_seen": 6, "checkpoint_min_score": 80 },
+      "payload": {
+        "pass_score": 80,
+        "questions": [
+          {
+            "question_id": "en-pre-q1",
+            "kind": "listen_choose",
+            "prompt": "Nghe và chọn nghĩa của 'goodbye'",
+            "options": [
+              { "id": "a", "label": "tạm biệt" },
+              { "id": "b", "label": "xin chào" },
+              { "id": "c", "label": "cảm ơn" }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'Goodbye' dùng để chào tạm biệt.",
+            "vocabulary_ids": ["en-pre-005"]
+          },
+          {
+            "question_id": "en-pre-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ tiếng Anh với nghĩa tiếng Việt",
+            "options": [
+              { "id": "p1", "label": "hello" },
+              { "id": "p2", "label": "name" },
+              { "id": "p3", "label": "yes" }
+            ],
+            "correct_answer": { "hello": "xin chào", "name": "tên", "yes": "vâng, có" },
+            "explanation_vi": "Ghi nhớ cụm 'My name is ...' để tự giới thiệu.",
+            "vocabulary_ids": ["en-pre-001", "en-pre-002", "en-pre-006"]
+          },
+          {
+            "question_id": "en-pre-q3",
+            "kind": "fill_blank",
+            "prompt": "Nice to ___ you!",
+            "correct_answer": "meet",
+            "explanation_vi": "Cụm cố định: Nice to meet you.",
+            "vocabulary_ids": ["en-pre-003"]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B chào hỏi",
+      "type": "roleplay",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "payload": {
+        "scenario": "Hai người bạn mới gặp nhau lần đầu.",
+        "roles": { "A": "Alex", "B": "Lan" },
+        "turns": [
+          { "turn_id": "t1", "speaker": "A", "text": "Hello! My name is Alex.", "pronunciation": "/həˈloʊ maɪ neɪm ɪz ˈælɪks/", "translation_vi": "Xin chào! Tên tôi là Alex." },
+          { "turn_id": "t2", "speaker": "B", "text": "Hello Alex! My name is Lan.", "pronunciation": "/həˈloʊ ˈælɪks maɪ neɪm ɪz lɑːn/", "translation_vi": "Chào Alex! Tên tôi là Lan." },
+          { "turn_id": "t3", "speaker": "A", "text": "Nice to meet you!", "pronunciation": "/naɪs tə miːt juː/", "translation_vi": "Rất vui được gặp bạn!" },
+          { "turn_id": "t4", "speaker": "B", "text": "Nice to meet you too. Thank you!", "pronunciation": "/naɪs tə miːt juː tuː θæŋk juː/", "translation_vi": "Tôi cũng rất vui được gặp bạn. Cảm ơn!" }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 3,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [{ "name": "Polyglot Voice Studio internal sample draft (CEFR Pre-A1)", "license": "internal-draft", "accessed_at": "2026-12-27" }]
+}

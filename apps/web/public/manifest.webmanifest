@@ -1,0 +1,10 @@
+{
+  "name": "Polyglot Voice Studio 4.0",
+  "short_name": "Polyglot",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f8fb",
+  "theme_color": "#1d4ed8",
+  "lang": "vi",
+  "description": "Học tiếng Anh (CEFR), Trung (HSK 3.0), Nhật (JLPT) theo hướng Vocabulary-first và JSON-only."
+}

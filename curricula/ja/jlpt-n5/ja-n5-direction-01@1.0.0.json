@@ -1,0 +1,372 @@
+{
+  "lesson_id": "ja-n5-direction-01",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "N5",
+  "is_internal_level": false,
+  "topic": "Asking for Directions",
+  "title": "Hỏi đường đến nhà ga (駅はどこですか)",
+  "estimated_minutes": 18,
+  "can_do": [
+    "Hỏi đường lịch sự đến địa điểm cơ bản như nhà ga, nhà vệ sinh.",
+    "Hiểu các chỉ dẫn vị trí đơn giản: phải, trái, đi thẳng, gần.",
+    "Nói lời cảm ơn lịch sự sau khi được chỉ đường."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction",
+    "reading"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-n5-dir-001",
+      "term": "駅",
+      "meaning_vi": "nhà ga",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "えき",
+        "romaji": "eki",
+        "notes": "2 mora đều nhịp: e-ki."
+      },
+      "examples": [
+        {
+          "text": "すみません、駅はどこですか。",
+          "pronunciation": "すみません、えきは どこですか。",
+          "translation_vi": "Xin lỗi, nhà ga ở đâu ạ?"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-dir-002",
+      "term": "どこ",
+      "meaning_vi": "ở đâu",
+      "part_of_speech": "interrogative",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "どこ",
+        "romaji": "doko",
+        "notes": "2 mora ngắn, không kéo dài."
+      },
+      "examples": [
+        {
+          "text": "トイレはどこですか。",
+          "pronunciation": "といれは どこですか。",
+          "translation_vi": "Nhà vệ sinh ở đâu ạ?"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-dir-003",
+      "term": "右",
+      "meaning_vi": "bên phải",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "みぎ",
+        "romaji": "migi",
+        "notes": "Hán-Việt là 'hữu' (phải)."
+      },
+      "examples": [
+        {
+          "text": "右に曲がってください。",
+          "pronunciation": "みぎに まがってください。",
+          "translation_vi": "Vui lòng rẽ phải."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-dir-004",
+      "term": "左",
+      "meaning_vi": "bên trái",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ひだり",
+        "romaji": "hidari",
+        "notes": "Hán-Việt là 'tả' (trái)."
+      },
+      "examples": [
+        {
+          "text": "左にあります。",
+          "pronunciation": "ひだりに あります。",
+          "translation_vi": "Nó ở bên trái."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-dir-005",
+      "term": "まっすぐ",
+      "meaning_vi": "đi thẳng",
+      "part_of_speech": "adverb",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "まっすぐ",
+        "romaji": "massugu",
+        "notes": "Chú ý âm ngắt っ: ma-(ngắt 1 nhịp)-su-gu."
+      },
+      "examples": [
+        {
+          "text": "まっすぐ行ってください。",
+          "pronunciation": "まっすぐ いってください。",
+          "translation_vi": "Xin hãy đi thẳng."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-dir-006",
+      "term": "近い",
+      "meaning_vi": "gần",
+      "part_of_speech": "i-adjective",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ちかい",
+        "romaji": "chikai",
+        "notes": "3 mora: chi-ka-i."
+      },
+      "examples": [
+        {
+          "text": "駅はここから近いです。",
+          "pronunciation": "えきは ここから ちかいです。",
+          "translation_vi": "Nhà ga ở gần đây."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-dir-007",
+      "term": "すみません",
+      "meaning_vi": "xin lỗi (mở lời lịch sự)",
+      "part_of_speech": "expression",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "すみません",
+        "romaji": "sumimasen",
+        "notes": "Dùng khi gọi người lạ để hỏi đường hoặc nhờ giúp đỡ."
+      },
+      "examples": [
+        {
+          "text": "すみません、ちょっとお聞きしたいです。",
+          "pronunciation": "すみません、ちょっと おききしたいです。",
+          "translation_vi": "Xin lỗi, tôi muốn hỏi một chút."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-dir-008",
+      "term": "ありがとうございます",
+      "meaning_vi": "cảm ơn rất nhiều (lịch sự)",
+      "part_of_speech": "expression",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ありがとうございます",
+        "romaji": "arigatou gozaimasu",
+        "notes": "Chú ý trường âm とう (tō) và khử âm nguyên âm u ở cuối す."
+      },
+      "examples": [
+        {
+          "text": "どうもありがとうございます。",
+          "pronunciation": "どうも ありがとうございます。",
+          "translation_vi": "Cảm ơn rất nhiều ạ."
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": ["step-vocab-preview"],
+        "min_items_seen": 8,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "ja-q1",
+            "kind": "listen_choose",
+            "prompt": "Nghe và chọn nghĩa đúng của 'まっすぐ'",
+            "options": [
+              { "id": "a", "label": "đi thẳng" },
+              { "id": "b", "label": "bên phải" },
+              { "id": "c", "label": "nhà ga" }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'まっすぐ' có âm ngắt っ, nghĩa là đi thẳng.",
+            "vocabulary_ids": ["ja-n5-dir-005"]
+          },
+          {
+            "question_id": "ja-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép Kanji/từ tiếng Nhật với nghĩa tiếng Việt",
+            "options": [
+              { "id": "p1", "label": "駅" },
+              { "id": "p2", "label": "右" },
+              { "id": "p3", "label": "左" }
+            ],
+            "correct_answer": {
+              "駅": "nhà ga",
+              "右": "bên phải",
+              "左": "bên trái"
+            },
+            "explanation_vi": "右 (みぎ - phải), 左 (ひだり - trái), 駅 (えき - nhà ga).",
+            "vocabulary_ids": ["ja-n5-dir-001", "ja-n5-dir-003", "ja-n5-dir-004"]
+          },
+          {
+            "question_id": "ja-q3",
+            "kind": "fill_blank",
+            "prompt": "すみません、駅は ___ ですか。",
+            "correct_answer": "どこ",
+            "explanation_vi": "Dùng 'どこ' để hỏi vị trí (ở đâu).",
+            "vocabulary_ids": ["ja-n5-dir-002"]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & trợ từ",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": ["step-vocab-checkpoint"],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Hỏi vị trí với [Địa điểm] は どこですか",
+            "pattern": "駅はどこですか。",
+            "note_vi": "Trợ từ は đánh dấu chủ đề được đọc là 'wa' (không phải 'ha')."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B hỏi đường",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": ["step-vocab-checkpoint"],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Người đi đường hỏi thăm vị trí nhà ga gần nhất.",
+        "roles": {
+          "A": "Người dân địa phương",
+          "B": "Người hỏi đường"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "B",
+            "text": "すみません、駅はどこですか。",
+            "pronunciation": "すみません、えきは どこですか。",
+            "translation_vi": "Xin lỗi, nhà ga ở đâu ạ?",
+            "intent": "ask_station_location",
+            "accepted_responses": [
+              "すみません、えきはどこですか。",
+              "駅はどこにありますか。"
+            ]
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "A",
+            "text": "まっすぐ行って、右にあります。",
+            "pronunciation": "まっすぐ いって、みぎに あります。",
+            "translation_vi": "Đi thẳng rồi nhìn sang bên phải là thấy ạ.",
+            "intent": "give_directions"
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "B",
+            "text": "ここから近いですか。",
+            "pronunciation": "ここから ちかいですか。",
+            "translation_vi": "Từ đây đi có gần không ạ?",
+            "intent": "ask_distance",
+            "accepted_responses": [
+              "近いですか。",
+              "ここから ちかいですか。"
+            ]
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "A",
+            "text": "はい、とても近いですよ。",
+            "pronunciation": "はい、とても ちかいですよ。",
+            "translation_vi": "Vâng, rất gần đấy ạ.",
+            "intent": "confirm_near"
+          },
+          {
+            "turn_id": "t5",
+            "speaker": "B",
+            "text": "分かりました。ありがとうございます。",
+            "pronunciation": "わかりました。ありがとう ございます。",
+            "translation_vi": "Tôi hiểu rồi. Cảm ơn nhiều ạ.",
+            "intent": "acknowledge_and_thank",
+            "accepted_responses": [
+              "ありがとうございます。",
+              "わかりました、ありがとうございます。"
+            ]
+          },
+          {
+            "turn_id": "t6",
+            "speaker": "A",
+            "text": "いいえ、どういたしまして。",
+            "pronunciation": "いいえ、どういたしまして。",
+            "translation_vi": "Không có gì đâu ạ.",
+            "intent": "you_are_welcome"
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false,
+      "payload": {
+        "srs_enqueue_all_vocab": true
+      }
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Polyglot Voice Studio internal sample draft (JLPT N5 reference — not official exam list)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

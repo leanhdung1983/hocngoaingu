@@ -1,0 +1,164 @@
+{
+  "lesson_id": "ja-pre-n5-kana-01",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "Pre-N5",
+  "is_internal_level": true,
+  "topic": "First Greetings & Mora",
+  "title": "Pre-N5 (Nội bộ): Chào hỏi & nhịp mora (こんにちは)",
+  "estimated_minutes": 12,
+  "can_do": [
+    "Chào buổi sáng, buổi trưa, buổi tối bằng tiếng Nhật.",
+    "Nghe và giữ đúng trường âm trong こんにちは / ありがとう."
+  ],
+  "skills": ["vocabulary", "listening", "pronunciation", "speaking"],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-pre-001",
+      "term": "おはよう",
+      "meaning_vi": "chào buổi sáng",
+      "part_of_speech": "expression",
+      "is_required": true,
+      "pronunciation": { "kana": "おはよう", "romaji": "ohayou", "notes": "Trường âm ở cuối う (yō). Thêm ございます để lịch sự." },
+      "examples": [{ "text": "おはようございます。", "translation_vi": "Chào buổi sáng (lịch sự)." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-002",
+      "term": "こんにちは",
+      "meaning_vi": "xin chào (ban ngày)",
+      "part_of_speech": "expression",
+      "is_required": true,
+      "pronunciation": { "kana": "こんにちは", "romaji": "konnichiwa", "notes": "Chữ は cuối đọc là 'wa'." },
+      "examples": [{ "text": "こんにちは！", "translation_vi": "Xin chào!" }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-003",
+      "term": "こんばんは",
+      "meaning_vi": "chào buổi tối",
+      "part_of_speech": "expression",
+      "is_required": true,
+      "pronunciation": { "kana": "こんばんは", "romaji": "konbanwa", "notes": "Chữ は cuối đọc là 'wa'." },
+      "examples": [{ "text": "こんばんは！", "translation_vi": "Chào buổi tối!" }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-004",
+      "term": "ありがとう",
+      "meaning_vi": "cảm ơn",
+      "part_of_speech": "expression",
+      "is_required": true,
+      "pronunciation": { "kana": "ありがとう", "romaji": "arigatou", "notes": "5 mora đều nhịp: a-ri-ga-to-u." },
+      "examples": [{ "text": "ありがとう！", "translation_vi": "Cảm ơn nhé!" }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-005",
+      "term": "さようなら",
+      "meaning_vi": "tạm biệt",
+      "part_of_speech": "expression",
+      "is_required": true,
+      "pronunciation": { "kana": "さようなら", "romaji": "sayounara", "notes": "Có trường âm よ-う (yō)." },
+      "examples": [{ "text": "さようなら。", "translation_vi": "Tạm biệt." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-006",
+      "term": "はい",
+      "meaning_vi": "vâng, có",
+      "part_of_speech": "interjection",
+      "is_required": true,
+      "pronunciation": { "kana": "はい", "romaji": "hai", "notes": "2 mora rõ: ha-i." },
+      "examples": [{ "text": "はい、分かりました。", "translation_vi": "Vâng, tôi hiểu rồi." }],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-preview"], "min_items_seen": 6, "checkpoint_min_score": 80 },
+      "payload": {
+        "pass_score": 80,
+        "questions": [
+          {
+            "question_id": "ja-pre-q1",
+            "kind": "listen_choose",
+            "prompt": "Nghe và chọn nghĩa của 'おはよう'",
+            "options": [
+              { "id": "a", "label": "chào buổi sáng" },
+              { "id": "b", "label": "chào buổi tối" },
+              { "id": "c", "label": "tạm biệt" }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "おはよう dùng để chào buổi sáng.",
+            "vocabulary_ids": ["ja-pre-001"]
+          },
+          {
+            "question_id": "ja-pre-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ tiếng Nhật với nghĩa tiếng Việt",
+            "options": [
+              { "id": "p1", "label": "こんにちは" },
+              { "id": "p2", "label": "ありがとう" },
+              { "id": "p3", "label": "はい" }
+            ],
+            "correct_answer": { "こんにちは": "xin chào (ban ngày)", "ありがとう": "cảm ơn", "はい": "vâng, có" },
+            "explanation_vi": "Chú ý chữ は trong こんにちは đọc là 'wa'.",
+            "vocabulary_ids": ["ja-pre-002", "ja-pre-004", "ja-pre-006"]
+          },
+          {
+            "question_id": "ja-pre-q3",
+            "kind": "fill_blank",
+            "prompt": "Chào buổi tối: こん___は",
+            "correct_answer": "ばん",
+            "explanation_vi": "こんばんは (konbanwa) là chào buổi tối.",
+            "vocabulary_ids": ["ja-pre-003"]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B chào hỏi",
+      "type": "roleplay",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "payload": {
+        "scenario": "Chào nhau lịch sự vào ban ngày.",
+        "roles": { "A": "Minh", "B": "Kenji" },
+        "turns": [
+          { "turn_id": "t1", "speaker": "A", "text": "こんにちは！", "pronunciation": "konnichiwa", "translation_vi": "Xin chào!" },
+          { "turn_id": "t2", "speaker": "B", "text": "こんにちは。はい、ありがとう。", "pronunciation": "konnichiwa. hai, arigatou.", "translation_vi": "Xin chào. Vâng, cảm ơn nhé." },
+          { "turn_id": "t3", "speaker": "A", "text": "さようなら。", "pronunciation": "sayounara", "translation_vi": "Tạm biệt." },
+          { "turn_id": "t4", "speaker": "B", "text": "さようなら。", "pronunciation": "sayounara", "translation_vi": "Tạm biệt." }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 3,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [{ "name": "Polyglot Voice Studio internal sample draft (Pre-N5 nội bộ — không phải N6)", "license": "internal-draft", "accessed_at": "2026-12-27" }]
+}

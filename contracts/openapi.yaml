@@ -1,0 +1,434 @@
+openapi: 3.1.0
+info:
+  title: Polyglot Voice Studio API
+  version: 2.0.0
+  description: >
+    REST contract for Polyglot Voice Studio 4.0 (Vocabulary-first, JSON-only repository storage).
+    Supports both anonymous device-local profiles and authenticated user accounts.
+servers:
+  - url: /api/v1
+paths:
+  /health:
+    get:
+      tags: [system]
+      summary: Health check
+      responses:
+        "200":
+          description: Healthy
+  /auth/register:
+    post:
+      tags: [auth]
+      summary: Register a new learner account
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [email, password, display_name]
+              properties:
+                email: { type: string, format: email }
+                password: { type: string, minLength: 8 }
+                display_name: { type: string }
+                anonymous_device_id: { type: string, format: uuid }
+      responses:
+        "201":
+          description: Account created
+        "409":
+          description: Email already registered
+  /auth/login:
+    post:
+      tags: [auth]
+      summary: Login and receive short-lived access token (refresh token via HttpOnly cookie)
+      responses:
+        "200":
+          description: Authenticated
+        "401":
+          description: Invalid credentials
+  /auth/refresh:
+    post:
+      tags: [auth]
+      summary: Refresh access token using HttpOnly cookie and CSRF header
+      responses:
+        "200":
+          description: Token refreshed
+        "401":
+          description: Refresh session expired
+  /auth/logout:
+    post:
+      tags: [auth]
+      summary: Revoke current refresh session
+      responses:
+        "204":
+          description: Logged out
+  /me:
+    get:
+      tags: [identity]
+      summary: Get current user profile
+      security: [{ bearerAuth: [] }]
+      responses:
+        "200":
+          description: Profile
+    patch:
+      tags: [identity]
+      summary: Update current user profile and language preferences
+      security: [{ bearerAuth: [] }]
+      responses:
+        "200":
+          description: Updated profile
+    delete:
+      tags: [identity]
+      summary: Delete account and personal JSON data per retention policy
+      security: [{ bearerAuth: [] }]
+      responses:
+        "202":
+          description: Deletion scheduled/completed
+  /me/export:
+    get:
+      tags: [identity]
+      summary: Export learner profile, progress, vocabulary mastery, and SRS as JSON bundle
+      security: [{ bearerAuth: [] }]
+      responses:
+        "200":
+          description: JSON export bundle
+  /curricula:
+    get:
+      tags: [curriculum]
+      summary: List published curricula (CEFR, HSK, JLPT)
+      responses:
+        "200":
+          description: Curriculum list
+  /curricula/{language_code}/levels:
+    get:
+      tags: [curriculum]
+      summary: List levels in a language curriculum version
+      parameters:
+        - in: path
+          name: language_code
+          required: true
+          schema: { type: string, enum: [en, zh, ja] }
+      responses:
+        "200":
+          description: Levels
+  /courses:
+    get:
+      tags: [curriculum]
+      summary: List published courses
+      parameters:
+        - in: query
+          name: language_code
+          schema: { type: string, enum: [en, zh, ja] }
+        - in: query
+          name: level
+          schema: { type: string }
+      responses:
+        "200":
+          description: Course list
+  /courses/{course_id}:
+    get:
+      tags: [curriculum]
+      summary: Get course detail and lesson index
+      parameters:
+        - in: path
+          name: course_id
+          required: true
+          schema: { type: string }
+      responses:
+        "200":
+          description: Course detail
+        "404":
+          description: Not found
+  /lessons/{lesson_id}:
+    get:
+      tags: [content]
+      summary: Get published lesson content matching lesson.schema.json
+      parameters:
+        - in: path
+          name: lesson_id
+          required: true
+          schema: { type: string }
+        - in: query
+          name: version
+          schema: { type: string }
+      responses:
+        "200":
+          description: Lesson snapshot
+        "404":
+          description: Not found
+  /lessons/{lesson_id}/manifest:
+    get:
+      tags: [offline]
+      summary: Get offline package manifest (assets, checksums, sizes)
+      parameters:
+        - in: path
+          name: lesson_id
+          required: true
+          schema: { type: string }
+      responses:
+        "200":
+          description: Offline manifest
+  /lessons/{lesson_id}/learning-flow:
+    get:
+      tags: [vocabulary-first]
+      summary: Get ordered learning steps with locked/available/in_progress/completed state
+      parameters:
+        - in: path
+          name: lesson_id
+          required: true
+          schema: { type: string }
+      responses:
+        "200":
+          description: Learning flow state
+  /lessons/{lesson_id}/vocabulary:
+    get:
+      tags: [vocabulary-first]
+      summary: Get ordered lesson vocabulary with personal mastery state
+      parameters:
+        - in: path
+          name: lesson_id
+          required: true
+          schema: { type: string }
+      responses:
+        "200":
+          description: Vocabulary list and progress
+  /vocabulary/{vocabulary_id}/progress:
+    put:
+      tags: [vocabulary-first]
+      summary: Update per-word mastery (idempotent via event_id)
+      parameters:
+        - in: path
+          name: vocabulary_id
+          required: true
+          schema: { type: string }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [event_id, lesson_version_id, status]
+              properties:
+                event_id: { type: string, format: uuid }
+                lesson_version_id: { type: string }
+                status: { type: string, enum: [new, seen, practiced, mastered, needs_review] }
+                seen_delta: { type: integer, minimum: 0 }
+                listen_delta: { type: integer, minimum: 0 }
+                correct_delta: { type: integer, minimum: 0 }
+                incorrect_delta: { type: integer, minimum: 0 }
+      responses:
+        "200":
+          description: Updated vocabulary progress
+  /lessons/{lesson_id}/vocabulary-checkpoints:
+    post:
+      tags: [vocabulary-first]
+      summary: Submit checkpoint answers for server-side verification and step unlock
+      parameters:
+        - in: path
+          name: lesson_id
+          required: true
+          schema: { type: string }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [event_id, lesson_version, answers]
+              properties:
+                event_id: { type: string, format: uuid }
+                lesson_version: { type: string }
+                answers:
+                  type: array
+                  items:
+                    type: object
+                    required: [question_id, answer]
+                    properties:
+                      question_id: { type: string }
+                      answer: {}
+      responses:
+        "200":
+          description: Graded checkpoint result with newly unlocked step IDs
+        "400":
+          description: Invalid checkpoint submission
+  /lessons/{lesson_id}/steps/{step_id}/progress:
+    put:
+      tags: [vocabulary-first]
+      summary: Save step progress after server verifies unlock rules
+      parameters:
+        - in: path
+          name: lesson_id
+          required: true
+          schema: { type: string }
+        - in: path
+          name: step_id
+          required: true
+          schema: { type: string }
+      responses:
+        "200":
+          description: Step progress saved
+        "403":
+          description: Step is still locked (vocabulary prerequisite unmet)
+  /progress/events:
+    post:
+      tags: [sync]
+      summary: Push idempotent local learning events (JSONL append-only)
+      parameters:
+        - in: header
+          name: Idempotency-Key
+          required: true
+          schema: { type: string }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [device_id, events]
+              properties:
+                device_id: { type: string, format: uuid }
+                events:
+                  type: array
+                  items:
+                    type: object
+                    required: [event_id, event_type, occurred_at, payload]
+                    properties:
+                      event_id: { type: string, format: uuid }
+                      event_type: { type: string }
+                      occurred_at: { type: string, format: date-time }
+                      payload: { type: object }
+      responses:
+        "200":
+          description: Accepted or already processed
+        "409":
+          description: Conflict requiring client reconciliation
+  /progress/snapshot:
+    get:
+      tags: [sync]
+      summary: Fetch consolidated progress snapshot for sync
+      responses:
+        "200":
+          description: Progress snapshot
+  /speech/transcriptions:
+    post:
+      tags: [speech]
+      summary: Transcribe user audio after explicit consent
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              required: [consent_id, locale, audio]
+              properties:
+                consent_id: { type: string }
+                locale: { type: string }
+                audio: { type: string, format: binary }
+      responses:
+        "200":
+          description: Transcript result
+        "403":
+          description: Consent missing
+        "413":
+          description: Audio too large
+        "503":
+          description: Speech provider unavailable
+  /speech/synthesis:
+    post:
+      tags: [speech]
+      summary: Synthesize TTS audio or return cached asset
+      responses:
+        "200":
+          description: Audio asset reference
+        "503":
+          description: TTS provider unavailable
+  /roleplay/sessions:
+    post:
+      tags: [roleplay]
+      summary: Start a roleplay session (requires unlocked roleplay step)
+      responses:
+        "201":
+          description: Session created
+        "403":
+          description: Roleplay step locked
+  /roleplay/sessions/{session_id}/turns:
+    post:
+      tags: [roleplay]
+      summary: Submit a learner turn (voice transcript or text fallback)
+      parameters:
+        - in: path
+          name: session_id
+          required: true
+          schema: { type: string }
+      responses:
+        "200":
+          description: Turn evaluated
+  /srs/due:
+    get:
+      tags: [srs]
+      summary: Get SRS items due for review
+      parameters:
+        - in: query
+          name: language_code
+          schema: { type: string, enum: [en, zh, ja] }
+      responses:
+        "200":
+          description: Due SRS items
+  /srs/reviews:
+    post:
+      tags: [srs]
+      summary: Submit SRS review rating (idempotent)
+      responses:
+        "200":
+          description: Next review schedule
+  /ai/tutor/messages:
+    post:
+      tags: [ai]
+      summary: Send a context-bound message to AI Tutor gateway
+      responses:
+        "200":
+          description: Structured tutor response
+        "429":
+          description: Quota exceeded
+        "503":
+          description: AI provider unavailable (client should offer scripted fallback)
+  /analytics/overview:
+    get:
+      tags: [analytics]
+      summary: Get per-language skill analytics overview
+      responses:
+        "200":
+          description: Skill overview
+  /content/lessons:
+    post:
+      tags: [content-studio]
+      summary: Create a draft lesson (editor role)
+      security: [{ bearerAuth: [] }]
+      responses:
+        "201":
+          description: Draft created
+  /content/lessons/{lesson_id}/submit-review:
+    post:
+      tags: [content-studio]
+      summary: Submit draft lesson for expert review
+      security: [{ bearerAuth: [] }]
+      responses:
+        "200":
+          description: Submitted for review
+  /content/lessons/{lesson_id}/publish:
+    post:
+      tags: [content-studio]
+      summary: Publish approved immutable lesson version (reviewer/admin role)
+      security: [{ bearerAuth: [] }]
+      responses:
+        "200":
+          description: Published
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+    csrfHeader:
+      type: apiKey
+      in: header
+      name: X-CSRF-Token

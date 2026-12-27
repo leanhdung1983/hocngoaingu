@@ -1,0 +1,368 @@
+{
+  "lesson_id": "en-a1-shopping-01",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "en",
+  "locale": "en-US",
+  "framework": "CEFR",
+  "framework_version": "2020-companion",
+  "level": "A1",
+  "is_internal_level": false,
+  "topic": "Shopping & Prices",
+  "title": "Asking the price and buying clothes",
+  "estimated_minutes": 18,
+  "can_do": [
+    "Hỏi giá một món đồ trong cửa hàng bằng tiếng Anh tự nhiên.",
+    "Hỏi cỡ áo/giày (size) và đề nghị thử đồ.",
+    "Hiểu số tiền cơ bản khi người bán trả lời."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction",
+    "reading"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "en-a1-shop-001",
+      "term": "shirt",
+      "meaning_vi": "áo sơ mi",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "/ʃɜːrt/",
+        "notes": "Chú ý âm đầu /ʃ/ tròn môi và âm cuối /t/ bật nhẹ, tránh nuốt âm cuối."
+      },
+      "examples": [
+        {
+          "text": "I like this blue shirt.",
+          "pronunciation": "/aɪ laɪk ðɪs bluː ʃɜːrt/",
+          "translation_vi": "Tôi thích chiếc áo sơ mi màu xanh này."
+        }
+      ],
+      "collocations": ["a white shirt", "try on a shirt"],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a1-shop-002",
+      "term": "price",
+      "meaning_vi": "giá tiền",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "/praɪs/",
+        "notes": "Phát âm rõ âm /s/ cuối để không nhầm với prize (/praɪz/)."
+      },
+      "examples": [
+        {
+          "text": "What is the price of this bag?",
+          "pronunciation": "/wʌt ɪz ðə praɪs əv ðɪs bæɡ/",
+          "translation_vi": "Chiếc túi này giá bao nhiêu?"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a1-shop-003",
+      "term": "size",
+      "meaning_vi": "cỡ, kích cỡ",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "/saɪz/",
+        "notes": "Âm cuối /z/ rung nhẹ dây thanh."
+      },
+      "examples": [
+        {
+          "text": "Do you have a medium size?",
+          "pronunciation": "/duː juː hæv ə ˈmiːdiəm saɪz/",
+          "translation_vi": "Bạn có cỡ vừa không?"
+        }
+      ],
+      "collocations": ["small/medium/large size", "my size"],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a1-shop-004",
+      "term": "try on",
+      "meaning_vi": "thử (quần áo, giày dép)",
+      "part_of_speech": "phrasal verb",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "/traɪ ɑːn/",
+        "notes": "Nối âm mượt giữa try và on."
+      },
+      "examples": [
+        {
+          "text": "Can I try it on?",
+          "pronunciation": "/kæn aɪ traɪ ɪt ɑːn/",
+          "translation_vi": "Tôi có thể thử nó không?"
+        }
+      ],
+      "usage_notes": "Khi dùng đại từ 'it', luôn đặt giữa: try it on (không nói try on it).",
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a1-shop-005",
+      "term": "fitting room",
+      "meaning_vi": "phòng thử đồ",
+      "part_of_speech": "noun phrase",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "/ˈfɪtɪŋ ruːm/",
+        "notes": "Trọng âm ở âm tiết đầu: FIT-ting."
+      },
+      "examples": [
+        {
+          "text": "The fitting room is over there.",
+          "pronunciation": "/ðə ˈfɪtɪŋ ruːm ɪz ˈoʊvər ðer/",
+          "translation_vi": "Phòng thử đồ ở đằng kia."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a1-shop-006",
+      "term": "How much is it?",
+      "meaning_vi": "Cái này giá bao nhiêu?",
+      "part_of_speech": "phrase",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "/haʊ mʌtʃ ɪz ɪt/",
+        "notes": "Nối âm 'is it' thành /ɪzɪt/."
+      },
+      "examples": [
+        {
+          "text": "Excuse me, how much is it?",
+          "pronunciation": "/ɪkˈskjuːz miː haʊ mʌtʃ ɪz ɪt/",
+          "translation_vi": "Xin lỗi, cái này giá bao nhiêu ạ?"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a1-shop-007",
+      "term": "expensive",
+      "meaning_vi": "đắt",
+      "part_of_speech": "adjective",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "/ɪkˈspensɪv/",
+        "notes": "Trọng âm ở âm tiết thứ hai: ex-PEN-sive."
+      },
+      "examples": [
+        {
+          "text": "This jacket is too expensive for me.",
+          "pronunciation": "/ðɪs ˈdʒækɪt ɪz tuː ɪkˈspensɪv fɔːr miː/",
+          "translation_vi": "Chiếc áo khoác này đắt quá đối với tôi."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a1-shop-008",
+      "term": "receipt",
+      "meaning_vi": "hóa đơn",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "/rɪˈsiːt/",
+        "notes": "Chữ 'p' là âm câm! Không đọc /rɪˈsiːpt/."
+      },
+      "examples": [
+        {
+          "text": "Here is your receipt. Thank you!",
+          "pronunciation": "/hɪr ɪz jʊr rɪˈsiːt θæŋk juː/",
+          "translation_vi": "Đây là hóa đơn của bạn. Cảm ơn bạn!"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": ["step-vocab-preview"],
+        "min_items_seen": 8,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "en-q1",
+            "kind": "listen_choose",
+            "prompt": "Nghe và chọn nghĩa đúng của 'fitting room'",
+            "options": [
+              { "id": "a", "label": "phòng thử đồ" },
+              { "id": "b", "label": "hóa đơn" },
+              { "id": "c", "label": "áo sơ mi" }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'Fitting room' là phòng thử đồ trong cửa hàng quần áo.",
+            "vocabulary_ids": ["en-a1-shop-005"]
+          },
+          {
+            "question_id": "en-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ tiếng Anh với nghĩa tiếng Việt",
+            "options": [
+              { "id": "p1", "label": "shirt" },
+              { "id": "p2", "label": "receipt" },
+              { "id": "p3", "label": "expensive" }
+            ],
+            "correct_answer": {
+              "shirt": "áo sơ mi",
+              "receipt": "hóa đơn",
+              "expensive": "đắt"
+            },
+            "explanation_vi": "Lưu ý chữ 'p' trong 'receipt' là âm câm (/rɪˈsiːt/).",
+            "vocabulary_ids": ["en-a1-shop-001", "en-a1-shop-007", "en-a1-shop-008"]
+          },
+          {
+            "question_id": "en-q3",
+            "kind": "fill_blank",
+            "prompt": "Excuse me, can I ___ this shirt on?",
+            "correct_answer": "try",
+            "explanation_vi": "Cụm động từ 'try (something) on' nghĩa là mặc thử đồ.",
+            "vocabulary_ids": ["en-a1-shop-004"]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Mẫu câu & ngữ pháp",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": ["step-vocab-checkpoint"],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Hỏi giá số ít / số nhiều",
+            "pattern": "How much is this/it? — How much are these/they?",
+            "note_vi": "Người Việt hay quên đổi 'is' sang 'are' với danh từ số nhiều (shoes, jeans)."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B tại cửa hàng",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": ["step-vocab-checkpoint"],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Khách hàng hỏi giá và xin thử áo sơ mi màu xanh.",
+        "roles": {
+          "A": "Nhân viên bán hàng",
+          "B": "Khách hàng"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "Hi! Can I help you?",
+            "pronunciation": "/haɪ kæn aɪ help juː/",
+            "translation_vi": "Chào bạn! Tôi có thể giúp gì cho bạn?",
+            "intent": "greet_customer"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "Yes, how much is this blue shirt?",
+            "pronunciation": "/jes haʊ mʌtʃ ɪz ðɪs bluː ʃɜːrt/",
+            "translation_vi": "Vâng, chiếc áo sơ mi xanh này giá bao nhiêu ạ?",
+            "intent": "ask_price",
+            "accepted_responses": [
+              "How much is this shirt?",
+              "What is the price of this blue shirt?",
+              "How much is it?"
+            ]
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "It is twenty-five dollars. What size do you need?",
+            "pronunciation": "/ɪt ɪz ˈtwenti faɪv ˈdɑːlərz wʌt saɪz duː juː niːd/",
+            "translation_vi": "Nó giá 25 đô la. Bạn cần cỡ nào?",
+            "intent": "answer_price_ask_size"
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "Medium, please. Can I try it on?",
+            "pronunciation": "/ˈmiːdiəm pliːz kæn aɪ traɪ ɪt ɑːn/",
+            "translation_vi": "Cỡ vừa ạ. Tôi có thể thử nó không?",
+            "intent": "give_size_ask_try_on",
+            "accepted_responses": [
+              "A medium size, please. Can I try it on?",
+              "Size M, please. Where is the fitting room?"
+            ]
+          },
+          {
+            "turn_id": "t5",
+            "speaker": "A",
+            "text": "Of course! The fitting room is over there.",
+            "pronunciation": "/əv kɔːrs ðə ˈfɪtɪŋ ruːm ɪz ˈoʊvər ðer/",
+            "translation_vi": "Tất nhiên rồi! Phòng thử đồ ở đằng kia.",
+            "intent": "direct_to_fitting_room"
+          },
+          {
+            "turn_id": "t6",
+            "speaker": "B",
+            "text": "Thank you! I will take it.",
+            "pronunciation": "/θæŋk juː aɪ wɪl teɪk ɪt/",
+            "translation_vi": "Cảm ơn! Tôi sẽ lấy nó.",
+            "intent": "decide_to_buy",
+            "accepted_responses": [
+              "Thanks, I'll take it.",
+              "Great, I want to buy it."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false,
+      "payload": {
+        "srs_enqueue_all_vocab": true
+      }
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Polyglot Voice Studio internal sample draft (CEFR 2020 Companion Volume)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

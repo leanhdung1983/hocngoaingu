@@ -1,0 +1,373 @@
+{
+  "lesson_id": "zh-hsk1-ordering-01",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "zh",
+  "locale": "zh-CN",
+  "framework": "HSK",
+  "framework_version": "3.0",
+  "level": "HSK1",
+  "is_internal_level": false,
+  "topic": "Ordering Drinks & Food",
+  "title": "Gọi đồ uống và hỏi giá (点饮料)",
+  "estimated_minutes": 18,
+  "can_do": [
+    "Gọi trà hoặc cà phê bằng câu lịch sự cơ bản.",
+    "Nói số lượng và yêu cầu nóng/lạnh đơn giản.",
+    "Hỏi giá tiền và nói cảm ơn."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction",
+    "reading"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "zh-hsk1-ord-001",
+      "term": "茶",
+      "meaning_vi": "trà",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "chá",
+        "tone_pattern": "2",
+        "notes": "Âm đầu ch bật hơi và uốn lưỡi; thanh 2 đi lên."
+      },
+      "examples": [
+        {
+          "text": "我想喝茶。",
+          "pronunciation": "Wǒ xiǎng hē chá.",
+          "translation_vi": "Tôi muốn uống trà."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-ord-002",
+      "term": "咖啡",
+      "meaning_vi": "cà phê",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "kāfēi",
+        "tone_pattern": "1-1",
+        "notes": "Cả hai đều thanh 1 cao và đều; âm k bật hơi."
+      },
+      "examples": [
+        {
+          "text": "我要一杯热咖啡。",
+          "pronunciation": "Wǒ yào yì bēi rè kāfēi.",
+          "translation_vi": "Tôi muốn một cốc cà phê nóng."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-ord-003",
+      "term": "喝",
+      "meaning_vi": "uống",
+      "part_of_speech": "verb",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "hē",
+        "tone_pattern": "1",
+        "notes": "Thanh 1, không nhầm với 渴 (kě - khát)."
+      },
+      "examples": [
+        {
+          "text": "你喝什么？",
+          "pronunciation": "Nǐ hē shénme?",
+          "translation_vi": "Bạn uống gì?"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-ord-004",
+      "term": "杯",
+      "meaning_vi": "cốc, ly (lượng từ)",
+      "part_of_speech": "classifier",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "bēi",
+        "tone_pattern": "1",
+        "notes": "Đứng sau số từ: 一杯 (yì bēi - một cốc). Chú ý biến điệu của 一."
+      },
+      "examples": [
+        {
+          "text": "给我一杯水，谢谢。",
+          "pronunciation": "Gěi wǒ yì bēi shuǐ, xièxie.",
+          "translation_vi": "Cho tôi một cốc nước, cảm ơn."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-ord-005",
+      "term": "热",
+      "meaning_vi": "nóng",
+      "part_of_speech": "adjective",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "rè",
+        "tone_pattern": "4",
+        "notes": "Thanh 4 dứt khoát đi xuống."
+      },
+      "examples": [
+        {
+          "text": "这杯茶很热。",
+          "pronunciation": "Zhè bēi chá hěn rè.",
+          "translation_vi": "Cốc trà này rất nóng."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-ord-006",
+      "term": "多少钱",
+      "meaning_vi": "bao nhiêu tiền",
+      "part_of_speech": "phrase",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "duōshao qián",
+        "tone_pattern": "1-0-2",
+        "notes": "Âm 'shao' đọc nhẹ (thanh nhẹ)."
+      },
+      "examples": [
+        {
+          "text": "一杯咖啡多少钱？",
+          "pronunciation": "Yì bēi kāfēi duōshao qián?",
+          "translation_vi": "Một cốc cà phê bao nhiêu tiền?"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-ord-007",
+      "term": "块",
+      "meaning_vi": "đồng/tệ (khẩu ngữ)",
+      "part_of_speech": "classifier",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "kuài",
+        "tone_pattern": "4",
+        "notes": "Dùng trong giao tiếp hàng ngày thay cho 元 (yuán)."
+      },
+      "examples": [
+        {
+          "text": "二十块钱。",
+          "pronunciation": "Èrshí kuài qián.",
+          "translation_vi": "20 tệ."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-ord-008",
+      "term": "谢谢",
+      "meaning_vi": "cảm ơn",
+      "part_of_speech": "verb",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "xièxie",
+        "tone_pattern": "4-0",
+        "notes": "Âm thứ hai đọc thanh nhẹ."
+      },
+      "examples": [
+        {
+          "text": "谢谢你！",
+          "pronunciation": "Xièxie nǐ!",
+          "translation_vi": "Cảm ơn bạn!"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": ["step-vocab-preview"],
+        "min_items_seen": 8,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "zh-q1",
+            "kind": "listen_choose",
+            "prompt": "Nghe và chọn nghĩa đúng của '茶 (chá)'",
+            "options": [
+              { "id": "a", "label": "trà" },
+              { "id": "b", "label": "cà phê" },
+              { "id": "c", "label": "nóng" }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "茶 (chá) nghĩa là trà, thanh 2 đi lên.",
+            "vocabulary_ids": ["zh-hsk1-ord-001"]
+          },
+          {
+            "question_id": "zh-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép chữ Hán với nghĩa tiếng Việt",
+            "options": [
+              { "id": "p1", "label": "喝" },
+              { "id": "p2", "label": "热" },
+              { "id": "p3", "label": "多少钱" }
+            ],
+            "correct_answer": {
+              "喝": "uống",
+              "热": "nóng",
+              "多少钱": "bao nhiêu tiền"
+            },
+            "explanation_vi": "Phân biệt 喝 (hē - uống) với 渴 (kě - khát).",
+            "vocabulary_ids": ["zh-hsk1-ord-003", "zh-hsk1-ord-005", "zh-hsk1-ord-006"]
+          },
+          {
+            "question_id": "zh-q3",
+            "kind": "fill_blank",
+            "prompt": "我要一 ___ 咖啡。",
+            "correct_answer": "杯",
+            "explanation_vi": "Lượng từ cho đồ uống đựng trong cốc/ly là 杯 (bēi).",
+            "vocabulary_ids": ["zh-hsk1-ord-004"]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & biến điệu",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": ["step-vocab-checkpoint"],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Biến điệu của 一 (yī)",
+            "pattern": "一杯 (yì bēi) — thanh 1 đi sau → 一 đổi thành thanh 4 (yì)",
+            "note_vi": "Ở bài này 一 đứng trước 杯 (bēi, thanh 1), nên đọc là yì bēi."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B tại quán nước",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": ["step-vocab-checkpoint"],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Khách gọi một cốc cà phê nóng và hỏi giá tại quán.",
+        "roles": {
+          "A": "Nhân viên quán",
+          "B": "Khách hàng"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "你好！你想喝什么？",
+            "pronunciation": "Nǐ hǎo! Nǐ xiǎng hē shénme?",
+            "translation_vi": "Chào bạn! Bạn muốn uống gì?",
+            "intent": "greet_and_ask_order"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "我要一杯热咖啡。",
+            "pronunciation": "Wǒ yào yì bēi rè kāfēi.",
+            "translation_vi": "Tôi muốn một cốc cà phê nóng.",
+            "intent": "order_drink",
+            "accepted_responses": [
+              "我想喝热咖啡。",
+              "给我一杯热咖啡。",
+              "一杯热咖啡。"
+            ]
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "好的，请稍等。",
+            "pronunciation": "Hǎo de, qǐng shāoděng.",
+            "translation_vi": "Vâng, xin đợi một chút.",
+            "intent": "confirm_order"
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "请问，多少钱？",
+            "pronunciation": "Qǐngwèn, duōshao qián?",
+            "translation_vi": "Xin hỏi, bao nhiêu tiền ạ?",
+            "intent": "ask_price",
+            "accepted_responses": [
+              "一杯咖啡多少钱？",
+              "多少钱？"
+            ]
+          },
+          {
+            "turn_id": "t5",
+            "speaker": "A",
+            "text": "二十块钱。",
+            "pronunciation": "Èrshí kuài qián.",
+            "translation_vi": "20 tệ ạ.",
+            "intent": "state_price"
+          },
+          {
+            "turn_id": "t6",
+            "speaker": "B",
+            "text": "给你钱，谢谢！",
+            "pronunciation": "Gěi nǐ qián, xièxie!",
+            "translation_vi": "Gửi bạn tiền, cảm ơn!",
+            "intent": "pay_and_thank",
+            "accepted_responses": [
+              "谢谢你！",
+              "谢谢！"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false,
+      "payload": {
+        "srs_enqueue_all_vocab": true
+      }
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Polyglot Voice Studio internal sample draft (HSK 3.0 Level 1 reference)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

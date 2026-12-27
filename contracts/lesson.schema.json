@@ -1,0 +1,395 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://polyglot.local/schemas/lesson.schema.json",
+  "title": "Polyglot Lesson",
+  "description": "Canonical immutable versioned JSON schema for Polyglot Voice Studio 4.0 lessons (Vocabulary-first).",
+  "type": "object",
+  "required": [
+    "lesson_id",
+    "version",
+    "schema_version",
+    "language_code",
+    "locale",
+    "framework",
+    "framework_version",
+    "level",
+    "topic",
+    "title",
+    "can_do",
+    "skills",
+    "vocabulary_set",
+    "learning_flow",
+    "content_review_status"
+  ],
+  "properties": {
+    "lesson_id": {
+      "type": "string",
+      "minLength": 3,
+      "pattern": "^[a-z0-9][a-z0-9._-]*$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$",
+      "description": "Semantic version of this immutable lesson snapshot."
+    },
+    "schema_version": {
+      "type": "string",
+      "const": "2.0.0"
+    },
+    "language_code": {
+      "enum": ["en", "zh", "ja"],
+      "description": "Canonical language pack identifier aligned with curriculum_seed.json."
+    },
+    "locale": {
+      "enum": ["en-US", "en-GB", "zh-CN", "zh-TW", "ja-JP"],
+      "description": "Target audio/script locale for this lesson variant."
+    },
+    "framework": {
+      "enum": ["CEFR", "HSK", "JLPT"]
+    },
+    "framework_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "level": {
+      "type": "string",
+      "minLength": 1
+    },
+    "is_internal_level": {
+      "type": "boolean",
+      "default": false
+    },
+    "topic": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "estimated_minutes": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 180
+    },
+    "can_do": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "minItems": 1
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "listening",
+          "speaking",
+          "reading",
+          "writing",
+          "vocabulary",
+          "grammar",
+          "pronunciation",
+          "interaction"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "vocabulary_set": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Vocabulary is the mandatory first learning stage for every lesson.",
+      "items": { "$ref": "#/$defs/vocabulary_item" }
+    },
+    "learning_flow": {
+      "type": "array",
+      "minItems": 2,
+      "description": "Single source of truth for ordered lesson stages. vocabulary_preview MUST be first (order 0).",
+      "prefixItems": [
+        {
+          "type": "object",
+          "required": ["step_id", "type", "order", "required_for_unlock"],
+          "properties": {
+            "type": { "const": "vocabulary_preview" },
+            "order": { "const": 0 }
+          }
+        }
+      ],
+      "items": { "$ref": "#/$defs/learning_step" }
+    },
+    "assets": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/lesson_asset" }
+    },
+    "content_review_status": { "$ref": "#/$defs/review_status" },
+    "source": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/source_ref" }
+    },
+    "published_at": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "review_status": {
+      "enum": [
+        "draft",
+        "ai_review",
+        "expert_review",
+        "approved",
+        "published",
+        "rejected"
+      ]
+    },
+    "source_ref": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "format": "uri" },
+        "license": { "type": "string" },
+        "attribution": { "type": "string" },
+        "accessed_at": { "type": "string", "format": "date" }
+      },
+      "additionalProperties": false
+    },
+    "lesson_asset": {
+      "type": "object",
+      "required": ["asset_id", "type", "locale", "license"],
+      "properties": {
+        "asset_id": { "type": "string", "minLength": 1 },
+        "type": { "enum": ["audio", "image", "document"] },
+        "locale": { "type": "string" },
+        "uri": { "type": "string" },
+        "checksum_sha256": { "type": "string" },
+        "size_bytes": { "type": "integer", "minimum": 0 },
+        "license": { "type": "string" },
+        "attribution": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "vocabulary_item": {
+      "type": "object",
+      "required": ["vocabulary_id", "term", "meaning_vi", "examples"],
+      "properties": {
+        "vocabulary_id": { "type": "string", "minLength": 2 },
+        "term": { "type": "string", "minLength": 1 },
+        "meaning_vi": { "type": "string", "minLength": 1 },
+        "part_of_speech": { "type": "string" },
+        "group_label": { "type": "string" },
+        "is_required": { "type": "boolean", "default": true },
+        "pronunciation": {
+          "type": "object",
+          "properties": {
+            "ipa": { "type": "string" },
+            "pinyin": { "type": "string" },
+            "tone_pattern": { "type": "string" },
+            "kana": { "type": "string" },
+            "romaji": { "type": "string" },
+            "pitch_accent": { "type": "string" },
+            "notes": { "type": "string" }
+          },
+          "additionalProperties": false
+        },
+        "examples": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["text", "translation_vi"],
+            "properties": {
+              "text": { "type": "string", "minLength": 1 },
+              "pronunciation": { "type": "string" },
+              "translation_vi": { "type": "string", "minLength": 1 },
+              "audio_asset_id": { "type": "string" }
+            },
+            "additionalProperties": false
+          }
+        },
+        "audio_asset_id": { "type": "string" },
+        "image_asset_id": { "type": "string" },
+        "collocations": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "usage_notes": { "type": "string" },
+        "source": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/source_ref" }
+        },
+        "review_status": { "$ref": "#/$defs/review_status" }
+      },
+      "additionalProperties": false
+    },
+    "unlock_rule": {
+      "type": "object",
+      "properties": {
+        "requires_step_ids": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "min_items_seen": { "type": "integer", "minimum": 0 },
+        "min_items_listened": { "type": "integer", "minimum": 0 },
+        "checkpoint_min_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "additionalProperties": false
+    },
+    "learning_step": {
+      "type": "object",
+      "required": ["step_id", "type", "order", "required_for_unlock"],
+      "properties": {
+        "step_id": { "type": "string", "minLength": 1 },
+        "title": { "type": "string" },
+        "type": {
+          "enum": [
+            "vocabulary_preview",
+            "vocabulary_checkpoint",
+            "grammar",
+            "listening",
+            "pronunciation",
+            "roleplay",
+            "reflex",
+            "reading",
+            "writing",
+            "assessment",
+            "summary",
+            "review"
+          ]
+        },
+        "order": { "type": "integer", "minimum": 0 },
+        "required_for_unlock": { "type": "boolean" },
+        "unlock_rule": { "$ref": "#/$defs/unlock_rule" },
+        "payload": { "type": "object" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "type": { "const": "roleplay" } } },
+          "then": {
+            "properties": {
+              "payload": { "$ref": "#/$defs/roleplay_payload" }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": { "enum": ["vocabulary_checkpoint", "assessment"] }
+            }
+          },
+          "then": {
+            "properties": {
+              "payload": { "$ref": "#/$defs/quiz_payload" }
+            }
+          }
+        }
+      ],
+      "additionalProperties": false
+    },
+    "roleplay_payload": {
+      "type": "object",
+      "required": ["scenario", "roles", "turns"],
+      "properties": {
+        "scenario": { "type": "string" },
+        "roles": {
+          "type": "object",
+          "required": ["A", "B"],
+          "properties": {
+            "A": { "type": "string" },
+            "B": { "type": "string" }
+          },
+          "additionalProperties": false
+        },
+        "turns": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": ["turn_id", "speaker", "text", "translation_vi"],
+            "properties": {
+              "turn_id": { "type": "string" },
+              "speaker": { "enum": ["A", "B"] },
+              "text": { "type": "string" },
+              "pronunciation": { "type": "string" },
+              "translation_vi": { "type": "string" },
+              "intent": { "type": "string" },
+              "accepted_responses": {
+                "type": "array",
+                "items": { "type": "string" }
+              },
+              "audio_asset_id": { "type": "string" }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "quiz_payload": {
+      "type": "object",
+      "required": ["questions"],
+      "properties": {
+        "pass_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "default": 80
+        },
+        "shuffle_seed_supported": { "type": "boolean", "default": true },
+        "questions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["question_id", "kind", "prompt", "correct_answer"],
+            "properties": {
+              "question_id": { "type": "string" },
+              "kind": {
+                "enum": [
+                  "listen_choose",
+                  "match_pairs",
+                  "fill_blank",
+                  "multiple_choice",
+                  "recall",
+                  "dictation"
+                ]
+              },
+              "prompt": { "type": "string" },
+              "audio_asset_id": { "type": "string" },
+              "options": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["id", "label"],
+                  "properties": {
+                    "id": { "type": "string" },
+                    "label": { "type": "string" }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "correct_answer": {
+                "oneOf": [
+                  { "type": "string" },
+                  { "type": "array", "items": { "type": "string" } },
+                  { "type": "object" }
+                ]
+              },
+              "explanation_vi": { "type": "string" },
+              "vocabulary_ids": {
+                "type": "array",
+                "items": { "type": "string" }
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

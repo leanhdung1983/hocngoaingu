@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# Node / Web
+node_modules/
+apps/web/dist/
+apps/web/.vite/
+
+# Environment & Secrets
+.env
+.env.local
+
+# Mutable local JSON learner data & backups (keep curricula/ in Git!)
+data/
+*.tmp.*

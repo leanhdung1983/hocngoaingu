@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://polyglot.local/schemas/progress_store.schema.json",
+  "title": "Polyglot Per-User Lesson Progress Snapshot (JSON Store)",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "owner_id",
+    "lesson_id",
+    "lesson_version",
+    "status",
+    "current_step_id",
+    "unlocked_step_ids",
+    "completed_step_ids",
+    "vocabulary_progress",
+    "sync_version",
+    "updated_at"
+  ],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "owner_id": { "type": "string", "description": "user_id if signed in, otherwise anonymous device_id." },
+    "lesson_id": { "type": "string" },
+    "lesson_version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "language_code": { "enum": ["en", "zh", "ja"] },
+    "status": { "enum": ["not_started", "in_progress", "completed"] },
+    "current_step_id": { "type": "string" },
+    "unlocked_step_ids": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "completed_step_ids": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "vocabulary_progress": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["status", "seen_count", "listen_count", "correct_count", "incorrect_count"],
+        "properties": {
+          "status": { "enum": ["new", "seen", "practiced", "mastered", "needs_review"] },
+          "seen_count": { "type": "integer", "minimum": 0 },
+          "listen_count": { "type": "integer", "minimum": 0 },
+          "correct_count": { "type": "integer", "minimum": 0 },
+          "incorrect_count": { "type": "integer", "minimum": 0 },
+          "last_reviewed_at": { "type": ["string", "null"], "format": "date-time" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "vocabulary_checkpoints": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["attempt_no", "event_id", "score", "passed", "verified_by", "answers", "completed_at"],
+        "properties": {
+          "attempt_no": { "type": "integer", "minimum": 1 },
+          "event_id": { "type": "string", "format": "uuid" },
+          "score": { "type": "number", "minimum": 0, "maximum": 100 },
+          "passed": { "type": "boolean" },
+          "verified_by": { "enum": ["client_offline", "server"] },
+          "answers": { "type": "array" },
+          "completed_at": { "type": "string", "format": "date-time" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "step_states": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["status", "updated_at"],
+        "properties": {
+          "status": { "enum": ["locked", "available", "in_progress", "completed"] },
+          "data": { "type": "object" },
+          "updated_at": { "type": "string", "format": "date-time" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "sync_version": { "type": "integer", "minimum": 1 },
+    "started_at": { "type": ["string", "null"], "format": "date-time" },
+    "completed_at": { "type": ["string", "null"], "format": "date-time" },
+    "updated_at": { "type": "string", "format": "date-time" }
+  },
+  "additionalProperties": false
+}
