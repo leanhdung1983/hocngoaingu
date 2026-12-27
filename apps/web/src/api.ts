@@ -4,13 +4,24 @@ const OWNER_ID_KEY = "polyglot_owner_id";
 let inMemoryToken: string | null = null;
 let signedInUserId: string | null = null;
 
-export function getAnonymousOwnerId(): string {
-  let id = localStorage.getItem(OWNER_ID_KEY);
-  if (!id) {
-    id = `anon-${crypto.randomUUID()}`;
-    localStorage.setItem(OWNER_ID_KEY, id);
+function makeUuid(): string {
+  if (typeof crypto !== "undefined" && typeof crypto.randomUUID === "function") {
+    return crypto.randomUUID();
   }
-  return id;
+  return `${Date.now().toString(16)}-${Math.random().toString(16).slice(2, 10)}`;
+}
+
+export function getAnonymousOwnerId(): string {
+  try {
+    let id = localStorage.getItem(OWNER_ID_KEY);
+    if (!id) {
+      id = `anon-${makeUuid()}`;
+      localStorage.setItem(OWNER_ID_KEY, id);
+    }
+    return id;
+  } catch {
+    return `anon-${makeUuid()}`;
+  }
 }
 
 export function setAuthSession(token: string | null, userId: string | null) {

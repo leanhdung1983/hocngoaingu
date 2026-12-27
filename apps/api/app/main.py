@@ -477,6 +477,11 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                 candidate = (static_root / full_path).resolve()
                 if full_path and static_root in candidate.parents and candidate.is_file():
                     return FileResponse(candidate)
+                # Never return index.html for missing JS/CSS/static assets (prevents blank SPA on stale cache)
+                if full_path.startswith("assets/") or Path(full_path).suffix.lower() in {
+                    ".js", ".mjs", ".css", ".json", ".webmanifest", ".png", ".jpg", ".svg", ".ico", ".woff2"
+                }:
+                    raise HTTPException(status_code=404, detail="Static asset not found.")
                 return FileResponse(static_root / "index.html")
 
     return app
