@@ -1,0 +1,258 @@
+{
+  "lesson_id": "zh-hsk2-t2-4",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "zh",
+  "locale": "zh-CN",
+  "framework": "HSK",
+  "framework_version": "3.0",
+  "level": "HSK2",
+  "is_internal_level": false,
+  "topic": "Hỏi đường & Di chuyển",
+  "title": "Hỏi đường & Di chuyển",
+  "estimated_minutes": 18,
+  "can_do": [
+    "Hỏi đường đến nhà ga, trường học, địa điểm công cộng.",
+    "Nghe hiểu và làm theo chỉ dẫn rẽ trái, rẽ phải, đi thẳng."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "zh-hsk2-t2-4-v01",
+      "term": "车站",
+      "meaning_vi": "Nhà ga",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "chēzhàn",
+        "notes": "Uốn lưỡi rõ âm 'zh' trong 直走 (zhízǒu) và 车站 (chēzhàn)."
+      },
+      "examples": [
+        {
+          "text": "我走路去车站。",
+          "translation_vi": "Ví dụ với 'Nhà ga'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-t2-4-v02",
+      "term": "右边",
+      "meaning_vi": "Bên phải",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "yòubiān"
+      },
+      "examples": [
+        {
+          "text": "请向右转。",
+          "translation_vi": "Ví dụ với 'Bên phải'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-t2-4-v03",
+      "term": "左边",
+      "meaning_vi": "Bên trái",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "zuǒbiān"
+      },
+      "examples": [
+        {
+          "text": "在左边。",
+          "translation_vi": "Ví dụ với 'Bên trái'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-t2-4-v04",
+      "term": "直走",
+      "meaning_vi": "Đi thẳng",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "zhízǒu"
+      },
+      "examples": [
+        {
+          "text": "请直走。",
+          "translation_vi": "Ví dụ với 'Đi thẳng'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 4,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "zh-hsk2-t2-4-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của '车站'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Nhà ga"
+              },
+              {
+                "id": "b",
+                "label": "Bên phải"
+              },
+              {
+                "id": "c",
+                "label": "Bên trái"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'车站' nghĩa là 'Nhà ga'.",
+            "vocabulary_ids": [
+              "zh-hsk2-t2-4-v01"
+            ]
+          },
+          {
+            "question_id": "zh-hsk2-t2-4-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "右边"
+              },
+              {
+                "id": "p2",
+                "label": "左边"
+              },
+              {
+                "id": "p3",
+                "label": "直走"
+              }
+            ],
+            "correct_answer": {
+              "右边": "Bên phải",
+              "左边": "Bên trái",
+              "直走": "Đi thẳng"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "zh-hsk2-t2-4-v02",
+              "zh-hsk2-t2-4-v03",
+              "zh-hsk2-t2-4-v04"
+            ]
+          },
+          {
+            "question_id": "zh-hsk2-t2-4-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Nhà ga': ___",
+            "correct_answer": "车站",
+            "explanation_vi": "Từ đúng là '车站'.",
+            "vocabulary_ids": [
+              "zh-hsk2-t2-4-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Hỏi vị trí: ...在哪里？(zài nǎlǐ) • Chỉ đường: 往右转 (rẽ phải) / 直走 (đi thẳng).",
+            "note_vi": "Uốn lưỡi rõ âm 'zh' trong 直走 (zhízǒu) và 车站 (chēzhàn)."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Hỏi đường & Di chuyển",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "请问车站在哪里？",
+            "pronunciation": "Qǐngwèn chēzhàn zài nǎlǐ?",
+            "translation_vi": "Cho hỏi nhà ga ở đâu ạ?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "直走，就在右边。",
+            "pronunciation": "Zhízǒu, jiù zài yòubiān.",
+            "translation_vi": "Đi thẳng rồi ở bên tay phải."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

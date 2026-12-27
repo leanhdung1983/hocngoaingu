@@ -1,0 +1,258 @@
+{
+  "lesson_id": "en-c2-t6-1",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "en",
+  "locale": "en-US",
+  "framework": "CEFR",
+  "framework_version": "2020-companion",
+  "level": "C2",
+  "is_internal_level": false,
+  "topic": "AI & Digital Ethics",
+  "title": "AI & Digital Ethics",
+  "estimated_minutes": 25,
+  "can_do": [
+    "Tranh luận chuyên sâu về đạo đức công nghệ và quyền riêng tư.",
+    "Sử dụng từ vựng học thuật cấp cao để đề xuất giải pháp cân bằng."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "en-c2-t6-1-v01",
+      "term": "Artificial Intelligence",
+      "meaning_vi": "Trí tuệ nhân tạo",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˌɑːrtɪˈfɪʃəl ɪnˈtelɪdʒəns",
+        "notes": "Nhấn trọng âm: in-TEL-li-gence, ETH-ics, PRI-va-cy, in-no-VA-tion."
+      },
+      "examples": [
+        {
+          "text": "AI is transforming modern society.",
+          "translation_vi": "Ví dụ với 'Trí tuệ nhân tạo'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-c2-t6-1-v02",
+      "term": "Ethics",
+      "meaning_vi": "Đạo đức học",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˈeθɪks"
+      },
+      "examples": [
+        {
+          "text": "We discuss technology ethics.",
+          "translation_vi": "Ví dụ với 'Đạo đức học'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-c2-t6-1-v03",
+      "term": "Privacy",
+      "meaning_vi": "Quyền riêng tư",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˈprɪvəsi"
+      },
+      "examples": [
+        {
+          "text": "Privacy should always be respected.",
+          "translation_vi": "Ví dụ với 'Quyền riêng tư'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-c2-t6-1-v04",
+      "term": "Innovation",
+      "meaning_vi": "Đổi mới sáng tạo",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˌɪnəˈveɪʃən"
+      },
+      "examples": [
+        {
+          "text": "Technological innovation never stops.",
+          "translation_vi": "Ví dụ với 'Đổi mới sáng tạo'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 4,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "en-c2-t6-1-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của 'Artificial Intelligence'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Trí tuệ nhân tạo"
+              },
+              {
+                "id": "b",
+                "label": "Đạo đức học"
+              },
+              {
+                "id": "c",
+                "label": "Quyền riêng tư"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'Artificial Intelligence' nghĩa là 'Trí tuệ nhân tạo'.",
+            "vocabulary_ids": [
+              "en-c2-t6-1-v01"
+            ]
+          },
+          {
+            "question_id": "en-c2-t6-1-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "Ethics"
+              },
+              {
+                "id": "p2",
+                "label": "Privacy"
+              },
+              {
+                "id": "p3",
+                "label": "Innovation"
+              }
+            ],
+            "correct_answer": {
+              "Ethics": "Đạo đức học",
+              "Privacy": "Quyền riêng tư",
+              "Innovation": "Đổi mới sáng tạo"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "en-c2-t6-1-v02",
+              "en-c2-t6-1-v03",
+              "en-c2-t6-1-v04"
+            ]
+          },
+          {
+            "question_id": "en-c2-t6-1-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Trí tuệ nhân tạo': ___",
+            "correct_answer": "Artificial Intelligence",
+            "explanation_vi": "Từ đúng là 'Artificial Intelligence'.",
+            "vocabulary_ids": [
+              "en-c2-t6-1-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Cấu trúc trang trọng: cannot help but + V / inevitably have to + V.",
+            "note_vi": "Nhấn trọng âm: in-TEL-li-gence, ETH-ics, PRI-va-cy, in-no-VA-tion."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: AI & Digital Ethics",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "With AI advancing, we cannot help but revise our rules.",
+            "pronunciation": "wiː ˈkænɒt help bʌt rɪˈvaɪz.",
+            "translation_vi": "Cùng với sự phát triển của AI, chúng ta buộc phải xem lại các quy tắc."
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "Exactly. Balancing ethics and convenience is the key.",
+            "pronunciation": "ˈbælənsɪŋ ˈeθɪks ɪz ðə kiː.",
+            "translation_vi": "Đúng vậy. Sự hài hòa giữa đạo đức và tiện lợi chính là chìa khóa."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

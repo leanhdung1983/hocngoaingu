@@ -1,0 +1,258 @@
+{
+  "lesson_id": "ja-n2-t5-3",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "N2",
+  "is_internal_level": false,
+  "topic": "Giáo dục & Tư duy khoa học",
+  "title": "Giáo dục & Tư duy khoa học",
+  "estimated_minutes": 25,
+  "can_do": [
+    "Thảo luận về vai trò của giáo dục, tư duy phản biện và phân tích dữ liệu.",
+    "Diễn đạt quan điểm học thuật mạch lạc trong kỷ nguyên AI."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-n2-t5-3-v01",
+      "term": "きょういく",
+      "meaning_vi": "Giáo dục",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "kyouiku",
+        "notes": "Đọc rõ trường âm きょういく (kyouiku) và しこうりょく (shikouryoku)."
+      },
+      "examples": [
+        {
+          "text": "きょういくは みらいへの とうしです。",
+          "translation_vi": "Ví dụ với 'Giáo dục'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n2-t5-3-v02",
+      "term": "かがく",
+      "meaning_vi": "Khoa học",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "kagaku"
+      },
+      "examples": [
+        {
+          "text": "かがくの しくみを りかいします。",
+          "translation_vi": "Ví dụ với 'Khoa học'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n2-t5-3-v03",
+      "term": "しこうりょく",
+      "meaning_vi": "Tư duy phản biện",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "shikouryoku"
+      },
+      "examples": [
+        {
+          "text": "じぶんで かんがえる ちから。",
+          "translation_vi": "Ví dụ với 'Tư duy phản biện'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n2-t5-3-v04",
+      "term": "データ",
+      "meaning_vi": "Dữ liệu",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "deeta"
+      },
+      "examples": [
+        {
+          "text": "データを ぶんせきします。",
+          "translation_vi": "Ví dụ với 'Dữ liệu'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 4,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "ja-n2-t5-3-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của 'きょういく'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Giáo dục"
+              },
+              {
+                "id": "b",
+                "label": "Khoa học"
+              },
+              {
+                "id": "c",
+                "label": "Tư duy phản biện"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'きょういく' nghĩa là 'Giáo dục'.",
+            "vocabulary_ids": [
+              "ja-n2-t5-3-v01"
+            ]
+          },
+          {
+            "question_id": "ja-n2-t5-3-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "かがく"
+              },
+              {
+                "id": "p2",
+                "label": "しこうりょく"
+              },
+              {
+                "id": "p3",
+                "label": "データ"
+              }
+            ],
+            "correct_answer": {
+              "かがく": "Khoa học",
+              "しこうりょく": "Tư duy phản biện",
+              "データ": "Dữ liệu"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "ja-n2-t5-3-v02",
+              "ja-n2-t5-3-v03",
+              "ja-n2-t5-3-v04"
+            ]
+          },
+          {
+            "question_id": "ja-n2-t5-3-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Giáo dục': ___",
+            "correct_answer": "きょういく",
+            "explanation_vi": "Từ đúng là 'きょういく'.",
+            "vocabulary_ids": [
+              "ja-n2-t5-3-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Đứng trên lập trường: ～に とって (Đối với ai/cái gì...).",
+            "note_vi": "Đọc rõ trường âm きょういく (kyouiku) và しこうりょく (shikouryoku)."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Giáo dục & Tư duy khoa học",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "AIじだいの きょういくに とって いちばん だいじな ことは なんですか。",
+            "pronunciation": "AI jidai no kyouiku ni totte ichiban daiji na koto wa nan desu ka.",
+            "translation_vi": "Với giáo dục thời đại AI, điều gì là quan trọng nhất?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "がくせいが じぶんで といを たて、ぶんせきする ちからだと おもいます。",
+            "pronunciation": "Gakusei ga jibun de toi wo tate, bunseki suru chikara da to omoimasu.",
+            "translation_vi": "Tôi nghĩ là khả năng học sinh tự đặt câu hỏi và phân tích."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

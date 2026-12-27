@@ -1,0 +1,258 @@
+{
+  "lesson_id": "en-c1-t5-3",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "en",
+  "locale": "en-US",
+  "framework": "CEFR",
+  "framework_version": "2020-companion",
+  "level": "C1",
+  "is_internal_level": false,
+  "topic": "Education & Scientific Thinking",
+  "title": "Education & Scientific Thinking",
+  "estimated_minutes": 25,
+  "can_do": [
+    "Thảo luận về vai trò của giáo dục, tư duy phản biện và phân tích dữ liệu.",
+    "Diễn đạt quan điểm học thuật mạch lạc trong kỷ nguyên AI."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "en-c1-t5-3-v01",
+      "term": "Education",
+      "meaning_vi": "Giáo dục",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˌedʒuˈkeɪʃən",
+        "notes": "Nhấn trọng âm: ed-u-CA-tion, SCI-ence, CRIT-i-cal."
+      },
+      "examples": [
+        {
+          "text": "Education is an investment in the future.",
+          "translation_vi": "Ví dụ với 'Giáo dục'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-c1-t5-3-v02",
+      "term": "Science",
+      "meaning_vi": "Khoa học",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˈsaɪəns"
+      },
+      "examples": [
+        {
+          "text": "We understand how science works.",
+          "translation_vi": "Ví dụ với 'Khoa học'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-c1-t5-3-v03",
+      "term": "Critical thinking",
+      "meaning_vi": "Tư duy phản biện",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˈkrɪtɪkəl ˈθɪŋkɪŋ"
+      },
+      "examples": [
+        {
+          "text": "The ability to think critically.",
+          "translation_vi": "Ví dụ với 'Tư duy phản biện'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-c1-t5-3-v04",
+      "term": "Data",
+      "meaning_vi": "Dữ liệu",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˈdeɪtə"
+      },
+      "examples": [
+        {
+          "text": "We analyze the data carefully.",
+          "translation_vi": "Ví dụ với 'Dữ liệu'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 4,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "en-c1-t5-3-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của 'Education'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Giáo dục"
+              },
+              {
+                "id": "b",
+                "label": "Khoa học"
+              },
+              {
+                "id": "c",
+                "label": "Tư duy phản biện"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'Education' nghĩa là 'Giáo dục'.",
+            "vocabulary_ids": [
+              "en-c1-t5-3-v01"
+            ]
+          },
+          {
+            "question_id": "en-c1-t5-3-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "Science"
+              },
+              {
+                "id": "p2",
+                "label": "Critical thinking"
+              },
+              {
+                "id": "p3",
+                "label": "Data"
+              }
+            ],
+            "correct_answer": {
+              "Science": "Khoa học",
+              "Critical thinking": "Tư duy phản biện",
+              "Data": "Dữ liệu"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "en-c1-t5-3-v02",
+              "en-c1-t5-3-v03",
+              "en-c1-t5-3-v04"
+            ]
+          },
+          {
+            "question_id": "en-c1-t5-3-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Giáo dục': ___",
+            "correct_answer": "Education",
+            "explanation_vi": "Từ đúng là 'Education'.",
+            "vocabulary_ids": [
+              "en-c1-t5-3-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Cấu trúc đánh giá: For [someone], it is crucial to + V.",
+            "note_vi": "Nhấn trọng âm: ed-u-CA-tion, SCI-ence, CRIT-i-cal."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Education & Scientific Thinking",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "What is most important for education in the AI era?",
+            "pronunciation": "wʌt ɪz moʊst ɪmˈpɔːrtənt?",
+            "translation_vi": "Với giáo dục thời đại AI, điều gì là quan trọng nhất?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "I think it is asking good questions and analyzing.",
+            "pronunciation": "ˈæskɪŋ ɡʊd ˈkwestʃənz.",
+            "translation_vi": "Tôi nghĩ là khả năng học sinh tự đặt câu hỏi và phân tích."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

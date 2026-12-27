@@ -1,0 +1,258 @@
+{
+  "lesson_id": "zh-hsk3-t3-1",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "zh",
+  "locale": "zh-CN",
+  "framework": "HSK",
+  "framework_version": "3.0",
+  "level": "HSK3",
+  "is_internal_level": false,
+  "topic": "Sức khỏe & Khám bệnh",
+  "title": "Sức khỏe & Khám bệnh",
+  "estimated_minutes": 25,
+  "can_do": [
+    "Mô tả triệu chứng sốt, đau đầu, mệt mỏi.",
+    "Đưa ra lời khuyên chăm sóc sức khỏe phù hợp."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "zh-hsk3-t3-1-v01",
+      "term": "发烧",
+      "meaning_vi": "Sốt",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "fāshāo",
+        "notes": "Chú ý thanh 1 trong 发烧 (fāshāo) và 休息 (xiūxi)."
+      },
+      "examples": [
+        {
+          "text": "从昨天开始我发烧了。",
+          "translation_vi": "Ví dụ với 'Sốt'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk3-t3-1-v02",
+      "term": "药",
+      "meaning_vi": "Thuốc",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "yào"
+      },
+      "examples": [
+        {
+          "text": "你应该吃药。",
+          "translation_vi": "Ví dụ với 'Thuốc'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk3-t3-1-v03",
+      "term": "医院",
+      "meaning_vi": "Bệnh viện",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "yīyuàn"
+      },
+      "examples": [
+        {
+          "text": "我要去医院。",
+          "translation_vi": "Ví dụ với 'Bệnh viện'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk3-t3-1-v04",
+      "term": "休息",
+      "meaning_vi": "Nghỉ ngơi",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "xiūxi"
+      },
+      "examples": [
+        {
+          "text": "请好好休息。",
+          "translation_vi": "Ví dụ với 'Nghỉ ngơi'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 4,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "zh-hsk3-t3-1-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của '发烧'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Sốt"
+              },
+              {
+                "id": "b",
+                "label": "Thuốc"
+              },
+              {
+                "id": "c",
+                "label": "Bệnh viện"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'发烧' nghĩa là 'Sốt'.",
+            "vocabulary_ids": [
+              "zh-hsk3-t3-1-v01"
+            ]
+          },
+          {
+            "question_id": "zh-hsk3-t3-1-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "药"
+              },
+              {
+                "id": "p2",
+                "label": "医院"
+              },
+              {
+                "id": "p3",
+                "label": "休息"
+              }
+            ],
+            "correct_answer": {
+              "药": "Thuốc",
+              "医院": "Bệnh viện",
+              "休息": "Nghỉ ngơi"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "zh-hsk3-t3-1-v02",
+              "zh-hsk3-t3-1-v03",
+              "zh-hsk3-t3-1-v04"
+            ]
+          },
+          {
+            "question_id": "zh-hsk3-t3-1-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Sốt': ___",
+            "correct_answer": "发烧",
+            "explanation_vi": "Từ đúng là '发烧'.",
+            "vocabulary_ids": [
+              "zh-hsk3-t3-1-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Khuyên nhủ: 你应该 + [Động từ] (Nǐ yīnggāi... - Bạn nên...).",
+            "note_vi": "Chú ý thanh 1 trong 发烧 (fāshāo) và 休息 (xiūxi)."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Sức khỏe & Khám bệnh",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "你脸色不太好，怎么了？",
+            "pronunciation": "Nǐ liǎnsè bù tài hǎo, zěnme le?",
+            "translation_vi": "Sắc mặt bạn không tốt lắm. Có chuyện gì thế?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "我头疼，今天想早点休息。",
+            "pronunciation": "Wǒ tóuténg, jīntiān xiǎng zǎodiǎn xiūxi.",
+            "translation_vi": "Tôi bị đau đầu. Hôm nay tôi sẽ nghỉ sớm."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

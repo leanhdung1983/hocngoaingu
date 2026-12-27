@@ -1,0 +1,258 @@
+{
+  "lesson_id": "zh-hsk3-t3-2",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "zh",
+  "locale": "zh-CN",
+  "framework": "HSK",
+  "framework_version": "3.0",
+  "level": "HSK3",
+  "is_internal_level": false,
+  "topic": "Kế hoạch & Du lịch",
+  "title": "Kế hoạch & Du lịch",
+  "estimated_minutes": 25,
+  "can_do": [
+    "Trình bày kế hoạch cho kỳ nghỉ hoặc chuyến du lịch.",
+    "Sử dụng từ vựng đặt phòng, chụp ảnh, lập lịch trình."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "zh-hsk3-t3-2-v01",
+      "term": "旅行",
+      "meaning_vi": "Du lịch",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "lǚxíng",
+        "notes": "Chú ý nguyên âm ü trong 旅行 (lǚxíng) và thanh 4 trong 计划 (jìhuà)."
+      },
+      "examples": [
+        {
+          "text": "我打算夏天去旅行。",
+          "translation_vi": "Ví dụ với 'Du lịch'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk3-t3-2-v02",
+      "term": "预订",
+      "meaning_vi": "Đặt trước",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "yùdìng"
+      },
+      "examples": [
+        {
+          "text": "我预订了酒店。",
+          "translation_vi": "Ví dụ với 'Đặt trước'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk3-t3-2-v03",
+      "term": "照片",
+      "meaning_vi": "Ảnh chụp",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "zhàopiàn"
+      },
+      "examples": [
+        {
+          "text": "我拍了漂亮的照片。",
+          "translation_vi": "Ví dụ với 'Ảnh chụp'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk3-t3-2-v04",
+      "term": "计划",
+      "meaning_vi": "Kế hoạch",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "jìhuà"
+      },
+      "examples": [
+        {
+          "text": "我在制定旅行计划。",
+          "translation_vi": "Ví dụ với 'Kế hoạch'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 4,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "zh-hsk3-t3-2-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của '旅行'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Du lịch"
+              },
+              {
+                "id": "b",
+                "label": "Đặt trước"
+              },
+              {
+                "id": "c",
+                "label": "Ảnh chụp"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'旅行' nghĩa là 'Du lịch'.",
+            "vocabulary_ids": [
+              "zh-hsk3-t3-2-v01"
+            ]
+          },
+          {
+            "question_id": "zh-hsk3-t3-2-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "预订"
+              },
+              {
+                "id": "p2",
+                "label": "照片"
+              },
+              {
+                "id": "p3",
+                "label": "计划"
+              }
+            ],
+            "correct_answer": {
+              "预订": "Đặt trước",
+              "照片": "Ảnh chụp",
+              "计划": "Kế hoạch"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "zh-hsk3-t3-2-v02",
+              "zh-hsk3-t3-2-v03",
+              "zh-hsk3-t3-2-v04"
+            ]
+          },
+          {
+            "question_id": "zh-hsk3-t3-2-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Du lịch': ___",
+            "correct_answer": "旅行",
+            "explanation_vi": "Từ đúng là '旅行'.",
+            "vocabulary_ids": [
+              "zh-hsk3-t3-2-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Dự định: 我打算 + [Động từ] (Wǒ dǎsuàn... - Tôi dự định...).",
+            "note_vi": "Chú ý nguyên âm ü trong 旅行 (lǚxíng) và thanh 4 trong 计划 (jìhuà)."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Kế hoạch & Du lịch",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "暑假你打算怎么过？",
+            "pronunciation": "Shǔjià nǐ dǎsuàn zěnme guò?",
+            "translation_vi": "Kỳ nghỉ hè bạn dự định làm gì?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "我打算去北京旅行。",
+            "pronunciation": "Wǒ dǎsuàn qù Běijīng lǚxíng.",
+            "translation_vi": "Tôi dự định đi du lịch."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

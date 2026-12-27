@@ -1,0 +1,258 @@
+{
+  "lesson_id": "en-c1-t5-2",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "en",
+  "locale": "en-US",
+  "framework": "CEFR",
+  "framework_version": "2020-companion",
+  "level": "C1",
+  "is_internal_level": false,
+  "topic": "Environment & Green Energy",
+  "title": "Environment & Green Energy",
+  "estimated_minutes": 25,
+  "can_do": [
+    "Trình bày các hành động thiết thực bảo vệ môi trường và tái chế.",
+    "Thảo luận về năng lượng tái tạo và tương lai Trái Đất."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "en-c1-t5-2-v01",
+      "term": "Environment",
+      "meaning_vi": "Môi trường",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ɪnˈvaɪrənmənt",
+        "notes": "Nhấn trọng âm: en-VI-ron-ment, re-CY-cling, EN-er-gy."
+      },
+      "examples": [
+        {
+          "text": "Activities to protect the environment.",
+          "translation_vi": "Ví dụ với 'Môi trường'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-c1-t5-2-v02",
+      "term": "Recycling",
+      "meaning_vi": "Tái chế",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˌriːˈsaɪklɪŋ"
+      },
+      "examples": [
+        {
+          "text": "We sort and recycle waste.",
+          "translation_vi": "Ví dụ với 'Tái chế'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-c1-t5-2-v03",
+      "term": "Energy",
+      "meaning_vi": "Năng lượng",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˈenərdʒi"
+      },
+      "examples": [
+        {
+          "text": "We utilize renewable energy.",
+          "translation_vi": "Ví dụ với 'Năng lượng'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-c1-t5-2-v04",
+      "term": "Earth",
+      "meaning_vi": "Trái Đất",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ɜːrθ"
+      },
+      "examples": [
+        {
+          "text": "We care about the Earth's future.",
+          "translation_vi": "Ví dụ với 'Trái Đất'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 4,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "en-c1-t5-2-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của 'Environment'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Môi trường"
+              },
+              {
+                "id": "b",
+                "label": "Tái chế"
+              },
+              {
+                "id": "c",
+                "label": "Năng lượng"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'Environment' nghĩa là 'Môi trường'.",
+            "vocabulary_ids": [
+              "en-c1-t5-2-v01"
+            ]
+          },
+          {
+            "question_id": "en-c1-t5-2-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "Recycling"
+              },
+              {
+                "id": "p2",
+                "label": "Energy"
+              },
+              {
+                "id": "p3",
+                "label": "Earth"
+              }
+            ],
+            "correct_answer": {
+              "Recycling": "Tái chế",
+              "Energy": "Năng lượng",
+              "Earth": "Trái Đất"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "en-c1-t5-2-v02",
+              "en-c1-t5-2-v03",
+              "en-c1-t5-2-v04"
+            ]
+          },
+          {
+            "question_id": "en-c1-t5-2-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Môi trường': ___",
+            "correct_answer": "Environment",
+            "explanation_vi": "Từ đúng là 'Environment'.",
+            "vocabulary_ids": [
+              "en-c1-t5-2-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Cụm giới từ học thuật: By means of / Due to / In order to + V.",
+            "note_vi": "Nhấn trọng âm: en-VI-ron-ment, re-CY-cling, EN-er-gy."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Environment & Green Energy",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "What do you usually do for the environment?",
+            "pronunciation": "wʌt duː juː ˈjuːʒuəli duː?",
+            "translation_vi": "Vì môi trường, bình thường bạn hay làm gì?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "I make sure to use my reusable bag.",
+            "pronunciation": "aɪ juːz maɪ ˌriːˈjuːzəbəl bæɡ.",
+            "translation_vi": "Tôi luôn cố gắng dùng túi vải cá nhân."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

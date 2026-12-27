@@ -1,0 +1,290 @@
+{
+  "lesson_id": "ja-pre-n5-t1-2",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "Pre-N5",
+  "is_internal_level": true,
+  "topic": "Số đếm, Thời gian & Ngày tháng",
+  "title": "Số đếm, Thời gian & Ngày tháng",
+  "estimated_minutes": 18,
+  "can_do": [
+    "Hỏi và trả lời giờ giấc, ngày hôm nay, ngày mai, hôm qua.",
+    "Nghe hiểu các mốc thời gian cơ bản trong sinh hoạt hằng ngày."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-pre-n5-t1-2-v01",
+      "term": "いち",
+      "meaning_vi": "Số một",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "ichi",
+        "notes": "Phân biệt âm ngắn/dài trong きょう (kyou) và じゅう (juu)."
+      },
+      "examples": [
+        {
+          "text": "りんごが いちこ あります。",
+          "translation_vi": "Ví dụ với 'Số một'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-t1-2-v02",
+      "term": "じゅう",
+      "meaning_vi": "Số mười",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "juu"
+      },
+      "examples": [
+        {
+          "text": "いま じゅうじです。",
+          "translation_vi": "Ví dụ với 'Số mười'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-t1-2-v03",
+      "term": "じかん",
+      "meaning_vi": "Thời gian",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "jikan"
+      },
+      "examples": [
+        {
+          "text": "じかんが ありません。",
+          "translation_vi": "Ví dụ với 'Thời gian'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-t1-2-v04",
+      "term": "きょう",
+      "meaning_vi": "Hôm nay",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "kyou"
+      },
+      "examples": [
+        {
+          "text": "きょうは げつようびです。",
+          "translation_vi": "Ví dụ với 'Hôm nay'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-t1-2-v05",
+      "term": "あした",
+      "meaning_vi": "Ngày mai",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "ashita"
+      },
+      "examples": [
+        {
+          "text": "あした がっこうへ いきます。",
+          "translation_vi": "Ví dụ với 'Ngày mai'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-t1-2-v06",
+      "term": "きのう",
+      "meaning_vi": "Hôm qua",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "kinou"
+      },
+      "examples": [
+        {
+          "text": "きのうは あめでした。",
+          "translation_vi": "Ví dụ với 'Hôm qua'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 6,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "ja-pre-n5-t1-2-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của 'いち'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Số một"
+              },
+              {
+                "id": "b",
+                "label": "Số mười"
+              },
+              {
+                "id": "c",
+                "label": "Thời gian"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'いち' nghĩa là 'Số một'.",
+            "vocabulary_ids": [
+              "ja-pre-n5-t1-2-v01"
+            ]
+          },
+          {
+            "question_id": "ja-pre-n5-t1-2-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "じゅう"
+              },
+              {
+                "id": "p2",
+                "label": "じかん"
+              },
+              {
+                "id": "p3",
+                "label": "きょう"
+              }
+            ],
+            "correct_answer": {
+              "じゅう": "Số mười",
+              "じかん": "Thời gian",
+              "きょう": "Hôm nay"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "ja-pre-n5-t1-2-v02",
+              "ja-pre-n5-t1-2-v03",
+              "ja-pre-n5-t1-2-v04"
+            ]
+          },
+          {
+            "question_id": "ja-pre-n5-t1-2-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Số một': ___",
+            "correct_answer": "いち",
+            "explanation_vi": "Từ đúng là 'いち'.",
+            "vocabulary_ids": [
+              "ja-pre-n5-t1-2-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Hỏi giờ: いま なんじですか (Bây giờ mấy giờ?) • Trợ từ に chỉ thời điểm.",
+            "note_vi": "Phân biệt âm ngắn/dài trong きょう (kyou) và じゅう (juu)."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Số đếm, Thời gian & Ngày tháng",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "すみません、いま なんじですか。",
+            "pronunciation": "Sumimasen, ima nanji desu ka.",
+            "translation_vi": "Cho hỏi, bây giờ là mấy giờ rồi ạ?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "いま はちじ はんです。",
+            "pronunciation": "Ima hachiji han desu.",
+            "translation_vi": "Bây giờ là 8 giờ rưỡi."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

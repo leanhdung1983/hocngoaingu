@@ -1,0 +1,291 @@
+{
+  "lesson_id": "ja-pre-n5-t1-1",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "Pre-N5",
+  "is_internal_level": true,
+  "topic": "Chào hỏi & Giới thiệu bản thân",
+  "title": "Chào hỏi & Giới thiệu bản thân",
+  "estimated_minutes": 18,
+  "can_do": [
+    "Chào hỏi đúng ngữ cảnh sáng/trưa/chiều và cảm ơn, xin lỗi tự nhiên.",
+    "Tự giới thiệu tên và nghề nghiệp ngắn gọn trong 2–3 câu.",
+    "Phát âm rõ ràng các âm tiết cơ bản đạt tối thiểu 75% độ khớp."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-pre-n5-t1-1-v01",
+      "term": "こんにちは",
+      "meaning_vi": "Xin chào",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "konnichiwa",
+        "notes": "Chú ý trường âm trong おはよう (ohayou) và ngắt nhịp rõ ở こんにちは."
+      },
+      "examples": [
+        {
+          "text": "こんにちは、たなかです。",
+          "translation_vi": "Ví dụ với 'Xin chào'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-t1-1-v02",
+      "term": "おはようございます",
+      "meaning_vi": "Chào buổi sáng",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "ohayou gozaimasu"
+      },
+      "examples": [
+        {
+          "text": "先生、おはようございます。",
+          "translation_vi": "Ví dụ với 'Chào buổi sáng'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-t1-1-v03",
+      "term": "ありがとうございます",
+      "meaning_vi": "Cảm ơn",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "arigatou gozaimasu"
+      },
+      "examples": [
+        {
+          "text": "しんせつに ありがとうございます。",
+          "translation_vi": "Ví dụ với 'Cảm ơn'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-t1-1-v04",
+      "term": "すみません",
+      "meaning_vi": "Xin lỗi / Cho hỏi",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "sumimasen"
+      },
+      "examples": [
+        {
+          "text": "すみません、えきは どこですか。",
+          "translation_vi": "Ví dụ với 'Xin lỗi / Cho hỏi'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-t1-1-v05",
+      "term": "わたし",
+      "meaning_vi": "Tôi (là học sinh)",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "watashi"
+      },
+      "examples": [
+        {
+          "text": "わたしは がくせいです。",
+          "translation_vi": "Ví dụ với 'Tôi (là học sinh)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-t1-1-v06",
+      "term": "はじめまして",
+      "meaning_vi": "Rất vui được gặp bạn",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "hajimemashite"
+      },
+      "examples": [
+        {
+          "text": "はじめまして、よろしく おねがいします。",
+          "translation_vi": "Ví dụ với 'Rất vui được gặp bạn'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 6,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "ja-pre-n5-t1-1-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của 'こんにちは'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Xin chào"
+              },
+              {
+                "id": "b",
+                "label": "Chào buổi sáng"
+              },
+              {
+                "id": "c",
+                "label": "Cảm ơn"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'こんにちは' nghĩa là 'Xin chào'.",
+            "vocabulary_ids": [
+              "ja-pre-n5-t1-1-v01"
+            ]
+          },
+          {
+            "question_id": "ja-pre-n5-t1-1-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "おはようございます"
+              },
+              {
+                "id": "p2",
+                "label": "ありがとうございます"
+              },
+              {
+                "id": "p3",
+                "label": "すみません"
+              }
+            ],
+            "correct_answer": {
+              "おはようございます": "Chào buổi sáng",
+              "ありがとうございます": "Cảm ơn",
+              "すみません": "Xin lỗi / Cho hỏi"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "ja-pre-n5-t1-1-v02",
+              "ja-pre-n5-t1-1-v03",
+              "ja-pre-n5-t1-1-v04"
+            ]
+          },
+          {
+            "question_id": "ja-pre-n5-t1-1-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Xin chào': ___",
+            "correct_answer": "こんにちは",
+            "explanation_vi": "Từ đúng là 'こんにちは'.",
+            "vocabulary_ids": [
+              "ja-pre-n5-t1-1-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Mẫu câu khẳng định lịch sự: [Chủ ngữ] は [Danh từ] です。",
+            "note_vi": "Chú ý trường âm trong おはよう (ohayou) và ngắt nhịp rõ ở こんにちは."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Chào hỏi & Giới thiệu bản thân",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "はじめまして。わたしは ユウキです。",
+            "pronunciation": "Hajimemashite. Watashi wa Yuuki desu.",
+            "translation_vi": "Rất vui được gặp bạn. Tôi là Yuki / Alex / Tiểu Vương."
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "こんにちは。わたしは ミンです。よろしく おねがいします。",
+            "pronunciation": "Konnichiwa. Watashi wa Min desu.",
+            "translation_vi": "Xin chào! Tôi là Minh. Rất vui được gặp bạn."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

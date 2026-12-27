@@ -1,0 +1,258 @@
+{
+  "lesson_id": "zh-hsk2-t2-2",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "zh",
+  "locale": "zh-CN",
+  "framework": "HSK",
+  "framework_version": "3.0",
+  "level": "HSK2",
+  "is_internal_level": false,
+  "topic": "Ẩm thực & Gọi món tại nhà hàng",
+  "title": "Ẩm thực & Gọi món tại nhà hàng",
+  "estimated_minutes": 18,
+  "can_do": [
+    "Gọi món ăn, đồ uống lịch sự tại nhà hàng.",
+    "Bày tỏ cảm nhận về hương vị món ăn."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "zh-hsk2-t2-2-v01",
+      "term": "拉面",
+      "meaning_vi": "Mì",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "lāmiàn",
+        "notes": "Phát âm chuẩn lượng từ 一碗 (yī wǎn) và âm bật hơi trong 请 (qǐng)."
+      },
+      "examples": [
+        {
+          "text": "请给我一碗拉面。",
+          "translation_vi": "Ví dụ với 'Mì'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-t2-2-v02",
+      "term": "水",
+      "meaning_vi": "Nước lọc",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "shuǐ"
+      },
+      "examples": [
+        {
+          "text": "我每天喝水。",
+          "translation_vi": "Ví dụ với 'Nước lọc'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-t2-2-v03",
+      "term": "好吃",
+      "meaning_vi": "Ngon",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "hǎochī"
+      },
+      "examples": [
+        {
+          "text": "这道菜很好吃。",
+          "translation_vi": "Ví dụ với 'Ngon'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-t2-2-v04",
+      "term": "菜单",
+      "meaning_vi": "Thực đơn",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "càidān"
+      },
+      "examples": [
+        {
+          "text": "请给我看看菜单。",
+          "translation_vi": "Ví dụ với 'Thực đơn'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 4,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "zh-hsk2-t2-2-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của '拉面'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Mì"
+              },
+              {
+                "id": "b",
+                "label": "Nước lọc"
+              },
+              {
+                "id": "c",
+                "label": "Ngon"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'拉面' nghĩa là 'Mì'.",
+            "vocabulary_ids": [
+              "zh-hsk2-t2-2-v01"
+            ]
+          },
+          {
+            "question_id": "zh-hsk2-t2-2-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "水"
+              },
+              {
+                "id": "p2",
+                "label": "好吃"
+              },
+              {
+                "id": "p3",
+                "label": "菜单"
+              }
+            ],
+            "correct_answer": {
+              "水": "Nước lọc",
+              "好吃": "Ngon",
+              "菜单": "Thực đơn"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "zh-hsk2-t2-2-v02",
+              "zh-hsk2-t2-2-v03",
+              "zh-hsk2-t2-2-v04"
+            ]
+          },
+          {
+            "question_id": "zh-hsk2-t2-2-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Mì': ___",
+            "correct_answer": "拉面",
+            "explanation_vi": "Từ đúng là '拉面'.",
+            "vocabulary_ids": [
+              "zh-hsk2-t2-2-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Gọi món: 请给我 + [Số lượng + Lượng từ + Món ăn] (Qǐng gěi wǒ...).",
+            "note_vi": "Phát âm chuẩn lượng từ 一碗 (yī wǎn) và âm bật hơi trong 请 (qǐng)."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Ẩm thực & Gọi món tại nhà hàng",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "请问您想点什么？",
+            "pronunciation": "Qǐngwèn nín xiǎng diǎn shénme?",
+            "translation_vi": "Quý khách muốn gọi món gì ạ?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "请给我拉面和绿茶。",
+            "pronunciation": "Qǐng gěi wǒ lāmiàn hé lǜchá.",
+            "translation_vi": "Cho tôi mì và trà xanh."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

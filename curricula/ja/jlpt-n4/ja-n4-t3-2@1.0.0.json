@@ -1,0 +1,258 @@
+{
+  "lesson_id": "ja-n4-t3-2",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "N4",
+  "is_internal_level": false,
+  "topic": "Kế hoạch & Du lịch",
+  "title": "Kế hoạch & Du lịch",
+  "estimated_minutes": 25,
+  "can_do": [
+    "Trình bày kế hoạch cho kỳ nghỉ hoặc chuyến du lịch.",
+    "Sử dụng từ vựng đặt phòng, chụp ảnh, lập lịch trình."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-n4-t3-2-v01",
+      "term": "りょこう",
+      "meaning_vi": "Du lịch",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "ryokou",
+        "notes": "Đọc rõ trường âm りょこう (ryokou) và けいかく (keikaku)."
+      },
+      "examples": [
+        {
+          "text": "なつに りょこうする つもりです。",
+          "translation_vi": "Ví dụ với 'Du lịch'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-t3-2-v02",
+      "term": "よやく",
+      "meaning_vi": "Đặt trước",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "yoyaku"
+      },
+      "examples": [
+        {
+          "text": "ホテルを よやくしました。",
+          "translation_vi": "Ví dụ với 'Đặt trước'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-t3-2-v03",
+      "term": "しゃしん",
+      "meaning_vi": "Ảnh chụp",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "shashin"
+      },
+      "examples": [
+        {
+          "text": "きれいな しゃしんを とりました。",
+          "translation_vi": "Ví dụ với 'Ảnh chụp'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-t3-2-v04",
+      "term": "けいかく",
+      "meaning_vi": "Kế hoạch",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "keikaku"
+      },
+      "examples": [
+        {
+          "text": "りょこうの けいかくを たてます。",
+          "translation_vi": "Ví dụ với 'Kế hoạch'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 4,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "ja-n4-t3-2-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của 'りょこう'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Du lịch"
+              },
+              {
+                "id": "b",
+                "label": "Đặt trước"
+              },
+              {
+                "id": "c",
+                "label": "Ảnh chụp"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'りょこう' nghĩa là 'Du lịch'.",
+            "vocabulary_ids": [
+              "ja-n4-t3-2-v01"
+            ]
+          },
+          {
+            "question_id": "ja-n4-t3-2-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "よやく"
+              },
+              {
+                "id": "p2",
+                "label": "しゃしん"
+              },
+              {
+                "id": "p3",
+                "label": "けいかく"
+              }
+            ],
+            "correct_answer": {
+              "よやく": "Đặt trước",
+              "しゃしん": "Ảnh chụp",
+              "けいかく": "Kế hoạch"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "ja-n4-t3-2-v02",
+              "ja-n4-t3-2-v03",
+              "ja-n4-t3-2-v04"
+            ]
+          },
+          {
+            "question_id": "ja-n4-t3-2-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Du lịch': ___",
+            "correct_answer": "りょこう",
+            "explanation_vi": "Từ đúng là 'りょこう'.",
+            "vocabulary_ids": [
+              "ja-n4-t3-2-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Dự định cá nhân: [Động từ thể từ điển] + つもりです (Dự định sẽ...).",
+            "note_vi": "Đọc rõ trường âm りょこう (ryokou) và けいかく (keikaku)."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Kế hoạch & Du lịch",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "なつやすみは どうする つもりですか。",
+            "pronunciation": "Natsuyasumi wa dousuru tsumori desu ka.",
+            "translation_vi": "Kỳ nghỉ hè bạn dự định làm gì?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "きょうとへ りょこうする つもりです。",
+            "pronunciation": "Kyouto e ryokou suru tsumori desu.",
+            "translation_vi": "Tôi dự định đi du lịch."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

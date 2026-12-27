@@ -1,0 +1,290 @@
+{
+  "lesson_id": "zh-hsk1-t1-2",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "zh",
+  "locale": "zh-CN",
+  "framework": "HSK",
+  "framework_version": "3.0",
+  "level": "HSK1",
+  "is_internal_level": false,
+  "topic": "Số đếm, Thời gian & Ngày tháng",
+  "title": "Số đếm, Thời gian & Ngày tháng",
+  "estimated_minutes": 18,
+  "can_do": [
+    "Hỏi và trả lời giờ giấc, ngày hôm nay, ngày mai, hôm qua.",
+    "Nghe hiểu các mốc thời gian cơ bản trong sinh hoạt hằng ngày."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "zh-hsk1-t1-2-v01",
+      "term": "一",
+      "meaning_vi": "Số một",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "yī",
+        "notes": "Chú ý thanh 1 trong 今天 (jīntiān) và thanh 2 trong 明天 (míngtiān)."
+      },
+      "examples": [
+        {
+          "text": "有一个苹果。",
+          "translation_vi": "Ví dụ với 'Số một'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-t1-2-v02",
+      "term": "十",
+      "meaning_vi": "Số mười",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "shí"
+      },
+      "examples": [
+        {
+          "text": "现在十点。",
+          "translation_vi": "Ví dụ với 'Số mười'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-t1-2-v03",
+      "term": "时间",
+      "meaning_vi": "Thời gian",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "shíjiān"
+      },
+      "examples": [
+        {
+          "text": "我没有时间。",
+          "translation_vi": "Ví dụ với 'Thời gian'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-t1-2-v04",
+      "term": "今天",
+      "meaning_vi": "Hôm nay",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "jīntiān"
+      },
+      "examples": [
+        {
+          "text": "今天是星期一。",
+          "translation_vi": "Ví dụ với 'Hôm nay'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-t1-2-v05",
+      "term": "明天",
+      "meaning_vi": "Ngày mai",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "míngtiān"
+      },
+      "examples": [
+        {
+          "text": "明天我去学校。",
+          "translation_vi": "Ví dụ với 'Ngày mai'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-t1-2-v06",
+      "term": "昨天",
+      "meaning_vi": "Hôm qua",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "zuótiān"
+      },
+      "examples": [
+        {
+          "text": "昨天下雨了。",
+          "translation_vi": "Ví dụ với 'Hôm qua'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 6,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "zh-hsk1-t1-2-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của '一'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Số một"
+              },
+              {
+                "id": "b",
+                "label": "Số mười"
+              },
+              {
+                "id": "c",
+                "label": "Thời gian"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'一' nghĩa là 'Số một'.",
+            "vocabulary_ids": [
+              "zh-hsk1-t1-2-v01"
+            ]
+          },
+          {
+            "question_id": "zh-hsk1-t1-2-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "十"
+              },
+              {
+                "id": "p2",
+                "label": "时间"
+              },
+              {
+                "id": "p3",
+                "label": "今天"
+              }
+            ],
+            "correct_answer": {
+              "十": "Số mười",
+              "时间": "Thời gian",
+              "今天": "Hôm nay"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "zh-hsk1-t1-2-v02",
+              "zh-hsk1-t1-2-v03",
+              "zh-hsk1-t1-2-v04"
+            ]
+          },
+          {
+            "question_id": "zh-hsk1-t1-2-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Số một': ___",
+            "correct_answer": "一",
+            "explanation_vi": "Từ đúng là '一'.",
+            "vocabulary_ids": [
+              "zh-hsk1-t1-2-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Hỏi giờ: 现在几点？(Xiànzài jǐ diǎn?) • Cấu trúc: 点 (giờ) + 分 (phút).",
+            "note_vi": "Chú ý thanh 1 trong 今天 (jīntiān) và thanh 2 trong 明天 (míngtiān)."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Số đếm, Thời gian & Ngày tháng",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "请问，现在几点了？",
+            "pronunciation": "Qǐngwèn, xiànzài jǐ diǎn le?",
+            "translation_vi": "Cho hỏi, bây giờ là mấy giờ rồi ạ?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "现在八点半。",
+            "pronunciation": "Xiànzài bā diǎn bàn.",
+            "translation_vi": "Bây giờ là 8 giờ rưỡi."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

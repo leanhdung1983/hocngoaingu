@@ -1,0 +1,291 @@
+{
+  "lesson_id": "zh-hsk1-t1-1",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "zh",
+  "locale": "zh-CN",
+  "framework": "HSK",
+  "framework_version": "3.0",
+  "level": "HSK1",
+  "is_internal_level": false,
+  "topic": "Chào hỏi & Giới thiệu bản thân",
+  "title": "Chào hỏi & Giới thiệu bản thân",
+  "estimated_minutes": 18,
+  "can_do": [
+    "Chào hỏi đúng ngữ cảnh sáng/trưa/chiều và cảm ơn, xin lỗi tự nhiên.",
+    "Tự giới thiệu tên và nghề nghiệp ngắn gọn trong 2–3 câu.",
+    "Phát âm rõ ràng các âm tiết cơ bản đạt tối thiểu 75% độ khớp."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "zh-hsk1-t1-1-v01",
+      "term": "你好",
+      "meaning_vi": "Xin chào",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "nǐ hǎo",
+        "notes": "Luyện biến điệu thanh 3 trong 你好 (nǐ hǎo → ní hǎo) và thanh nhẹ trong 谢谢 (xièxie)."
+      },
+      "examples": [
+        {
+          "text": "你好，我是田中。",
+          "translation_vi": "Ví dụ với 'Xin chào'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-t1-1-v02",
+      "term": "早上好",
+      "meaning_vi": "Chào buổi sáng",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "zǎoshang hǎo"
+      },
+      "examples": [
+        {
+          "text": "老师，早上好。",
+          "translation_vi": "Ví dụ với 'Chào buổi sáng'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-t1-1-v03",
+      "term": "谢谢",
+      "meaning_vi": "Cảm ơn",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "xièxie"
+      },
+      "examples": [
+        {
+          "text": "非常谢谢你。",
+          "translation_vi": "Ví dụ với 'Cảm ơn'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-t1-1-v04",
+      "term": "不好意思",
+      "meaning_vi": "Xin lỗi / Cho hỏi",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "bù hǎoyìsi"
+      },
+      "examples": [
+        {
+          "text": "不好意思，车站在哪里？",
+          "translation_vi": "Ví dụ với 'Xin lỗi / Cho hỏi'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-t1-1-v05",
+      "term": "我是学生",
+      "meaning_vi": "Tôi (là học sinh)",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "wǒ shì xuésheng"
+      },
+      "examples": [
+        {
+          "text": "我是学生。",
+          "translation_vi": "Ví dụ với 'Tôi (là học sinh)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-t1-1-v06",
+      "term": "很高兴认识你",
+      "meaning_vi": "Rất vui được gặp bạn",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "hěn gāoxìng rènshi nǐ"
+      },
+      "examples": [
+        {
+          "text": "很高兴认识你，请多关照。",
+          "translation_vi": "Ví dụ với 'Rất vui được gặp bạn'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 6,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "zh-hsk1-t1-1-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của '你好'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Xin chào"
+              },
+              {
+                "id": "b",
+                "label": "Chào buổi sáng"
+              },
+              {
+                "id": "c",
+                "label": "Cảm ơn"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'你好' nghĩa là 'Xin chào'.",
+            "vocabulary_ids": [
+              "zh-hsk1-t1-1-v01"
+            ]
+          },
+          {
+            "question_id": "zh-hsk1-t1-1-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "早上好"
+              },
+              {
+                "id": "p2",
+                "label": "谢谢"
+              },
+              {
+                "id": "p3",
+                "label": "不好意思"
+              }
+            ],
+            "correct_answer": {
+              "早上好": "Chào buổi sáng",
+              "谢谢": "Cảm ơn",
+              "不好意思": "Xin lỗi / Cho hỏi"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "zh-hsk1-t1-1-v02",
+              "zh-hsk1-t1-1-v03",
+              "zh-hsk1-t1-1-v04"
+            ]
+          },
+          {
+            "question_id": "zh-hsk1-t1-1-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Xin chào': ___",
+            "correct_answer": "你好",
+            "explanation_vi": "Từ đúng là '你好'.",
+            "vocabulary_ids": [
+              "zh-hsk1-t1-1-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Câu chữ 是 (shì): [Chủ ngữ] + 是 + [Danh từ] & Lời chào cơ bản.",
+            "note_vi": "Luyện biến điệu thanh 3 trong 你好 (nǐ hǎo → ní hǎo) và thanh nhẹ trong 谢谢 (xièxie)."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Chào hỏi & Giới thiệu bản thân",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "你好！我是小王。",
+            "pronunciation": "Nǐ hǎo! Wǒ shì Xiǎo Wáng.",
+            "translation_vi": "Rất vui được gặp bạn. Tôi là Yuki / Alex / Tiểu Vương."
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "你好！我是阿明。很高兴认识你。",
+            "pronunciation": "Nǐ hǎo! Wǒ shì Āmíng. Hěn gāoxìng rènshi nǐ.",
+            "translation_vi": "Xin chào! Tôi là Minh. Rất vui được gặp bạn."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

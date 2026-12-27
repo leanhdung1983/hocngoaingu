@@ -1,0 +1,291 @@
+{
+  "lesson_id": "en-a1-t1-1",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "en",
+  "locale": "en-US",
+  "framework": "CEFR",
+  "framework_version": "2020-companion",
+  "level": "A1",
+  "is_internal_level": false,
+  "topic": "Greetings & Self-Introduction",
+  "title": "Greetings & Self-Introduction",
+  "estimated_minutes": 18,
+  "can_do": [
+    "Chào hỏi đúng ngữ cảnh sáng/trưa/chiều và cảm ơn, xin lỗi tự nhiên.",
+    "Tự giới thiệu tên và nghề nghiệp ngắn gọn trong 2–3 câu.",
+    "Phát âm rõ ràng các âm tiết cơ bản đạt tối thiểu 75% độ khớp."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "en-a1-t1-1-v01",
+      "term": "Hello",
+      "meaning_vi": "Xin chào",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "həˈloʊ",
+        "notes": "Nhấn trọng âm từ: hel-LO, MOR-ning, ex-CUSE me; bật rõ âm cuối /k/, /s/."
+      },
+      "examples": [
+        {
+          "text": "Hello, I am Tanaka.",
+          "translation_vi": "Ví dụ với 'Xin chào'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a1-t1-1-v02",
+      "term": "Good morning",
+      "meaning_vi": "Chào buổi sáng",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ɡʊd ˈmɔːrnɪŋ"
+      },
+      "examples": [
+        {
+          "text": "Good morning, teacher.",
+          "translation_vi": "Ví dụ với 'Chào buổi sáng'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a1-t1-1-v03",
+      "term": "Thank you",
+      "meaning_vi": "Cảm ơn",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "θæŋk juː"
+      },
+      "examples": [
+        {
+          "text": "Thank you very much for your help.",
+          "translation_vi": "Ví dụ với 'Cảm ơn'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a1-t1-1-v04",
+      "term": "Excuse me",
+      "meaning_vi": "Xin lỗi / Cho hỏi",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ɪkˈskjuːz miː"
+      },
+      "examples": [
+        {
+          "text": "Excuse me, where is the station?",
+          "translation_vi": "Ví dụ với 'Xin lỗi / Cho hỏi'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a1-t1-1-v05",
+      "term": "I am a student",
+      "meaning_vi": "Tôi (là học sinh)",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "aɪ æm ə ˈstjuːdənt"
+      },
+      "examples": [
+        {
+          "text": "I am a student.",
+          "translation_vi": "Ví dụ với 'Tôi (là học sinh)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a1-t1-1-v06",
+      "term": "Nice to meet you",
+      "meaning_vi": "Rất vui được gặp bạn",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "naɪs tə miːt juː"
+      },
+      "examples": [
+        {
+          "text": "Nice to meet you, my name is Minh.",
+          "translation_vi": "Ví dụ với 'Rất vui được gặp bạn'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 6,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "en-a1-t1-1-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của 'Hello'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Xin chào"
+              },
+              {
+                "id": "b",
+                "label": "Chào buổi sáng"
+              },
+              {
+                "id": "c",
+                "label": "Cảm ơn"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'Hello' nghĩa là 'Xin chào'.",
+            "vocabulary_ids": [
+              "en-a1-t1-1-v01"
+            ]
+          },
+          {
+            "question_id": "en-a1-t1-1-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "Good morning"
+              },
+              {
+                "id": "p2",
+                "label": "Thank you"
+              },
+              {
+                "id": "p3",
+                "label": "Excuse me"
+              }
+            ],
+            "correct_answer": {
+              "Good morning": "Chào buổi sáng",
+              "Thank you": "Cảm ơn",
+              "Excuse me": "Xin lỗi / Cho hỏi"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "en-a1-t1-1-v02",
+              "en-a1-t1-1-v03",
+              "en-a1-t1-1-v04"
+            ]
+          },
+          {
+            "question_id": "en-a1-t1-1-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Xin chào': ___",
+            "correct_answer": "Hello",
+            "explanation_vi": "Từ đúng là 'Hello'.",
+            "vocabulary_ids": [
+              "en-a1-t1-1-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Động từ To-be (am/is/are) & Câu chào hỏi xã giao cơ bản.",
+            "note_vi": "Nhấn trọng âm từ: hel-LO, MOR-ning, ex-CUSE me; bật rõ âm cuối /k/, /s/."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Greetings & Self-Introduction",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "Nice to meet you. I am Alex.",
+            "pronunciation": "naɪs tə miːt juː. aɪ æm ˈælɪks.",
+            "translation_vi": "Rất vui được gặp bạn. Tôi là Yuki / Alex / Tiểu Vương."
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "Hello! I am Minh. Nice to meet you too.",
+            "pronunciation": "həˈloʊ! aɪ æm mɪn. naɪs tə miːt juː tuː.",
+            "translation_vi": "Xin chào! Tôi là Minh. Rất vui được gặp bạn."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

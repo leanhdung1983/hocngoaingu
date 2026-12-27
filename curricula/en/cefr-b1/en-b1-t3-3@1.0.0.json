@@ -1,0 +1,258 @@
+{
+  "lesson_id": "en-b1-t3-3",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "en",
+  "locale": "en-US",
+  "framework": "CEFR",
+  "framework_version": "2020-companion",
+  "level": "B1",
+  "is_internal_level": false,
+  "topic": "Learning & Personal Skills",
+  "title": "Learning & Personal Skills",
+  "estimated_minutes": 25,
+  "can_do": [
+    "Nói về kỹ năng ngoại ngữ, thể thao hoặc sở trường cá nhân.",
+    "Chia sẻ thói quen luyện tập hằng ngày."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "en-b1-t3-3-v01",
+      "term": "Study",
+      "meaning_vi": "Học tập",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˈstʌdi",
+        "notes": "Phát âm rõ đuôi /s/ trong 'practice', nối âm 'good at'."
+      },
+      "examples": [
+        {
+          "text": "I study every day.",
+          "translation_vi": "Ví dụ với 'Học tập'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-b1-t3-3-v02",
+      "term": "Good at",
+      "meaning_vi": "Giỏi / Thành thạo",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ɡʊd æt"
+      },
+      "examples": [
+        {
+          "text": "You are good at singing.",
+          "translation_vi": "Ví dụ với 'Giỏi / Thành thạo'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-b1-t3-3-v03",
+      "term": "Practice",
+      "meaning_vi": "Luyện tập",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˈpræktɪs"
+      },
+      "examples": [
+        {
+          "text": "I practice speaking.",
+          "translation_vi": "Ví dụ với 'Luyện tập'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-b1-t3-3-v04",
+      "term": "Can speak",
+      "meaning_vi": "Có thể nói",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "kæn spiːk"
+      },
+      "examples": [
+        {
+          "text": "I can speak English.",
+          "translation_vi": "Ví dụ với 'Có thể nói'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 4,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "en-b1-t3-3-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của 'Study'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Học tập"
+              },
+              {
+                "id": "b",
+                "label": "Giỏi / Thành thạo"
+              },
+              {
+                "id": "c",
+                "label": "Luyện tập"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'Study' nghĩa là 'Học tập'.",
+            "vocabulary_ids": [
+              "en-b1-t3-3-v01"
+            ]
+          },
+          {
+            "question_id": "en-b1-t3-3-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "Good at"
+              },
+              {
+                "id": "p2",
+                "label": "Practice"
+              },
+              {
+                "id": "p3",
+                "label": "Can speak"
+              }
+            ],
+            "correct_answer": {
+              "Good at": "Giỏi / Thành thạo",
+              "Practice": "Luyện tập",
+              "Can speak": "Có thể nói"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "en-b1-t3-3-v02",
+              "en-b1-t3-3-v03",
+              "en-b1-t3-3-v04"
+            ]
+          },
+          {
+            "question_id": "en-b1-t3-3-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Học tập': ___",
+            "correct_answer": "Study",
+            "explanation_vi": "Từ đúng là 'Study'.",
+            "vocabulary_ids": [
+              "en-b1-t3-3-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Diễn tả khả năng: can / be able to + V • be good at + V-ing.",
+            "note_vi": "Phát âm rõ đuôi /s/ trong 'practice', nối âm 'good at'."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Learning & Personal Skills",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "Can you speak English well?",
+            "pronunciation": "kæn juː spiːk ˈɪŋɡlɪʃ wel?",
+            "translation_vi": "Bạn có thể nói ngoại ngữ này không?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "Yes, a little. I am practicing every day.",
+            "pronunciation": "jes, ə ˈlɪtl.",
+            "translation_vi": "Vâng, được một chút. Tôi đang luyện tập mỗi ngày."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "lesson_id": "ja-n3-t4-3",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "N3",
+  "is_internal_level": false,
+  "topic": "Văn hóa & Thói quen xã hội",
+  "title": "Văn hóa & Thói quen xã hội",
+  "estimated_minutes": 25,
+  "can_do": [
+    "Giới thiệu lễ hội, văn hóa và thói quen tốt của đất nước mình.",
+    "Trình bày quan điểm về giao lưu văn hóa quốc tế."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-n3-t4-3-v01",
+      "term": "ぶんか",
+      "meaning_vi": "Văn hóa",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "bunka",
+        "notes": "Đọc rõ trường âm しゅうかん (shuukan) và âm cuối ん trong ぶんか."
+      },
+      "examples": [
+        {
+          "text": "にほんの ぶんかに きょうみが あります。",
+          "translation_vi": "Ví dụ với 'Văn hóa'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n3-t4-3-v02",
+      "term": "しゅうかん",
+      "meaning_vi": "Phong tục / Thói quen",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "shuukan"
+      },
+      "examples": [
+        {
+          "text": "いい しゅうかんを つづけましょう。",
+          "translation_vi": "Ví dụ với 'Phong tục / Thói quen'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n3-t4-3-v03",
+      "term": "まつり",
+      "meaning_vi": "Lễ hội",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "matsuri"
+      },
+      "examples": [
+        {
+          "text": "あきの まつりは にぎやかです。",
+          "translation_vi": "Ví dụ với 'Lễ hội'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n3-t4-3-v04",
+      "term": "こくさい",
+      "meaning_vi": "Quốc tế",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "kokusai"
+      },
+      "examples": [
+        {
+          "text": "こくさい こうりゅうは たいせつです。",
+          "translation_vi": "Ví dụ với 'Quốc tế'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 4,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "ja-n3-t4-3-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của 'ぶんか'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Văn hóa"
+              },
+              {
+                "id": "b",
+                "label": "Phong tục / Thói quen"
+              },
+              {
+                "id": "c",
+                "label": "Lễ hội"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'ぶんか' nghĩa là 'Văn hóa'.",
+            "vocabulary_ids": [
+              "ja-n3-t4-3-v01"
+            ]
+          },
+          {
+            "question_id": "ja-n3-t4-3-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "しゅうかん"
+              },
+              {
+                "id": "p2",
+                "label": "まつり"
+              },
+              {
+                "id": "p3",
+                "label": "こくさい"
+              }
+            ],
+            "correct_answer": {
+              "しゅうかん": "Phong tục / Thói quen",
+              "まつり": "Lễ hội",
+              "こくさい": "Quốc tế"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "ja-n3-t4-3-v02",
+              "ja-n3-t4-3-v03",
+              "ja-n3-t4-3-v04"
+            ]
+          },
+          {
+            "question_id": "ja-n3-t4-3-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Văn hóa': ___",
+            "correct_answer": "ぶんか",
+            "explanation_vi": "Từ đúng là 'ぶんか'.",
+            "vocabulary_ids": [
+              "ja-n3-t4-3-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Nêu quan điểm cá nhân: ～と おもいます (Tôi nghĩ rằng...).",
+            "note_vi": "Đọc rõ trường âm しゅうかん (shuukan) và âm cuối ん trong ぶんか."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Văn hóa & Thói quen xã hội",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "ほかの くにの ぶんかを まなぶ ことに ついて どう おもいますか。",
+            "pronunciation": "Hoka no kuni no bunka wo manabu koto ni tsuite dou omoimasu ka.",
+            "translation_vi": "Bạn nghĩ sao về việc tìm hiểu văn hóa nước khác?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "せかいが ひろがると おもいます。",
+            "pronunciation": "Sekai ga hirogaru to omoimasu.",
+            "translation_vi": "Tôi nghĩ nó giúp mở rộng thế giới quan."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

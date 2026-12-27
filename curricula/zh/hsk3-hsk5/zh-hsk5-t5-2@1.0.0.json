@@ -1,0 +1,258 @@
+{
+  "lesson_id": "zh-hsk5-t5-2",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "zh",
+  "locale": "zh-CN",
+  "framework": "HSK",
+  "framework_version": "3.0",
+  "level": "HSK5",
+  "is_internal_level": false,
+  "topic": "Môi trường & Năng lượng xanh",
+  "title": "Môi trường & Năng lượng xanh",
+  "estimated_minutes": 25,
+  "can_do": [
+    "Trình bày các hành động thiết thực bảo vệ môi trường và tái chế.",
+    "Thảo luận về năng lượng tái tạo và tương lai Trái Đất."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "zh-hsk5-t5-2-v01",
+      "term": "环境",
+      "meaning_vi": "Môi trường",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "huánjìng",
+        "notes": "Chú ý thanh 2 trong 环境 (huánjìng) và 能源 (néngyuán)."
+      },
+      "examples": [
+        {
+          "text": "保护环境的活动。",
+          "translation_vi": "Ví dụ với 'Môi trường'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk5-t5-2-v02",
+      "term": "回收利用",
+      "meaning_vi": "Tái chế",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "huíshōu lìyòng"
+      },
+      "examples": [
+        {
+          "text": "我们分类回收垃圾。",
+          "translation_vi": "Ví dụ với 'Tái chế'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk5-t5-2-v03",
+      "term": "能源",
+      "meaning_vi": "Năng lượng",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "néngyuán"
+      },
+      "examples": [
+        {
+          "text": "我们利用自然能源。",
+          "translation_vi": "Ví dụ với 'Năng lượng'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk5-t5-2-v04",
+      "term": "地球",
+      "meaning_vi": "Trái Đất",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "dìqiú"
+      },
+      "examples": [
+        {
+          "text": "我们关心地球的未来。",
+          "translation_vi": "Ví dụ với 'Trái Đất'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 4,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "zh-hsk5-t5-2-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của '环境'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Môi trường"
+              },
+              {
+                "id": "b",
+                "label": "Tái chế"
+              },
+              {
+                "id": "c",
+                "label": "Năng lượng"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'环境' nghĩa là 'Môi trường'.",
+            "vocabulary_ids": [
+              "zh-hsk5-t5-2-v01"
+            ]
+          },
+          {
+            "question_id": "zh-hsk5-t5-2-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "回收利用"
+              },
+              {
+                "id": "p2",
+                "label": "能源"
+              },
+              {
+                "id": "p3",
+                "label": "地球"
+              }
+            ],
+            "correct_answer": {
+              "回收利用": "Tái chế",
+              "能源": "Năng lượng",
+              "地球": "Trái Đất"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "zh-hsk5-t5-2-v02",
+              "zh-hsk5-t5-2-v03",
+              "zh-hsk5-t5-2-v04"
+            ]
+          },
+          {
+            "question_id": "zh-hsk5-t5-2-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Môi trường': ___",
+            "correct_answer": "环境",
+            "explanation_vi": "Từ đúng là '环境'.",
+            "vocabulary_ids": [
+              "zh-hsk5-t5-2-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Phương thức: 通过... (Tōngguò - Thông qua...) • 为了... (Wèile - Vì...).",
+            "note_vi": "Chú ý thanh 2 trong 环境 (huánjìng) và 能源 (néngyuán)."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Môi trường & Năng lượng xanh",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "为了环境，你平时会做什么？",
+            "pronunciation": "Wèile huánjìng, nǐ píngshí huì zuò shénme?",
+            "translation_vi": "Vì môi trường, bình thường bạn hay làm gì?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "我尽量使用环保袋。",
+            "pronunciation": "Wǒ jǐnliàng shǐyòng huánbǎodài.",
+            "translation_vi": "Tôi luôn cố gắng dùng túi vải cá nhân."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

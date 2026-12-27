@@ -1,0 +1,258 @@
+{
+  "lesson_id": "zh-hsk6-t6-3",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "zh",
+  "locale": "zh-CN",
+  "framework": "HSK",
+  "framework_version": "3.0",
+  "level": "HSK6",
+  "is_internal_level": false,
+  "topic": "Triết lý sống & Phát triển bền vững",
+  "title": "Triết lý sống & Phát triển bền vững",
+  "estimated_minutes": 25,
+  "can_do": [
+    "Diễn đạt quan điểm sâu sắc về thành công, đam mê và sự tận tâm.",
+    "Tổng kết toàn bộ lộ trình 6 cấp độ bằng kỹ năng thuyết trình ngắn."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "zh-hsk6-t6-3-v01",
+      "term": "可持续性",
+      "meaning_vi": "Tính bền vững",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "kě chíxùxìng",
+        "notes": "Chú ý thanh 4 trong 可持续性 (kě chíxùxìng) và 奉献 (fèngxiàn)."
+      },
+      "examples": [
+        {
+          "text": "可持续性是关键词。",
+          "translation_vi": "Ví dụ với 'Tính bền vững'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk6-t6-3-v02",
+      "term": "和谐",
+      "meaning_vi": "Hài hòa",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "héxié"
+      },
+      "examples": [
+        {
+          "text": "我想与自然和谐相处。",
+          "translation_vi": "Ví dụ với 'Hài hòa'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk6-t6-3-v03",
+      "term": "热情",
+      "meaning_vi": "Đam mê",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "rèqíng"
+      },
+      "examples": [
+        {
+          "text": "我满怀热情地迎接挑战。",
+          "translation_vi": "Ví dụ với 'Đam mê'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk6-t6-3-v04",
+      "term": "奉献",
+      "meaning_vi": "Sự tận tâm",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "fèngxiàn"
+      },
+      "examples": [
+        {
+          "text": "多年的奉献得到了回报。",
+          "translation_vi": "Ví dụ với 'Sự tận tâm'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 4,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "zh-hsk6-t6-3-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của '可持续性'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Tính bền vững"
+              },
+              {
+                "id": "b",
+                "label": "Hài hòa"
+              },
+              {
+                "id": "c",
+                "label": "Đam mê"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'可持续性' nghĩa là 'Tính bền vững'.",
+            "vocabulary_ids": [
+              "zh-hsk6-t6-3-v01"
+            ]
+          },
+          {
+            "question_id": "zh-hsk6-t6-3-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "和谐"
+              },
+              {
+                "id": "p2",
+                "label": "热情"
+              },
+              {
+                "id": "p3",
+                "label": "奉献"
+              }
+            ],
+            "correct_answer": {
+              "和谐": "Hài hòa",
+              "热情": "Đam mê",
+              "奉献": "Sự tận tâm"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "zh-hsk6-t6-3-v02",
+              "zh-hsk6-t6-3-v03",
+              "zh-hsk6-t6-3-v04"
+            ]
+          },
+          {
+            "question_id": "zh-hsk6-t6-3-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Tính bền vững': ___",
+            "correct_answer": "可持续性",
+            "explanation_vi": "Từ đúng là '可持续性'.",
+            "vocabulary_ids": [
+              "zh-hsk6-t6-3-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Đúc kết cốt lõi: 无非是... (Wúfēi shì... - Không gì khác ngoài...).",
+            "note_vi": "Chú ý thanh 4 trong 可持续性 (kě chíxùxìng) và 奉献 (fèngxiàn)."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Triết lý sống & Phát triển bền vững",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "你认为成功的驱动力是什么？",
+            "pronunciation": "Chénggōng de qūdònglì shì shénme?",
+            "translation_vi": "Bạn tin rằng động lực cốt lõi của thành công là gì?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "那无非是每天点滴的努力。",
+            "pronunciation": "Nà wúfēi shì měitiān diǎndī de nǔlì.",
+            "translation_vi": "Đó không gì khác ngoài những nỗ lực nhỏ bé mỗi ngày."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "lesson_id": "ja-n1-t6-1",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "N1",
+  "is_internal_level": false,
+  "topic": "Trí tuệ nhân tạo & Đạo đức số",
+  "title": "Trí tuệ nhân tạo & Đạo đức số",
+  "estimated_minutes": 25,
+  "can_do": [
+    "Tranh luận chuyên sâu về đạo đức công nghệ và quyền riêng tư.",
+    "Sử dụng từ vựng học thuật cấp cao để đề xuất giải pháp cân bằng."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-n1-t6-1-v01",
+      "term": "じんこうちのう",
+      "meaning_vi": "Trí tuệ nhân tạo",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "jinkou chinou",
+        "notes": "Giữ giọng trang trọng, ngắt nhịp rõ trước ざるを えません."
+      },
+      "examples": [
+        {
+          "text": "じんこうちのうが しゃかいを かえています。",
+          "translation_vi": "Ví dụ với 'Trí tuệ nhân tạo'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n1-t6-1-v02",
+      "term": "りんり",
+      "meaning_vi": "Đạo đức học",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "rinri"
+      },
+      "examples": [
+        {
+          "text": "ぎじゅつの りんりを ぎろんします。",
+          "translation_vi": "Ví dụ với 'Đạo đức học'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n1-t6-1-v03",
+      "term": "プライバシー",
+      "meaning_vi": "Quyền riêng tư",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "puraibashii"
+      },
+      "examples": [
+        {
+          "text": "プライバシーを そんちょうする べきです。",
+          "translation_vi": "Ví dụ với 'Quyền riêng tư'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n1-t6-1-v04",
+      "term": "かくしん",
+      "meaning_vi": "Đổi mới sáng tạo",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "kakushin"
+      },
+      "examples": [
+        {
+          "text": "ぎじゅつ かくしんが とまりません。",
+          "translation_vi": "Ví dụ với 'Đổi mới sáng tạo'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 4,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "ja-n1-t6-1-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của 'じんこうちのう'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Trí tuệ nhân tạo"
+              },
+              {
+                "id": "b",
+                "label": "Đạo đức học"
+              },
+              {
+                "id": "c",
+                "label": "Quyền riêng tư"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'じんこうちのう' nghĩa là 'Trí tuệ nhân tạo'.",
+            "vocabulary_ids": [
+              "ja-n1-t6-1-v01"
+            ]
+          },
+          {
+            "question_id": "ja-n1-t6-1-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "りんり"
+              },
+              {
+                "id": "p2",
+                "label": "プライバシー"
+              },
+              {
+                "id": "p3",
+                "label": "かくしん"
+              }
+            ],
+            "correct_answer": {
+              "りんり": "Đạo đức học",
+              "プライバシー": "Quyền riêng tư",
+              "かくしん": "Đổi mới sáng tạo"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "ja-n1-t6-1-v02",
+              "ja-n1-t6-1-v03",
+              "ja-n1-t6-1-v04"
+            ]
+          },
+          {
+            "question_id": "ja-n1-t6-1-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Trí tuệ nhân tạo': ___",
+            "correct_answer": "じんこうちのう",
+            "explanation_vi": "Từ đúng là 'じんこうちのう'.",
+            "vocabulary_ids": [
+              "ja-n1-t6-1-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Tính tất yếu: ～ざるを えない (Buộc phải / Không thể không...).",
+            "note_vi": "Giữ giọng trang trọng, ngắt nhịp rõ trước ざるを えません."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Trí tuệ nhân tạo & Đạo đức số",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "AIの はってんに ともない、わたしたちは ルールを みなおさざるを えません。",
+            "pronunciation": "AI no hatten ni tomonai, watashitachi wa ruuru wo minaosazaru wo emasen.",
+            "translation_vi": "Cùng với sự phát triển của AI, chúng ta buộc phải xem lại các quy tắc."
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "おっしゃる とおりです。りんりと べんりさの ちょうわが かぎですね。",
+            "pronunciation": "Ossharu toori desu. Rinri to benrisa no chouwa ga kagi desu ne.",
+            "translation_vi": "Đúng vậy. Sự hài hòa giữa đạo đức và tiện lợi chính là chìa khóa."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

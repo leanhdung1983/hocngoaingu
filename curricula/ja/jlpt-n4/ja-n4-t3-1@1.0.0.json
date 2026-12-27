@@ -1,0 +1,258 @@
+{
+  "lesson_id": "ja-n4-t3-1",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "N4",
+  "is_internal_level": false,
+  "topic": "Sức khỏe & Khám bệnh",
+  "title": "Sức khỏe & Khám bệnh",
+  "estimated_minutes": 25,
+  "can_do": [
+    "Mô tả triệu chứng sốt, đau đầu, mệt mỏi.",
+    "Đưa ra lời khuyên chăm sóc sức khỏe phù hợp."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-n4-t3-1-v01",
+      "term": "ねつ",
+      "meaning_vi": "Sốt",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "netsu",
+        "notes": "Phân biệt びょういん (bệnh viện - nguyên âm dài) với びよういん (tiệm tóc)."
+      },
+      "examples": [
+        {
+          "text": "きのうから ねつが あります。",
+          "translation_vi": "Ví dụ với 'Sốt'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-t3-1-v02",
+      "term": "くすり",
+      "meaning_vi": "Thuốc",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "kusuri"
+      },
+      "examples": [
+        {
+          "text": "くすりを のんだ ほうがいいです。",
+          "translation_vi": "Ví dụ với 'Thuốc'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-t3-1-v03",
+      "term": "びょういん",
+      "meaning_vi": "Bệnh viện",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "byouin"
+      },
+      "examples": [
+        {
+          "text": "びょういんへ いきます。",
+          "translation_vi": "Ví dụ với 'Bệnh viện'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-t3-1-v04",
+      "term": "やすむ",
+      "meaning_vi": "Nghỉ ngơi",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "yasumu"
+      },
+      "examples": [
+        {
+          "text": "ゆっくり やすんでください。",
+          "translation_vi": "Ví dụ với 'Nghỉ ngơi'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 4,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "ja-n4-t3-1-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của 'ねつ'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Sốt"
+              },
+              {
+                "id": "b",
+                "label": "Thuốc"
+              },
+              {
+                "id": "c",
+                "label": "Bệnh viện"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'ねつ' nghĩa là 'Sốt'.",
+            "vocabulary_ids": [
+              "ja-n4-t3-1-v01"
+            ]
+          },
+          {
+            "question_id": "ja-n4-t3-1-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "くすり"
+              },
+              {
+                "id": "p2",
+                "label": "びょういん"
+              },
+              {
+                "id": "p3",
+                "label": "やすむ"
+              }
+            ],
+            "correct_answer": {
+              "くすり": "Thuốc",
+              "びょういん": "Bệnh viện",
+              "やすむ": "Nghỉ ngơi"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "ja-n4-t3-1-v02",
+              "ja-n4-t3-1-v03",
+              "ja-n4-t3-1-v04"
+            ]
+          },
+          {
+            "question_id": "ja-n4-t3-1-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Sốt': ___",
+            "correct_answer": "ねつ",
+            "explanation_vi": "Từ đúng là 'ねつ'.",
+            "vocabulary_ids": [
+              "ja-n4-t3-1-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Khuyên nhủ: [Động từ thể た] + ほうがいいです (Nên làm gì).",
+            "note_vi": "Phân biệt びょういん (bệnh viện - nguyên âm dài) với びよういん (tiệm tóc)."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Sức khỏe & Khám bệnh",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "かおいろが わるいですね。どうしましたか。",
+            "pronunciation": "Kaoiro ga warui desu ne. Doushimashita ka.",
+            "translation_vi": "Sắc mặt bạn không tốt lắm. Có chuyện gì thế?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "あたまが いたいです。きょうは はやく やすみます。",
+            "pronunciation": "Atama ga itai desu. Kyou wa hayaku yasumimasu.",
+            "translation_vi": "Tôi bị đau đầu. Hôm nay tôi sẽ nghỉ sớm."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

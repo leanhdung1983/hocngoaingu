@@ -1,0 +1,408 @@
+{
+  "lesson_id": "ja-n5-t2-1",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "N5",
+  "is_internal_level": false,
+  "topic": "Tính cách & Con người (Bài gốc SGK)",
+  "title": "Tính cách & Con người (Bài gốc SGK)",
+  "estimated_minutes": 18,
+  "can_do": [
+    "Ghi nhớ và sử dụng thành thạo 12 tính từ miêu tả tính cách (a → n).",
+    "Phân biệt cách kết hợp tính từ với danh từ khi miêu tả người khác.",
+    "Thực hành đóng vai trọn vẹn đoạn hội thoại giới thiệu bạn mới."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-n5-t2-1-v01",
+      "term": "おもしろい",
+      "meaning_vi": "Vui tính / Thú vị (a)",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "omoshiroi",
+        "notes": "Đọc liền mạch các tính từ đuôi -i (おもしろい, やさしい) và nhấn rõ âm ngắt ở げん気."
+      },
+      "examples": [
+        {
+          "text": "かおりさんは おもしろい 人です。",
+          "translation_vi": "Ví dụ với 'Vui tính / Thú vị (a)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-t2-1-v02",
+      "term": "まじめ",
+      "meaning_vi": "Chăm chỉ / Nghiêm túc (b)",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "majime"
+      },
+      "examples": [
+        {
+          "text": "たなかさんは まじめな 人です。",
+          "translation_vi": "Ví dụ với 'Chăm chỉ / Nghiêm túc (b)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-t2-1-v03",
+      "term": "やさしい",
+      "meaning_vi": "Hiền lành / Dịu dàng (c)",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "yasashii"
+      },
+      "examples": [
+        {
+          "text": "せんせいは やさしい 人です。",
+          "translation_vi": "Ví dụ với 'Hiền lành / Dịu dàng (c)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-t2-1-v04",
+      "term": "きびしい",
+      "meaning_vi": "Nghiêm khắc (d)",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "kibishii"
+      },
+      "examples": [
+        {
+          "text": "ぶちょうは すこし きびしいです。",
+          "translation_vi": "Ví dụ với 'Nghiêm khắc (d)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-t2-1-v05",
+      "term": "おしゃべり",
+      "meaning_vi": "Hay trò chuyện (e)",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "oshaberi"
+      },
+      "examples": [
+        {
+          "text": "おとうとは おしゃべりな 人です。",
+          "translation_vi": "Ví dụ với 'Hay trò chuyện (e)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-t2-1-v06",
+      "term": "おとなしい",
+      "meaning_vi": "Trầm tính / Ít nói (g)",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "otonashii"
+      },
+      "examples": [
+        {
+          "text": "いもうとは おとなしいです。",
+          "translation_vi": "Ví dụ với 'Trầm tính / Ít nói (g)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-t2-1-v07",
+      "term": "あかるい",
+      "meaning_vi": "Hoạt bát / Tươi sáng (h)",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "akarui"
+      },
+      "examples": [
+        {
+          "text": "あかるい クラスですね。",
+          "translation_vi": "Ví dụ với 'Hoạt bát / Tươi sáng (h)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-t2-1-v08",
+      "term": "げん気",
+      "meaning_vi": "Khỏe mạnh / Năng động (i)",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "genki"
+      },
+      "examples": [
+        {
+          "text": "いつも げん気な こどもです。",
+          "translation_vi": "Ví dụ với 'Khỏe mạnh / Năng động (i)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-t2-1-v09",
+      "term": "しんせつ",
+      "meaning_vi": "Tốt bụng / Nhiệt tình (k)",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "shinsetsu"
+      },
+      "examples": [
+        {
+          "text": "しんせつな ともだちが います。",
+          "translation_vi": "Ví dụ với 'Tốt bụng / Nhiệt tình (k)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-t2-1-v10",
+      "term": "シャイ",
+      "meaning_vi": "Nhút nhát / E thẹn (l)",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "shai"
+      },
+      "examples": [
+        {
+          "text": "すこし シャイな 人です。",
+          "translation_vi": "Ví dụ với 'Nhút nhát / E thẹn (l)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-t2-1-v11",
+      "term": "友だちが おおい",
+      "meaning_vi": "Có nhiều bạn (m)",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "tomodachi ga ooi"
+      },
+      "examples": [
+        {
+          "text": "ミンさんは 友だちが おおいです。",
+          "translation_vi": "Ví dụ với 'Có nhiều bạn (m)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-t2-1-v12",
+      "term": "あたまが いい",
+      "meaning_vi": "Thông minh (n)",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "atama ga ii"
+      },
+      "examples": [
+        {
+          "text": "かおりさんは あたまが いいです。",
+          "translation_vi": "Ví dụ với 'Thông minh (n)'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 12,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "ja-n5-t2-1-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của 'おもしろい'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Vui tính / Thú vị (a)"
+              },
+              {
+                "id": "b",
+                "label": "Chăm chỉ / Nghiêm túc (b)"
+              },
+              {
+                "id": "c",
+                "label": "Hiền lành / Dịu dàng (c)"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'おもしろい' nghĩa là 'Vui tính / Thú vị (a)'.",
+            "vocabulary_ids": [
+              "ja-n5-t2-1-v01"
+            ]
+          },
+          {
+            "question_id": "ja-n5-t2-1-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "まじめ"
+              },
+              {
+                "id": "p2",
+                "label": "やさしい"
+              },
+              {
+                "id": "p3",
+                "label": "きびしい"
+              }
+            ],
+            "correct_answer": {
+              "まじめ": "Chăm chỉ / Nghiêm túc (b)",
+              "やさしい": "Hiền lành / Dịu dàng (c)",
+              "きびしい": "Nghiêm khắc (d)"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "ja-n5-t2-1-v02",
+              "ja-n5-t2-1-v03",
+              "ja-n5-t2-1-v04"
+            ]
+          },
+          {
+            "question_id": "ja-n5-t2-1-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Vui tính / Thú vị (a)': ___",
+            "correct_answer": "おもしろい",
+            "explanation_vi": "Từ đúng là 'おもしろい'.",
+            "vocabulary_ids": [
+              "ja-n5-t2-1-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Hỏi tính cách: どんな 人ですか • Tính từ -i + 人 / Tính từ -na + な + 人.",
+            "note_vi": "Đọc liền mạch các tính từ đuôi -i (おもしろい, やさしい) và nhấn rõ âm ngắt ở げん気."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Tính cách & Con người (Bài gốc SGK)",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "らいしゅう、日本人がっこうと こうりゅうかいが ありますね。",
+            "pronunciation": "Raishuu, Nihonjin gakkou to kouryuukai ga arimasu ne.",
+            "translation_vi": "Tuần sau có buổi giao lưu với trường bạn nhỉ."
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "はい。かおりさんが きますよ。",
+            "pronunciation": "Hai. Kaori-san ga kimasu yo.",
+            "translation_vi": "Vâng. Bạn Kaori sẽ tới đấy."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "かおりさんは どんな 人ですか。",
+            "pronunciation": "Kaori-san wa donna hito desu ka.",
+            "translation_vi": "Kaori là người như thế nào?"
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "かおりさんは おもしろい人です。",
+            "pronunciation": "Kaori-san wa omoshiroi hito desu.",
+            "translation_vi": "Kaori là một người vui tính."
+          },
+          {
+            "turn_id": "t5",
+            "speaker": "A",
+            "text": "へえ、たのしみです。",
+            "pronunciation": "Hee, tanoshimi desu.",
+            "translation_vi": "Ồ, tôi rất mong chờ đấy."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "lesson_id": "ja-pre-n5-t1-3",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "Pre-N5",
+  "is_internal_level": true,
+  "topic": "Gia đình & Đồ vật quanh ta",
+  "title": "Gia đình & Đồ vật quanh ta",
+  "estimated_minutes": 18,
+  "can_do": [
+    "Gọi tên các thành viên trong gia đình và đồ vật quen thuộc.",
+    "Đặt câu hỏi xác nhận quyền sở hữu đồ vật."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-pre-n5-t1-3-v01",
+      "term": "かぞく",
+      "meaning_vi": "Gia đình",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "kazoku",
+        "notes": "Kéo dài nguyên âm đôi trong おかあさん (okaasan) và おとうさん (otousan)."
+      },
+      "examples": [
+        {
+          "text": "わたしのかぞくは よにんです。",
+          "translation_vi": "Ví dụ với 'Gia đình'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-t1-3-v02",
+      "term": "おかあさん",
+      "meaning_vi": "Mẹ",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "okaasan"
+      },
+      "examples": [
+        {
+          "text": "おかあさんは やさしいです。",
+          "translation_vi": "Ví dụ với 'Mẹ'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-t1-3-v03",
+      "term": "おとうさん",
+      "meaning_vi": "Bố",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "otousan"
+      },
+      "examples": [
+        {
+          "text": "おとうさんは せんせいです。",
+          "translation_vi": "Ví dụ với 'Bố'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-t1-3-v04",
+      "term": "ほん",
+      "meaning_vi": "Quyển sách",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "hon"
+      },
+      "examples": [
+        {
+          "text": "これは わたしの ほんです。",
+          "translation_vi": "Ví dụ với 'Quyển sách'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-t1-3-v05",
+      "term": "けいたい",
+      "meaning_vi": "Điện thoại",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "keitai"
+      },
+      "examples": [
+        {
+          "text": "あたらしい けいたいです。",
+          "translation_vi": "Ví dụ với 'Điện thoại'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-t1-3-v06",
+      "term": "いえ",
+      "meaning_vi": "Ngôi nhà",
+      "is_required": true,
+      "pronunciation": {
+        "romaji": "ie"
+      },
+      "examples": [
+        {
+          "text": "わたしの いえは ちかいです。",
+          "translation_vi": "Ví dụ với 'Ngôi nhà'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 6,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "ja-pre-n5-t1-3-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của 'かぞく'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Gia đình"
+              },
+              {
+                "id": "b",
+                "label": "Mẹ"
+              },
+              {
+                "id": "c",
+                "label": "Bố"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'かぞく' nghĩa là 'Gia đình'.",
+            "vocabulary_ids": [
+              "ja-pre-n5-t1-3-v01"
+            ]
+          },
+          {
+            "question_id": "ja-pre-n5-t1-3-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "おかあさん"
+              },
+              {
+                "id": "p2",
+                "label": "おとうさん"
+              },
+              {
+                "id": "p3",
+                "label": "ほん"
+              }
+            ],
+            "correct_answer": {
+              "おかあさん": "Mẹ",
+              "おとうさん": "Bố",
+              "ほん": "Quyển sách"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "ja-pre-n5-t1-3-v02",
+              "ja-pre-n5-t1-3-v03",
+              "ja-pre-n5-t1-3-v04"
+            ]
+          },
+          {
+            "question_id": "ja-pre-n5-t1-3-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Gia đình': ___",
+            "correct_answer": "かぞく",
+            "explanation_vi": "Từ đúng là 'かぞく'.",
+            "vocabulary_ids": [
+              "ja-pre-n5-t1-3-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Chỉ định từ: これ / それ / あれ + は + [Danh từ] です • Sở hữu の.",
+            "note_vi": "Kéo dài nguyên âm đôi trong おかあさん (okaasan) và おとうさん (otousan)."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Gia đình & Đồ vật quanh ta",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "これは あなたの ほんですか。",
+            "pronunciation": "Kore wa anata no hon desu ka.",
+            "translation_vi": "Đây là sách của bạn phải không?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "はい、わたしの ほんです。",
+            "pronunciation": "Hai, watashi no hon desu.",
+            "translation_vi": "Vâng, đó là sách của tôi."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

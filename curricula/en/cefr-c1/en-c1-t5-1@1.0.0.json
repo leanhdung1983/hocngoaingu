@@ -1,0 +1,258 @@
+{
+  "lesson_id": "en-c1-t5-1",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "en",
+  "locale": "en-US",
+  "framework": "CEFR",
+  "framework_version": "2020-companion",
+  "level": "C1",
+  "is_internal_level": false,
+  "topic": "Economy & Time Management",
+  "title": "Economy & Time Management",
+  "estimated_minutes": 25,
+  "can_do": [
+    "Phân tích cách nâng cao hiệu suất học tập và làm việc.",
+    "Sử dụng thành thạo cấu trúc câu tăng tiến để lập luận."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "en-c1-t5-1-v01",
+      "term": "Economy",
+      "meaning_vi": "Kinh tế",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ɪˈkɒnəmi",
+        "notes": "Nhấn trọng âm: e-CON-o-my, ef-FI-cien-cy, so-LU-tion."
+      },
+      "examples": [
+        {
+          "text": "I read economic news daily.",
+          "translation_vi": "Ví dụ với 'Kinh tế'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-c1-t5-1-v02",
+      "term": "Efficiency",
+      "meaning_vi": "Hiệu suất",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ɪˈfɪʃənsi"
+      },
+      "examples": [
+        {
+          "text": "I find ways to raise efficiency.",
+          "translation_vi": "Ví dụ với 'Hiệu suất'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-c1-t5-1-v03",
+      "term": "Balance",
+      "meaning_vi": "Cân bằng",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˈbæləns"
+      },
+      "examples": [
+        {
+          "text": "Work-life balance is essential.",
+          "translation_vi": "Ví dụ với 'Cân bằng'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-c1-t5-1-v04",
+      "term": "Solution",
+      "meaning_vi": "Giải quyết",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "səˈluːʃən"
+      },
+      "examples": [
+        {
+          "text": "We solve the problem quickly.",
+          "translation_vi": "Ví dụ với 'Giải quyết'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 4,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "en-c1-t5-1-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của 'Economy'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Kinh tế"
+              },
+              {
+                "id": "b",
+                "label": "Hiệu suất"
+              },
+              {
+                "id": "c",
+                "label": "Cân bằng"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'Economy' nghĩa là 'Kinh tế'.",
+            "vocabulary_ids": [
+              "en-c1-t5-1-v01"
+            ]
+          },
+          {
+            "question_id": "en-c1-t5-1-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "Efficiency"
+              },
+              {
+                "id": "p2",
+                "label": "Balance"
+              },
+              {
+                "id": "p3",
+                "label": "Solution"
+              }
+            ],
+            "correct_answer": {
+              "Efficiency": "Hiệu suất",
+              "Balance": "Cân bằng",
+              "Solution": "Giải quyết"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "en-c1-t5-1-v02",
+              "en-c1-t5-1-v03",
+              "en-c1-t5-1-v04"
+            ]
+          },
+          {
+            "question_id": "en-c1-t5-1-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Kinh tế': ___",
+            "correct_answer": "Economy",
+            "explanation_vi": "Từ đúng là 'Economy'.",
+            "vocabulary_ids": [
+              "en-c1-t5-1-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "So sánh kép: The more [S + V], the more [S + V].",
+            "note_vi": "Nhấn trọng âm: e-CON-o-my, ef-FI-cien-cy, so-LU-tion."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Economy & Time Management",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "How can we improve study efficiency?",
+            "pronunciation": "haʊ kæn wiː ɪmˈpruːv ɪˈfɪʃənsi?",
+            "translation_vi": "Làm thế nào để tăng hiệu suất học tập?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "The better you plan, the easier results come.",
+            "pronunciation": "ðə ˈbetər juː plæn.",
+            "translation_vi": "Càng lập kế hoạch rõ ràng thì càng dễ đạt kết quả."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

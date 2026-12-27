@@ -1,0 +1,408 @@
+{
+  "lesson_id": "en-a2-t2-1",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "en",
+  "locale": "en-US",
+  "framework": "CEFR",
+  "framework_version": "2020-companion",
+  "level": "A2",
+  "is_internal_level": false,
+  "topic": "Personality & Character Traits",
+  "title": "Personality & Character Traits",
+  "estimated_minutes": 18,
+  "can_do": [
+    "Ghi nhớ và sử dụng thành thạo 12 tính từ miêu tả tính cách (a → n).",
+    "Phân biệt cách kết hợp tính từ với danh từ khi miêu tả người khác.",
+    "Thực hành đóng vai trọn vẹn đoạn hội thoại giới thiệu bạn mới."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "en-a2-t2-1-v01",
+      "term": "Funny",
+      "meaning_vi": "Vui tính / Thú vị (a)",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˈfʌni",
+        "notes": "Chú ý trọng âm: IN-ter-est-ing, DIL-i-gent, TALK-a-tive, en-er-GET-ic."
+      },
+      "examples": [
+        {
+          "text": "Kaori is a funny person.",
+          "translation_vi": "Ví dụ với 'Vui tính / Thú vị (a)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a2-t2-1-v02",
+      "term": "Diligent",
+      "meaning_vi": "Chăm chỉ / Nghiêm túc (b)",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˈdɪlɪdʒənt"
+      },
+      "examples": [
+        {
+          "text": "Tanaka is a diligent person.",
+          "translation_vi": "Ví dụ với 'Chăm chỉ / Nghiêm túc (b)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a2-t2-1-v03",
+      "term": "Kind",
+      "meaning_vi": "Hiền lành / Dịu dàng (c)",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "kaɪnd"
+      },
+      "examples": [
+        {
+          "text": "The teacher is a kind person.",
+          "translation_vi": "Ví dụ với 'Hiền lành / Dịu dàng (c)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a2-t2-1-v04",
+      "term": "Strict",
+      "meaning_vi": "Nghiêm khắc (d)",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "strɪkt"
+      },
+      "examples": [
+        {
+          "text": "The manager is a little strict.",
+          "translation_vi": "Ví dụ với 'Nghiêm khắc (d)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a2-t2-1-v05",
+      "term": "Talkative",
+      "meaning_vi": "Hay trò chuyện (e)",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˈtɔːkətɪv"
+      },
+      "examples": [
+        {
+          "text": "My younger brother is talkative.",
+          "translation_vi": "Ví dụ với 'Hay trò chuyện (e)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a2-t2-1-v06",
+      "term": "Quiet",
+      "meaning_vi": "Trầm tính / Ít nói (g)",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˈkwaɪət"
+      },
+      "examples": [
+        {
+          "text": "My younger sister is quiet.",
+          "translation_vi": "Ví dụ với 'Trầm tính / Ít nói (g)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a2-t2-1-v07",
+      "term": "Cheerful",
+      "meaning_vi": "Hoạt bát / Tươi sáng (h)",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˈtʃɪərfəl"
+      },
+      "examples": [
+        {
+          "text": "It is a cheerful class.",
+          "translation_vi": "Ví dụ với 'Hoạt bát / Tươi sáng (h)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a2-t2-1-v08",
+      "term": "Energetic",
+      "meaning_vi": "Khỏe mạnh / Năng động (i)",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˌenərˈdʒetɪk"
+      },
+      "examples": [
+        {
+          "text": "He is always an energetic child.",
+          "translation_vi": "Ví dụ với 'Khỏe mạnh / Năng động (i)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a2-t2-1-v09",
+      "term": "Helpful",
+      "meaning_vi": "Tốt bụng / Nhiệt tình (k)",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˈhelpfəl"
+      },
+      "examples": [
+        {
+          "text": "I have a helpful friend.",
+          "translation_vi": "Ví dụ với 'Tốt bụng / Nhiệt tình (k)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a2-t2-1-v10",
+      "term": "Shy",
+      "meaning_vi": "Nhút nhát / E thẹn (l)",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ʃaɪ"
+      },
+      "examples": [
+        {
+          "text": "He is a bit shy.",
+          "translation_vi": "Ví dụ với 'Nhút nhát / E thẹn (l)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a2-t2-1-v11",
+      "term": "Popular",
+      "meaning_vi": "Có nhiều bạn (m)",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˈpɒpjʊlər"
+      },
+      "examples": [
+        {
+          "text": "Minh has many friends.",
+          "translation_vi": "Ví dụ với 'Có nhiều bạn (m)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a2-t2-1-v12",
+      "term": "Smart",
+      "meaning_vi": "Thông minh (n)",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "smɑːrt"
+      },
+      "examples": [
+        {
+          "text": "Kaori is very smart.",
+          "translation_vi": "Ví dụ với 'Thông minh (n)'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 12,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "en-a2-t2-1-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của 'Funny'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Vui tính / Thú vị (a)"
+              },
+              {
+                "id": "b",
+                "label": "Chăm chỉ / Nghiêm túc (b)"
+              },
+              {
+                "id": "c",
+                "label": "Hiền lành / Dịu dàng (c)"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'Funny' nghĩa là 'Vui tính / Thú vị (a)'.",
+            "vocabulary_ids": [
+              "en-a2-t2-1-v01"
+            ]
+          },
+          {
+            "question_id": "en-a2-t2-1-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "Diligent"
+              },
+              {
+                "id": "p2",
+                "label": "Kind"
+              },
+              {
+                "id": "p3",
+                "label": "Strict"
+              }
+            ],
+            "correct_answer": {
+              "Diligent": "Chăm chỉ / Nghiêm túc (b)",
+              "Kind": "Hiền lành / Dịu dàng (c)",
+              "Strict": "Nghiêm khắc (d)"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "en-a2-t2-1-v02",
+              "en-a2-t2-1-v03",
+              "en-a2-t2-1-v04"
+            ]
+          },
+          {
+            "question_id": "en-a2-t2-1-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Vui tính / Thú vị (a)': ___",
+            "correct_answer": "Funny",
+            "explanation_vi": "Từ đúng là 'Funny'.",
+            "vocabulary_ids": [
+              "en-a2-t2-1-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Hỏi tính cách: What is [someone] like? • [S] + is + (a/an) + [Adj] + person.",
+            "note_vi": "Chú ý trọng âm: IN-ter-est-ing, DIL-i-gent, TALK-a-tive, en-er-GET-ic."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Personality & Character Traits",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "Next week, we have an exchange event with the partner school.",
+            "pronunciation": "nekst wiːk, wiː hæv ən ɪksˈtʃeɪndʒ ɪˈvent.",
+            "translation_vi": "Tuần sau có buổi giao lưu với trường bạn nhỉ."
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "Yes! Kaori is coming too.",
+            "pronunciation": "jes! ˈkaʊri ɪz ˈkʌmɪŋ tuː.",
+            "translation_vi": "Vâng. Bạn Kaori sẽ tới đấy."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "What kind of person is Kaori?",
+            "pronunciation": "wʌt kaɪnd əv ˈpɜːrsən ɪz ˈkaʊri?",
+            "translation_vi": "Kaori là người như thế nào?"
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "Kaori is a funny person.",
+            "pronunciation": "ˈkaʊri ɪz ə ˈfʌni ˈpɜːrsən.",
+            "translation_vi": "Kaori là một người vui tính."
+          },
+          {
+            "turn_id": "t5",
+            "speaker": "A",
+            "text": "Oh, I am looking forward to it!",
+            "pronunciation": "oʊ, aɪ æm ˈlʊkɪŋ ˈfɔːrwərd tə ɪt!",
+            "translation_vi": "Ồ, tôi rất mong chờ đấy."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

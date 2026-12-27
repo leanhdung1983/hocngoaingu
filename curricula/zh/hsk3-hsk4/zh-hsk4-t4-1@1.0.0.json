@@ -1,0 +1,258 @@
+{
+  "lesson_id": "zh-hsk4-t4-1",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "zh",
+  "locale": "zh-CN",
+  "framework": "HSK",
+  "framework_version": "3.0",
+  "level": "HSK4",
+  "is_internal_level": false,
+  "topic": "Công việc & Phỏng vấn",
+  "title": "Công việc & Phỏng vấn",
+  "estimated_minutes": 25,
+  "can_do": [
+    "Trình bày kinh nghiệm, mục tiêu nghề nghiệp và tinh thần làm việc nhóm.",
+    "Trả lời câu hỏi phỏng vấn về điểm mạnh cá nhân."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "zh-hsk4-t4-1-v01",
+      "term": "经验",
+      "meaning_vi": "Kinh nghiệm",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "jīngyàn",
+        "notes": "Phát âm rõ âm mặt lưỡi j/q/x trong 经验 (jīngyàn) và 截止 (jiézhǐ)."
+      },
+      "examples": [
+        {
+          "text": "我有教学经验。",
+          "translation_vi": "Ví dụ với 'Kinh nghiệm'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk4-t4-1-v02",
+      "term": "合作",
+      "meaning_vi": "Hợp tác",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "hézuò"
+      },
+      "examples": [
+        {
+          "text": "我们在团队中合作。",
+          "translation_vi": "Ví dụ với 'Hợp tác'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk4-t4-1-v03",
+      "term": "目标",
+      "meaning_vi": "Mục tiêu",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "mùbiāo"
+      },
+      "examples": [
+        {
+          "text": "我定了今年的目标。",
+          "translation_vi": "Ví dụ với 'Mục tiêu'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk4-t4-1-v04",
+      "term": "截止日期",
+      "meaning_vi": "Hạn chót",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "jiézhǐ rìqī"
+      },
+      "examples": [
+        {
+          "text": "我尽量遵守截止日期。",
+          "translation_vi": "Ví dụ với 'Hạn chót'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 4,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "zh-hsk4-t4-1-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của '经验'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Kinh nghiệm"
+              },
+              {
+                "id": "b",
+                "label": "Hợp tác"
+              },
+              {
+                "id": "c",
+                "label": "Mục tiêu"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'经验' nghĩa là 'Kinh nghiệm'.",
+            "vocabulary_ids": [
+              "zh-hsk4-t4-1-v01"
+            ]
+          },
+          {
+            "question_id": "zh-hsk4-t4-1-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "合作"
+              },
+              {
+                "id": "p2",
+                "label": "目标"
+              },
+              {
+                "id": "p3",
+                "label": "截止日期"
+              }
+            ],
+            "correct_answer": {
+              "合作": "Hợp tác",
+              "目标": "Mục tiêu",
+              "截止日期": "Hạn chót"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "zh-hsk4-t4-1-v02",
+              "zh-hsk4-t4-1-v03",
+              "zh-hsk4-t4-1-v04"
+            ]
+          },
+          {
+            "question_id": "zh-hsk4-t4-1-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Kinh nghiệm': ___",
+            "correct_answer": "经验",
+            "explanation_vi": "Từ đúng là '经验'.",
+            "vocabulary_ids": [
+              "zh-hsk4-t4-1-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Cố gắng: 尽量 (jǐnliàng) + [Động từ] • Cấu trúc nhấn mạnh 最重要的是...",
+            "note_vi": "Phát âm rõ âm mặt lưỡi j/q/x trong 经验 (jīngyàn) và 截止 (jiézhǐ)."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Công việc & Phỏng vấn",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "工作中什么最重要？",
+            "pronunciation": "Gōngzuò zhōng shénme zuì zhòngyào?",
+            "translation_vi": "Điều quan trọng nhất trong công việc là gì?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "总是守时并善于合作。",
+            "pronunciation": "Zǒngshì shǒushí bìng shànyú hézuò.",
+            "translation_vi": "Luôn đúng giờ và hợp tác tốt."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

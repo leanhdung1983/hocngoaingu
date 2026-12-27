@@ -1,0 +1,258 @@
+{
+  "lesson_id": "en-b1-t3-2",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "en",
+  "locale": "en-US",
+  "framework": "CEFR",
+  "framework_version": "2020-companion",
+  "level": "B1",
+  "is_internal_level": false,
+  "topic": "Travel Plans & Reservations",
+  "title": "Travel Plans & Reservations",
+  "estimated_minutes": 25,
+  "can_do": [
+    "Trình bày kế hoạch cho kỳ nghỉ hoặc chuyến du lịch.",
+    "Sử dụng từ vựng đặt phòng, chụp ảnh, lập lịch trình."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "en-b1-t3-2-v01",
+      "term": "Travel",
+      "meaning_vi": "Du lịch",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˈtrævəl",
+        "notes": "Nhấn trọng âm res-er-VA-tion; phát âm /f/ cho 'ph' trong 'photo'."
+      },
+      "examples": [
+        {
+          "text": "I plan to travel in summer.",
+          "translation_vi": "Ví dụ với 'Du lịch'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-b1-t3-2-v02",
+      "term": "Reservation",
+      "meaning_vi": "Đặt trước",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˌrezərˈveɪʃən"
+      },
+      "examples": [
+        {
+          "text": "I booked a hotel.",
+          "translation_vi": "Ví dụ với 'Đặt trước'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-b1-t3-2-v03",
+      "term": "Photo",
+      "meaning_vi": "Ảnh chụp",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˈfoʊtoʊ"
+      },
+      "examples": [
+        {
+          "text": "I took a beautiful photo.",
+          "translation_vi": "Ví dụ với 'Ảnh chụp'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-b1-t3-2-v04",
+      "term": "Plan",
+      "meaning_vi": "Kế hoạch",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "plæn"
+      },
+      "examples": [
+        {
+          "text": "I am making a travel plan.",
+          "translation_vi": "Ví dụ với 'Kế hoạch'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 4,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "en-b1-t3-2-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của 'Travel'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Du lịch"
+              },
+              {
+                "id": "b",
+                "label": "Đặt trước"
+              },
+              {
+                "id": "c",
+                "label": "Ảnh chụp"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'Travel' nghĩa là 'Du lịch'.",
+            "vocabulary_ids": [
+              "en-b1-t3-2-v01"
+            ]
+          },
+          {
+            "question_id": "en-b1-t3-2-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "Reservation"
+              },
+              {
+                "id": "p2",
+                "label": "Photo"
+              },
+              {
+                "id": "p3",
+                "label": "Plan"
+              }
+            ],
+            "correct_answer": {
+              "Reservation": "Đặt trước",
+              "Photo": "Ảnh chụp",
+              "Plan": "Kế hoạch"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "en-b1-t3-2-v02",
+              "en-b1-t3-2-v03",
+              "en-b1-t3-2-v04"
+            ]
+          },
+          {
+            "question_id": "en-b1-t3-2-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Du lịch': ___",
+            "correct_answer": "Travel",
+            "explanation_vi": "Từ đúng là 'Travel'.",
+            "vocabulary_ids": [
+              "en-b1-t3-2-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Thì tương lai gần: be going to + V / plan to + V.",
+            "note_vi": "Nhấn trọng âm res-er-VA-tion; phát âm /f/ cho 'ph' trong 'photo'."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Travel Plans & Reservations",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "What do you plan to do for summer vacation?",
+            "pronunciation": "wʌt duː juː plæn tə duː?",
+            "translation_vi": "Kỳ nghỉ hè bạn dự định làm gì?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "I plan to travel to London.",
+            "pronunciation": "aɪ plæn tə ˈtrævəl tə ˈlʌndən.",
+            "translation_vi": "Tôi dự định đi du lịch."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

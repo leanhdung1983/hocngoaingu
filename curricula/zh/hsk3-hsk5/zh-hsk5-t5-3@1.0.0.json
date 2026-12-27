@@ -1,0 +1,258 @@
+{
+  "lesson_id": "zh-hsk5-t5-3",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "zh",
+  "locale": "zh-CN",
+  "framework": "HSK",
+  "framework_version": "3.0",
+  "level": "HSK5",
+  "is_internal_level": false,
+  "topic": "Giáo dục & Tư duy khoa học",
+  "title": "Giáo dục & Tư duy khoa học",
+  "estimated_minutes": 25,
+  "can_do": [
+    "Thảo luận về vai trò của giáo dục, tư duy phản biện và phân tích dữ liệu.",
+    "Diễn đạt quan điểm học thuật mạch lạc trong kỷ nguyên AI."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "zh-hsk5-t5-3-v01",
+      "term": "教育",
+      "meaning_vi": "Giáo dục",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "jiàoyù",
+        "notes": "Chú ý thanh 4 liên tiếp trong 教育 (jiàoyù) và 数据 (shùjù)."
+      },
+      "examples": [
+        {
+          "text": "教育是对未来的投资。",
+          "translation_vi": "Ví dụ với 'Giáo dục'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk5-t5-3-v02",
+      "term": "科学",
+      "meaning_vi": "Khoa học",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "kēxué"
+      },
+      "examples": [
+        {
+          "text": "我们理解科学原理。",
+          "translation_vi": "Ví dụ với 'Khoa học'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk5-t5-3-v03",
+      "term": "思考能力",
+      "meaning_vi": "Tư duy phản biện",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "sīkǎo nénglì"
+      },
+      "examples": [
+        {
+          "text": "独立思考的能力。",
+          "translation_vi": "Ví dụ với 'Tư duy phản biện'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk5-t5-3-v04",
+      "term": "数据",
+      "meaning_vi": "Dữ liệu",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "shùjù"
+      },
+      "examples": [
+        {
+          "text": "我们仔细分析数据。",
+          "translation_vi": "Ví dụ với 'Dữ liệu'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 4,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "zh-hsk5-t5-3-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của '教育'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Giáo dục"
+              },
+              {
+                "id": "b",
+                "label": "Khoa học"
+              },
+              {
+                "id": "c",
+                "label": "Tư duy phản biện"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'教育' nghĩa là 'Giáo dục'.",
+            "vocabulary_ids": [
+              "zh-hsk5-t5-3-v01"
+            ]
+          },
+          {
+            "question_id": "zh-hsk5-t5-3-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "科学"
+              },
+              {
+                "id": "p2",
+                "label": "思考能力"
+              },
+              {
+                "id": "p3",
+                "label": "数据"
+              }
+            ],
+            "correct_answer": {
+              "科学": "Khoa học",
+              "思考能力": "Tư duy phản biện",
+              "数据": "Dữ liệu"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "zh-hsk5-t5-3-v02",
+              "zh-hsk5-t5-3-v03",
+              "zh-hsk5-t5-3-v04"
+            ]
+          },
+          {
+            "question_id": "zh-hsk5-t5-3-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Giáo dục': ___",
+            "correct_answer": "教育",
+            "explanation_vi": "Từ đúng là '教育'.",
+            "vocabulary_ids": [
+              "zh-hsk5-t5-3-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Lập trường: 对...来说 (Duì... láishuō - Đối với... mà nói).",
+            "note_vi": "Chú ý thanh 4 liên tiếp trong 教育 (jiàoyù) và 数据 (shùjù)."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Giáo dục & Tư duy khoa học",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "AI时代的教育最重要的是什么？",
+            "pronunciation": "AI shídài de jiàoyù zuì zhòngyào de shì shénme?",
+            "translation_vi": "Với giáo dục thời đại AI, điều gì là quan trọng nhất?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "我觉得是学生自己提出问题并分析的能力。",
+            "pronunciation": "Tíchū wèntí bìng fēnxī de nénglì.",
+            "translation_vi": "Tôi nghĩ là khả năng học sinh tự đặt câu hỏi và phân tích."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

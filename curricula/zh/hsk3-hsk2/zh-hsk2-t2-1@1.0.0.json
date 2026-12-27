@@ -1,0 +1,408 @@
+{
+  "lesson_id": "zh-hsk2-t2-1",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "zh",
+  "locale": "zh-CN",
+  "framework": "HSK",
+  "framework_version": "3.0",
+  "level": "HSK2",
+  "is_internal_level": false,
+  "topic": "Tính cách & Miêu tả con người",
+  "title": "Tính cách & Miêu tả con người",
+  "estimated_minutes": 18,
+  "can_do": [
+    "Ghi nhớ và sử dụng thành thạo 12 tính từ miêu tả tính cách (a → n).",
+    "Phân biệt cách kết hợp tính từ với danh từ khi miêu tả người khác.",
+    "Thực hành đóng vai trọn vẹn đoạn hội thoại giới thiệu bạn mới."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "zh-hsk2-t2-1-v01",
+      "term": "有趣",
+      "meaning_vi": "Vui tính / Thú vị (a)",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "yǒuqù",
+        "notes": "Phân biệt thanh 4 trong 认真 (rènzhēn), 聪明 (cōngming - thanh 1 + nhẹ)."
+      },
+      "examples": [
+        {
+          "text": "香织是一个有趣的人。",
+          "translation_vi": "Ví dụ với 'Vui tính / Thú vị (a)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-t2-1-v02",
+      "term": "认真",
+      "meaning_vi": "Chăm chỉ / Nghiêm túc (b)",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "rènzhēn"
+      },
+      "examples": [
+        {
+          "text": "田中是一个认真的人。",
+          "translation_vi": "Ví dụ với 'Chăm chỉ / Nghiêm túc (b)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-t2-1-v03",
+      "term": "温柔",
+      "meaning_vi": "Hiền lành / Dịu dàng (c)",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "wēnróu"
+      },
+      "examples": [
+        {
+          "text": "老师很温柔。",
+          "translation_vi": "Ví dụ với 'Hiền lành / Dịu dàng (c)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-t2-1-v04",
+      "term": "严格",
+      "meaning_vi": "Nghiêm khắc (d)",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "yángé"
+      },
+      "examples": [
+        {
+          "text": "部长有点严格。",
+          "translation_vi": "Ví dụ với 'Nghiêm khắc (d)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-t2-1-v05",
+      "term": "爱说话",
+      "meaning_vi": "Hay trò chuyện (e)",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "ài shuōhuà"
+      },
+      "examples": [
+        {
+          "text": "弟弟很爱说话。",
+          "translation_vi": "Ví dụ với 'Hay trò chuyện (e)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-t2-1-v06",
+      "term": "文静",
+      "meaning_vi": "Trầm tính / Ít nói (g)",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "wénjìng"
+      },
+      "examples": [
+        {
+          "text": "妹妹很文静。",
+          "translation_vi": "Ví dụ với 'Trầm tính / Ít nói (g)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-t2-1-v07",
+      "term": "开朗",
+      "meaning_vi": "Hoạt bát / Tươi sáng (h)",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "kāilǎng"
+      },
+      "examples": [
+        {
+          "text": "真是个开朗的班级。",
+          "translation_vi": "Ví dụ với 'Hoạt bát / Tươi sáng (h)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-t2-1-v08",
+      "term": "精神",
+      "meaning_vi": "Khỏe mạnh / Năng động (i)",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "jīngshén"
+      },
+      "examples": [
+        {
+          "text": "他总是精力充沛。",
+          "translation_vi": "Ví dụ với 'Khỏe mạnh / Năng động (i)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-t2-1-v09",
+      "term": "热情",
+      "meaning_vi": "Tốt bụng / Nhiệt tình (k)",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "rèqíng"
+      },
+      "examples": [
+        {
+          "text": "我有一个热心的朋友。",
+          "translation_vi": "Ví dụ với 'Tốt bụng / Nhiệt tình (k)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-t2-1-v10",
+      "term": "害羞",
+      "meaning_vi": "Nhút nhát / E thẹn (l)",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "hàixiū"
+      },
+      "examples": [
+        {
+          "text": "他有点害羞。",
+          "translation_vi": "Ví dụ với 'Nhút nhát / E thẹn (l)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-t2-1-v11",
+      "term": "朋友很多",
+      "meaning_vi": "Có nhiều bạn (m)",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "péngyou hěn duō"
+      },
+      "examples": [
+        {
+          "text": "阿明朋友很多。",
+          "translation_vi": "Ví dụ với 'Có nhiều bạn (m)'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-t2-1-v12",
+      "term": "聪明",
+      "meaning_vi": "Thông minh (n)",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "cōngming"
+      },
+      "examples": [
+        {
+          "text": "香织很聪明。",
+          "translation_vi": "Ví dụ với 'Thông minh (n)'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 12,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "zh-hsk2-t2-1-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của '有趣'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Vui tính / Thú vị (a)"
+              },
+              {
+                "id": "b",
+                "label": "Chăm chỉ / Nghiêm túc (b)"
+              },
+              {
+                "id": "c",
+                "label": "Hiền lành / Dịu dàng (c)"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'有趣' nghĩa là 'Vui tính / Thú vị (a)'.",
+            "vocabulary_ids": [
+              "zh-hsk2-t2-1-v01"
+            ]
+          },
+          {
+            "question_id": "zh-hsk2-t2-1-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "认真"
+              },
+              {
+                "id": "p2",
+                "label": "温柔"
+              },
+              {
+                "id": "p3",
+                "label": "严格"
+              }
+            ],
+            "correct_answer": {
+              "认真": "Chăm chỉ / Nghiêm túc (b)",
+              "温柔": "Hiền lành / Dịu dàng (c)",
+              "严格": "Nghiêm khắc (d)"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "zh-hsk2-t2-1-v02",
+              "zh-hsk2-t2-1-v03",
+              "zh-hsk2-t2-1-v04"
+            ]
+          },
+          {
+            "question_id": "zh-hsk2-t2-1-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Vui tính / Thú vị (a)': ___",
+            "correct_answer": "有趣",
+            "explanation_vi": "Từ đúng là '有趣'.",
+            "vocabulary_ids": [
+              "zh-hsk2-t2-1-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Hỏi tính cách: ...是个什么样的人？ • [Chủ ngữ] + 很 + [Tính từ] / 是个...的人。",
+            "note_vi": "Phân biệt thanh 4 trong 认真 (rènzhēn), 聪明 (cōngming - thanh 1 + nhẹ)."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Tính cách & Miêu tả con người",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "下周有和友好学校的交流会呢。",
+            "pronunciation": "Xiàzhōu yǒu hé yǒuhǎo xuéxiào de jiāoliúhuì ne.",
+            "translation_vi": "Tuần sau có buổi giao lưu với trường bạn nhỉ."
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "是的，香织也会来哦。",
+            "pronunciation": "Shì de, Xiāngzhī yě huì lái o.",
+            "translation_vi": "Vâng. Bạn Kaori sẽ tới đấy."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "香织是个什么样的人？",
+            "pronunciation": "Xiāngzhī shì ge shénmeyàng de rén?",
+            "translation_vi": "Kaori là người như thế nào?"
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "香织是个有趣的人。",
+            "pronunciation": "Xiāngzhī shì ge yǒuqù de rén.",
+            "translation_vi": "Kaori là một người vui tính."
+          },
+          {
+            "turn_id": "t5",
+            "speaker": "A",
+            "text": "哇，好期待啊。",
+            "pronunciation": "Wa, hǎo qīdài a.",
+            "translation_vi": "Ồ, tôi rất mong chờ đấy."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

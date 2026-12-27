@@ -1,0 +1,258 @@
+{
+  "lesson_id": "en-b1-t3-1",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "en",
+  "locale": "en-US",
+  "framework": "CEFR",
+  "framework_version": "2020-companion",
+  "level": "B1",
+  "is_internal_level": false,
+  "topic": "Health & Visiting a Doctor",
+  "title": "Health & Visiting a Doctor",
+  "estimated_minutes": 25,
+  "can_do": [
+    "Mô tả triệu chứng sốt, đau đầu, mệt mỏi.",
+    "Đưa ra lời khuyên chăm sóc sức khỏe phù hợp."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "en-b1-t3-1-v01",
+      "term": "Fever",
+      "meaning_vi": "Sốt",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˈfiːvər",
+        "notes": "Nhấn đúng trọng âm: FE-ver, MED-i-cine, HOS-pi-tal."
+      },
+      "examples": [
+        {
+          "text": "I have had a fever since yesterday.",
+          "translation_vi": "Ví dụ với 'Sốt'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-b1-t3-1-v02",
+      "term": "Medicine",
+      "meaning_vi": "Thuốc",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˈmedɪsɪn"
+      },
+      "examples": [
+        {
+          "text": "You should take medicine.",
+          "translation_vi": "Ví dụ với 'Thuốc'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-b1-t3-1-v03",
+      "term": "Hospital",
+      "meaning_vi": "Bệnh viện",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ˈhɒspɪtəl"
+      },
+      "examples": [
+        {
+          "text": "I am going to the hospital.",
+          "translation_vi": "Ví dụ với 'Bệnh viện'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-b1-t3-1-v04",
+      "term": "Rest",
+      "meaning_vi": "Nghỉ ngơi",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "rest"
+      },
+      "examples": [
+        {
+          "text": "Please get plenty of rest.",
+          "translation_vi": "Ví dụ với 'Nghỉ ngơi'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 4,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "en-b1-t3-1-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của 'Fever'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Sốt"
+              },
+              {
+                "id": "b",
+                "label": "Thuốc"
+              },
+              {
+                "id": "c",
+                "label": "Bệnh viện"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'Fever' nghĩa là 'Sốt'.",
+            "vocabulary_ids": [
+              "en-b1-t3-1-v01"
+            ]
+          },
+          {
+            "question_id": "en-b1-t3-1-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "Medicine"
+              },
+              {
+                "id": "p2",
+                "label": "Hospital"
+              },
+              {
+                "id": "p3",
+                "label": "Rest"
+              }
+            ],
+            "correct_answer": {
+              "Medicine": "Thuốc",
+              "Hospital": "Bệnh viện",
+              "Rest": "Nghỉ ngơi"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "en-b1-t3-1-v02",
+              "en-b1-t3-1-v03",
+              "en-b1-t3-1-v04"
+            ]
+          },
+          {
+            "question_id": "en-b1-t3-1-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Sốt': ___",
+            "correct_answer": "Fever",
+            "explanation_vi": "Từ đúng là 'Fever'.",
+            "vocabulary_ids": [
+              "en-b1-t3-1-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Động từ khuyết thiếu đưa lời khuyên: You should / shouldn't + V.",
+            "note_vi": "Nhấn đúng trọng âm: FE-ver, MED-i-cine, HOS-pi-tal."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Health & Visiting a Doctor",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "You look pale. What happened?",
+            "pronunciation": "juː lʊk peɪl. wʌt ˈhæpənd?",
+            "translation_vi": "Sắc mặt bạn không tốt lắm. Có chuyện gì thế?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "I have a headache. I will rest early today.",
+            "pronunciation": "aɪ hæv ə ˈhedeɪk.",
+            "translation_vi": "Tôi bị đau đầu. Hôm nay tôi sẽ nghỉ sớm."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

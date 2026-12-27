@@ -1,0 +1,258 @@
+{
+  "lesson_id": "en-a2-t2-3",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "en",
+  "locale": "en-US",
+  "framework": "CEFR",
+  "framework_version": "2020-companion",
+  "level": "A2",
+  "is_internal_level": false,
+  "topic": "Shopping & Asking Prices",
+  "title": "Shopping & Asking Prices",
+  "estimated_minutes": 18,
+  "can_do": [
+    "Hỏi giá sản phẩm và nhận xét đắt/rẻ tự nhiên.",
+    "Hoàn tất giao dịch mua bán cơ bản."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "en-a2-t2-3-v01",
+      "term": "How much",
+      "meaning_vi": "Bao nhiêu tiền",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "haʊ mʌtʃ",
+        "notes": "Phát âm rõ /tʃ/ trong 'cheap' và trọng âm ex-PEN-sive."
+      },
+      "examples": [
+        {
+          "text": "How much is this?",
+          "translation_vi": "Ví dụ với 'Bao nhiêu tiền'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a2-t2-3-v02",
+      "term": "Cheap",
+      "meaning_vi": "Rẻ",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "tʃiːp"
+      },
+      "examples": [
+        {
+          "text": "This bag is cheap.",
+          "translation_vi": "Ví dụ với 'Rẻ'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a2-t2-3-v03",
+      "term": "Expensive",
+      "meaning_vi": "Đắt",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "ɪkˈspensɪv"
+      },
+      "examples": [
+        {
+          "text": "It is a bit expensive.",
+          "translation_vi": "Ví dụ với 'Đắt'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a2-t2-3-v04",
+      "term": "Buy",
+      "meaning_vi": "Mua",
+      "is_required": true,
+      "pronunciation": {
+        "ipa": "baɪ"
+      },
+      "examples": [
+        {
+          "text": "I will buy new shoes.",
+          "translation_vi": "Ví dụ với 'Mua'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 4,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "en-a2-t2-3-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của 'How much'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Bao nhiêu tiền"
+              },
+              {
+                "id": "b",
+                "label": "Rẻ"
+              },
+              {
+                "id": "c",
+                "label": "Đắt"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'How much' nghĩa là 'Bao nhiêu tiền'.",
+            "vocabulary_ids": [
+              "en-a2-t2-3-v01"
+            ]
+          },
+          {
+            "question_id": "en-a2-t2-3-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "Cheap"
+              },
+              {
+                "id": "p2",
+                "label": "Expensive"
+              },
+              {
+                "id": "p3",
+                "label": "Buy"
+              }
+            ],
+            "correct_answer": {
+              "Cheap": "Rẻ",
+              "Expensive": "Đắt",
+              "Buy": "Mua"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "en-a2-t2-3-v02",
+              "en-a2-t2-3-v03",
+              "en-a2-t2-3-v04"
+            ]
+          },
+          {
+            "question_id": "en-a2-t2-3-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Bao nhiêu tiền': ___",
+            "correct_answer": "How much",
+            "explanation_vi": "Từ đúng là 'How much'.",
+            "vocabulary_ids": [
+              "en-a2-t2-3-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Hỏi giá: How much is this? (số ít) / How much are these? (số nhiều).",
+            "note_vi": "Phát âm rõ /tʃ/ trong 'cheap' và trọng âm ex-PEN-sive."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Shopping & Asking Prices",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "How much is this apple?",
+            "pronunciation": "haʊ mʌtʃ ɪz ðɪs ˈæpəl?",
+            "translation_vi": "Quả táo này giá bao nhiêu?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "It is two dollars. It is very cheap!",
+            "pronunciation": "ɪt ɪz tuː ˈdɒlərz.",
+            "translation_vi": "Rất rẻ đấy ạ!"
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

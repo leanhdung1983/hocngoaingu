@@ -1,0 +1,258 @@
+{
+  "lesson_id": "zh-hsk6-t6-1",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "zh",
+  "locale": "zh-CN",
+  "framework": "HSK",
+  "framework_version": "3.0",
+  "level": "HSK6",
+  "is_internal_level": false,
+  "topic": "Trí tuệ nhân tạo & Đạo đức số",
+  "title": "Trí tuệ nhân tạo & Đạo đức số",
+  "estimated_minutes": 25,
+  "can_do": [
+    "Tranh luận chuyên sâu về đạo đức công nghệ và quyền riêng tư.",
+    "Sử dụng từ vựng học thuật cấp cao để đề xuất giải pháp cân bằng."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "zh-hsk6-t6-1-v01",
+      "term": "人工智能",
+      "meaning_vi": "Trí tuệ nhân tạo",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "réngōng zhìnéng",
+        "notes": "Phát âm chuẩn thanh 2 trong 人工智能 (réngōng zhìnéng) và 伦理 (lúnlǐ)."
+      },
+      "examples": [
+        {
+          "text": "人工智能正在改变社会。",
+          "translation_vi": "Ví dụ với 'Trí tuệ nhân tạo'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk6-t6-1-v02",
+      "term": "伦理",
+      "meaning_vi": "Đạo đức học",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "lúnlǐ"
+      },
+      "examples": [
+        {
+          "text": "我们讨论技术伦理。",
+          "translation_vi": "Ví dụ với 'Đạo đức học'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk6-t6-1-v03",
+      "term": "隐私",
+      "meaning_vi": "Quyền riêng tư",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "yǐnsī"
+      },
+      "examples": [
+        {
+          "text": "应当尊重个人隐私。",
+          "translation_vi": "Ví dụ với 'Quyền riêng tư'"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk6-t6-1-v04",
+      "term": "创新",
+      "meaning_vi": "Đổi mới sáng tạo",
+      "is_required": true,
+      "pronunciation": {
+        "pinyin": "chuàngxīn"
+      },
+      "examples": [
+        {
+          "text": "技术创新不断推进。",
+          "translation_vi": "Ví dụ với 'Đổi mới sáng tạo'"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 4,
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "zh-hsk6-t6-1-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của '人工智能'",
+            "options": [
+              {
+                "id": "a",
+                "label": "Trí tuệ nhân tạo"
+              },
+              {
+                "id": "b",
+                "label": "Đạo đức học"
+              },
+              {
+                "id": "c",
+                "label": "Quyền riêng tư"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'人工智能' nghĩa là 'Trí tuệ nhân tạo'.",
+            "vocabulary_ids": [
+              "zh-hsk6-t6-1-v01"
+            ]
+          },
+          {
+            "question_id": "zh-hsk6-t6-1-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "伦理"
+              },
+              {
+                "id": "p2",
+                "label": "隐私"
+              },
+              {
+                "id": "p3",
+                "label": "创新"
+              }
+            ],
+            "correct_answer": {
+              "伦理": "Đạo đức học",
+              "隐私": "Quyền riêng tư",
+              "创新": "Đổi mới sáng tạo"
+            },
+            "explanation_vi": "Ghi nhớ các từ khóa trọng tâm của bài.",
+            "vocabulary_ids": [
+              "zh-hsk6-t6-1-v02",
+              "zh-hsk6-t6-1-v03",
+              "zh-hsk6-t6-1-v04"
+            ]
+          },
+          {
+            "question_id": "zh-hsk6-t6-1-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ/cụm từ có nghĩa 'Trí tuệ nhân tạo': ___",
+            "correct_answer": "人工智能",
+            "explanation_vi": "Từ đúng là '人工智能'.",
+            "vocabulary_ids": [
+              "zh-hsk6-t6-1-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Phát âm",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Ngữ pháp trọng tâm",
+            "pattern": "Tính tất yếu: 不得不 (bùdébù - Không thể không / Buộc phải).",
+            "note_vi": "Phát âm chuẩn thanh 2 trong 人工智能 (réngōng zhìnéng) và 伦理 (lúnlǐ)."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại giao tiếp chủ đề: Trí tuệ nhân tạo & Đạo đức số",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "随着AI发展，我们不得不重新审视规则。",
+            "pronunciation": "Wǒmen bùdébù chóngxīn shěnshì guīzé.",
+            "translation_vi": "Cùng với sự phát triển của AI, chúng ta buộc phải xem lại các quy tắc."
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "说得对，伦理与便利的平衡是关键。",
+            "pronunciation": "Lúnlǐ yǔ biànlì de pínghéng shì guānjiàn.",
+            "translation_vi": "Đúng vậy. Sự hài hòa giữa đạo đức và tiện lợi chính là chìa khóa."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Reference index.html curriculum import (requires human review before publish)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}
