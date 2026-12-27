@@ -447,6 +447,16 @@ export function App() {
         </div>
       )}
 
+      {/* VIEW: LEARN — EMPTY STATE */}
+      {view === "learn" && lessons.length === 0 && !error && (
+        <section className="card" style={{ textAlign: "center", padding: "36px 22px" }}>
+          <h2 className="card-title">Chưa có bài học chính thức nào được xuất bản</h2>
+          <p className="muted" style={{ maxWidth: 560, margin: "8px auto 0" }}>
+            Máy chủ đang chạy ở chế độ chỉ hiển thị bài đã duyệt (<code>INCLUDE_DRAFT_LESSONS=false</code>), nhưng các bài học trong kho vẫn đang ở trạng thái <code>draft</code>. Hãy chạy <code>python scripts/publish_lesson.py --all --confirm-reviewed</code> rồi đẩy lên GitHub, hoặc tạm đặt <code>INCLUDE_DRAFT_LESSONS=true</code> để xem bản mẫu.
+          </p>
+        </section>
+      )}
+
       {/* VIEW: LEARN */}
       {view === "learn" && lessons.length > 0 && (
         <>
