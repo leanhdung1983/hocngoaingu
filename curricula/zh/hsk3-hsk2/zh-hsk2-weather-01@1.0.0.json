@@ -1,0 +1,189 @@
+{
+  "lesson_id": "zh-hsk2-weather-01",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "zh",
+  "locale": "zh-CN",
+  "framework": "HSK",
+  "framework_version": "3.0",
+  "level": "HSK2",
+  "is_internal_level": false,
+  "topic": "Weather & Plans",
+  "title": "Thời tiết hôm nay và kế hoạch cuối tuần (今天天气)",
+  "estimated_minutes": 20,
+  "can_do": [
+    "Hỏi và mô tả thời tiết cơ bản (nắng, mưa, lạnh, nóng).",
+    "Đưa ra gợi ý hoạt động cuối tuần theo thời tiết."
+  ],
+  "skills": ["vocabulary", "listening", "pronunciation", "speaking", "interaction"],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "zh-hsk2-wth-001",
+      "term": "天气",
+      "meaning_vi": "thời tiết",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": { "pinyin": "tiānqì", "tone_pattern": "1-4", "notes": "Hán-Việt: thiên khí." },
+      "examples": [{ "text": "今天天气怎么样？", "pronunciation": "Jīntiān tiānqì zěnmeyàng?", "translation_vi": "Thời tiết hôm nay thế nào?" }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-wth-002",
+      "term": "冷",
+      "meaning_vi": "lạnh",
+      "part_of_speech": "adjective",
+      "is_required": true,
+      "pronunciation": { "pinyin": "lěng", "tone_pattern": "3", "notes": "Vần -eng mở nhẹ ở cuống họng." },
+      "examples": [{ "text": "明天很冷。", "pronunciation": "Míngtiān hěn lěng.", "translation_vi": "Ngày mai rất lạnh." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-wth-003",
+      "term": "下雨",
+      "meaning_vi": "mưa, đổ mưa",
+      "part_of_speech": "verb",
+      "is_required": true,
+      "pronunciation": { "pinyin": "xiàyǔ", "tone_pattern": "4-3", "notes": "Cấu trúc động-tân: 下 (rơi) + 雨 (mưa)." },
+      "examples": [{ "text": "外面正在下雨。", "pronunciation": "Wàimiàn zhèngzài xiàyǔ.", "translation_vi": "Bên ngoài đang mưa." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-wth-004",
+      "term": "晴天",
+      "meaning_vi": "ngày nắng",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": { "pinyin": "qíngtiān", "tone_pattern": "2-1", "notes": "Âm q bật hơi." },
+      "examples": [{ "text": "星期六是晴天。", "pronunciation": "Xīngqīliù shì qíngtiān.", "translation_vi": "Thứ Bảy là ngày nắng." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-wth-005",
+      "term": "刮风",
+      "meaning_vi": "gió thổi",
+      "part_of_speech": "verb",
+      "is_required": true,
+      "pronunciation": { "pinyin": "guāfēng", "tone_pattern": "1-1", "notes": "Cả hai đều thanh 1." },
+      "examples": [{ "text": "今天刮风了。", "pronunciation": "Jīntiān guāfēng le.", "translation_vi": "Hôm nay có gió rồi." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-wth-006",
+      "term": "周末",
+      "meaning_vi": "cuối tuần",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": { "pinyin": "zhōumò", "tone_pattern": "1-4", "notes": "Âm zh uốn lưỡi." },
+      "examples": [{ "text": "周末你有什么打算？", "pronunciation": "Zhōumò nǐ yǒu shénme dǎsuàn?", "translation_vi": "Cuối tuần bạn có kế hoạch gì?" }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-wth-007",
+      "term": "打算",
+      "meaning_vi": "dự định, kế hoạch",
+      "part_of_speech": "verb",
+      "is_required": true,
+      "pronunciation": { "pinyin": "dǎsuàn", "tone_pattern": "3-4", "notes": "Vừa là động từ vừa là danh từ." },
+      "examples": [{ "text": "我打算去公园。", "pronunciation": "Wǒ dǎsuàn qù gōngyuán.", "translation_vi": "Tôi dự định đi công viên." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk2-wth-008",
+      "term": "公园",
+      "meaning_vi": "công viên",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": { "pinyin": "gōngyuán", "tone_pattern": "1-2", "notes": "Hán-Việt: công viên (đồng âm dễ nhớ)." },
+      "examples": [{ "text": "我们一起去公园吧！", "pronunciation": "Wǒmen yìqǐ qù gōngyuán ba!", "translation_vi": "Chúng ta cùng đi công viên nhé!" }],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    { "step_id": "step-vocab-preview", "title": "Học từ vựng", "type": "vocabulary_preview", "order": 0, "required_for_unlock": true },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-preview"], "min_items_seen": 8, "checkpoint_min_score": 80 },
+      "payload": {
+        "pass_score": 80,
+        "questions": [
+          {
+            "question_id": "zh-wth-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa của '下雨'",
+            "options": [
+              { "id": "a", "label": "mưa, đổ mưa" },
+              { "id": "b", "label": "ngày nắng" },
+              { "id": "c", "label": "gió thổi" }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "下雨 (xiàyǔ) nghĩa là trời mưa.",
+            "vocabulary_ids": ["zh-hsk2-wth-003"]
+          },
+          {
+            "question_id": "zh-wth-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ tiếng Trung với nghĩa tiếng Việt",
+            "options": [
+              { "id": "p1", "label": "天气" },
+              { "id": "p2", "label": "周末" },
+              { "id": "p3", "label": "冷" }
+            ],
+            "correct_answer": { "天气": "thời tiết", "周末": "cuối tuần", "冷": "lạnh" },
+            "explanation_vi": "Ghi nhớ: 今天天气怎么样？",
+            "vocabulary_ids": ["zh-hsk2-wth-001", "zh-hsk2-wth-002", "zh-hsk2-wth-006"]
+          },
+          {
+            "question_id": "zh-wth-q3",
+            "kind": "fill_blank",
+            "prompt": "我 ___ 去公园。",
+            "correct_answer": "打算",
+            "explanation_vi": "打算 (dǎsuàn) + động từ: dự định làm gì.",
+            "vocabulary_ids": ["zh-hsk2-wth-007"]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Dùng 怎么样 hỏi trạng thái",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "payload": {
+        "points": [
+          {
+            "title": "Chủ ngữ + 怎么样？",
+            "pattern": "今天天气怎么样？ — 今天不太冷。",
+            "note_vi": "Dùng để hỏi ý kiến hoặc tình trạng thời tiết, sức khỏe."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B rủ đi chơi cuối tuần",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "payload": {
+        "scenario": "Xem dự báo thời tiết rồi rủ nhau đi công viên.",
+        "roles": { "A": "Minh", "B": "Tiểu Vương" },
+        "turns": [
+          { "turn_id": "t1", "speaker": "A", "text": "周末天气怎么样？", "pronunciation": "Zhōumò tiānqì zěnmeyàng?", "translation_vi": "Thời tiết cuối tuần thế nào?" },
+          { "turn_id": "t2", "speaker": "B", "text": "星期六是晴天，不下雨。", "pronunciation": "Xīngqīliù shì qíngtiān, bú xiàyǔ.", "translation_vi": "Thứ Bảy trời nắng, không mưa." },
+          { "turn_id": "t3", "speaker": "A", "text": "太好了！我打算去公园。", "pronunciation": "Tài hǎo le! Wǒ dǎsuàn qù gōngyuán.", "translation_vi": "Tuyệt quá! Tôi dự định đi công viên." },
+          { "turn_id": "t4", "speaker": "B", "text": "我们一起去公园吧！", "pronunciation": "Wǒmen yìqǐ qù gōngyuán ba!", "translation_vi": "Chúng ta cùng đi công viên nhé!" }
+        ]
+      }
+    },
+    { "step_id": "step-summary", "title": "Tổng kết & lịch ôn", "type": "summary", "order": 4, "required_for_unlock": false }
+  ],
+  "content_review_status": "draft",
+  "source": [{ "name": "Polyglot Voice Studio internal sample draft (HSK 3.0 Level 2)", "license": "internal-draft", "accessed_at": "2026-12-27" }]
+}

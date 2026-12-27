@@ -1,0 +1,189 @@
+{
+  "lesson_id": "en-a1-cafe-02",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "en",
+  "locale": "en-US",
+  "framework": "CEFR",
+  "framework_version": "2020-companion",
+  "level": "A1",
+  "is_internal_level": false,
+  "topic": "Café & Ordering",
+  "title": "Ordering coffee and snacks (Gọi đồ uống tại quán)",
+  "estimated_minutes": 18,
+  "can_do": [
+    "Gọi đồ uống nóng/đá và đồ ăn nhẹ bằng câu lịch sự.",
+    "Hỏi mang đi hay dùng tại quán và thanh toán cơ bản."
+  ],
+  "skills": ["vocabulary", "listening", "pronunciation", "speaking", "interaction"],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "en-a1-cafe-001",
+      "term": "coffee",
+      "meaning_vi": "cà phê",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": { "ipa": "/ˈkɔːfi/", "notes": "Trọng âm ở âm đầu: COF-fee." },
+      "examples": [{ "text": "I would like a cup of coffee.", "translation_vi": "Tôi muốn một tách cà phê." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a1-cafe-002",
+      "term": "iced tea",
+      "meaning_vi": "trà đá",
+      "part_of_speech": "noun phrase",
+      "is_required": true,
+      "pronunciation": { "ipa": "/aɪst tiː/", "notes": "Âm cuối 'ed' trong iced đọc là /t/." },
+      "examples": [{ "text": "One iced tea, please.", "translation_vi": "Cho tôi một ly trà đá." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a1-cafe-003",
+      "term": "menu",
+      "meaning_vi": "thực đơn",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": { "ipa": "/ˈmenjuː/", "notes": "Không đọc là 'mê-nu' đều nhau; nhấn MEN-." },
+      "examples": [{ "text": "Can I see the menu?", "translation_vi": "Tôi xem thực đơn được không?" }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a1-cafe-004",
+      "term": "order",
+      "meaning_vi": "gọi món / đặt hàng",
+      "part_of_speech": "verb",
+      "is_required": true,
+      "pronunciation": { "ipa": "/ˈɔːrdər/", "notes": "Trọng âm ở âm tiết đầu." },
+      "examples": [{ "text": "Are you ready to order?", "translation_vi": "Bạn sẵn sàng gọi món chưa?" }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a1-cafe-005",
+      "term": "sugar",
+      "meaning_vi": "đường",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": { "ipa": "/ˈʃʊɡər/", "notes": "Chữ 's' đầu đọc là /ʃ/ tròn môi, không phải /s/." },
+      "examples": [{ "text": "No sugar, thank you.", "translation_vi": "Không đường ạ, cảm ơn." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a1-cafe-006",
+      "term": "milk",
+      "meaning_vi": "sữa",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": { "ipa": "/mɪlk/", "notes": "Giữ rõ âm /l/ và /k/ ở cuối." },
+      "examples": [{ "text": "With a little milk, please.", "translation_vi": "Cho thêm một chút sữa nhé." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a1-cafe-007",
+      "term": "to go",
+      "meaning_vi": "mang đi",
+      "part_of_speech": "phrase",
+      "is_required": true,
+      "pronunciation": { "ipa": "/tə ɡoʊ/", "notes": "Trong Anh-Anh thường dùng 'takeaway'." },
+      "examples": [{ "text": "For here or to go?", "translation_vi": "Dùng tại quán hay mang đi ạ?" }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-a1-cafe-008",
+      "term": "bill",
+      "meaning_vi": "hóa đơn tính tiền",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": { "ipa": "/bɪl/", "notes": "Nguyên âm ngắn /ɪ/." },
+      "examples": [{ "text": "Could I have the bill, please?", "translation_vi": "Làm ơn cho tôi xin hóa đơn." }],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    { "step_id": "step-vocab-preview", "title": "Học từ vựng", "type": "vocabulary_preview", "order": 0, "required_for_unlock": true },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-preview"], "min_items_seen": 8, "checkpoint_min_score": 80 },
+      "payload": {
+        "pass_score": 80,
+        "questions": [
+          {
+            "question_id": "en-cafe-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa đúng của 'sugar'",
+            "options": [
+              { "id": "a", "label": "đường" },
+              { "id": "b", "label": "sữa" },
+              { "id": "c", "label": "thực đơn" }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'Sugar' (/ˈʃʊɡər/) là đường; lưu ý âm đầu /ʃ/.",
+            "vocabulary_ids": ["en-a1-cafe-005"]
+          },
+          {
+            "question_id": "en-cafe-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ với nghĩa tiếng Việt",
+            "options": [
+              { "id": "p1", "label": "menu" },
+              { "id": "p2", "label": "milk" },
+              { "id": "p3", "label": "bill" }
+            ],
+            "correct_answer": { "menu": "thực đơn", "milk": "sữa", "bill": "hóa đơn tính tiền" },
+            "explanation_vi": "Ghi nhớ cụm 'Could I have the bill, please?'",
+            "vocabulary_ids": ["en-a1-cafe-003", "en-a1-cafe-006", "en-a1-cafe-008"]
+          },
+          {
+            "question_id": "en-cafe-q3",
+            "kind": "fill_blank",
+            "prompt": "For here or to ___?",
+            "correct_answer": "go",
+            "explanation_vi": "'For here or to go?' nghĩa là dùng tại quán hay mang đi.",
+            "vocabulary_ids": ["en-a1-cafe-007"]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Mẫu câu lịch sự",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "payload": {
+        "points": [
+          {
+            "title": "Dùng 'I would like' / 'I'd like' thay cho 'I want'",
+            "pattern": "I'd like an iced tea, please.",
+            "note_vi": "Khi gọi đồ ở quán, 'I want' nghe hơi thẳng; 'I'd like' tự nhiên và lịch sự hơn."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B tại quán cà phê",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "payload": {
+        "scenario": "Khách gọi cà phê sữa không đường và mang đi.",
+        "roles": { "A": "Nhân viên pha chế", "B": "Khách hàng" },
+        "turns": [
+          { "turn_id": "t1", "speaker": "A", "text": "Good morning! Are you ready to order?", "pronunciation": "/ɡʊd ˈmɔːrnɪŋ ɑːr juː ˈredi tə ˈɔːrdər/", "translation_vi": "Chào buổi sáng! Bạn sẵn sàng gọi món chưa?" },
+          { "turn_id": "t2", "speaker": "B", "text": "Yes, I'd like a coffee with milk, no sugar.", "pronunciation": "/jes aɪd laɪk ə ˈkɔːfi wɪð mɪlk noʊ ˈʃʊɡər/", "translation_vi": "Vâng, cho tôi một cà phê sữa, không đường." },
+          { "turn_id": "t3", "speaker": "A", "text": "Sure! For here or to go?", "pronunciation": "/ʃʊr fɔːr hɪr ɔːr tə ɡoʊ/", "translation_vi": "Được ạ! Dùng tại quán hay mang đi?" },
+          { "turn_id": "t4", "speaker": "B", "text": "To go, please. Could I have the bill?", "pronunciation": "/tə ɡoʊ pliːz kʊd aɪ hæv ðə bɪl/", "translation_vi": "Mang đi ạ. Cho tôi xin hóa đơn." }
+        ]
+      }
+    },
+    { "step_id": "step-summary", "title": "Tổng kết & lịch ôn", "type": "summary", "order": 4, "required_for_unlock": false }
+  ],
+  "content_review_status": "draft",
+  "source": [{ "name": "Polyglot Voice Studio internal sample draft (CEFR A1)", "license": "internal-draft", "accessed_at": "2026-12-27" }]
+}

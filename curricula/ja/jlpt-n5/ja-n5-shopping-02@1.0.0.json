@@ -1,0 +1,189 @@
+{
+  "lesson_id": "ja-n5-shopping-02",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "N5",
+  "is_internal_level": false,
+  "topic": "Shopping & Prices",
+  "title": "Mua sắm và hỏi giá (これはいくらですか)",
+  "estimated_minutes": 18,
+  "can_do": [
+    "Chỉ vật gần/xa (これ/それ/あれ) và hỏi giá bằng いくら.",
+    "Nói lời đặt mua đơn giản (〜をください)."
+  ],
+  "skills": ["vocabulary", "listening", "pronunciation", "speaking", "interaction"],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-n5-shop-001",
+      "term": "これ",
+      "meaning_vi": "cái này (gần người nói)",
+      "part_of_speech": "pronoun",
+      "is_required": true,
+      "pronunciation": { "kana": "これ", "romaji": "kore", "notes": "2 mora ngắn." },
+      "examples": [{ "text": "これはいくらですか。", "translation_vi": "Cái này giá bao nhiêu ạ?" }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-shop-002",
+      "term": "いくら",
+      "meaning_vi": "bao nhiêu tiền",
+      "part_of_speech": "interrogative",
+      "is_required": true,
+      "pronunciation": { "kana": "いくら", "romaji": "ikura", "notes": "Dùng riêng để hỏi giá tiền." },
+      "examples": [{ "text": "このかばんはいくらですか。", "translation_vi": "Chiếc túi này giá bao nhiêu ạ?" }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-shop-003",
+      "term": "円",
+      "meaning_vi": "yên (tiền Nhật)",
+      "part_of_speech": "counter",
+      "is_required": true,
+      "pronunciation": { "kana": "えん", "romaji": "en", "notes": "Phát âm 'en' chứ không đọc 'yên'." },
+      "examples": [{ "text": "五百円です。", "translation_vi": "500 yên ạ." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-shop-004",
+      "term": "高い",
+      "meaning_vi": "đắt / cao",
+      "part_of_speech": "i-adjective",
+      "is_required": true,
+      "pronunciation": { "kana": "たかい", "romaji": "takai", "notes": "3 mora: ta-ka-i." },
+      "examples": [{ "text": "ちょっと高いですね。", "translation_vi": "Hơi đắt nhỉ." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-shop-005",
+      "term": "安い",
+      "meaning_vi": "rẻ",
+      "part_of_speech": "i-adjective",
+      "is_required": true,
+      "pronunciation": { "kana": "やすい", "romaji": "yasui", "notes": "Trái nghĩa với 高い." },
+      "examples": [{ "text": "この店は安いです。", "translation_vi": "Cửa hàng này rẻ." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-shop-006",
+      "term": "ください",
+      "meaning_vi": "cho tôi / làm ơn",
+      "part_of_speech": "expression",
+      "is_required": true,
+      "pronunciation": { "kana": "ください", "romaji": "kudasai", "notes": "Dùng sau trợ từ を để gọi/mua đồ." },
+      "examples": [{ "text": "これをください。", "translation_vi": "Cho tôi lấy cái này." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-shop-007",
+      "term": "袋",
+      "meaning_vi": "túi đựng đồ",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": { "kana": "ふくろ", "romaji": "fukuro", "notes": "Chữ ふ thổi hơi nhẹ giữa hai môi." },
+      "examples": [{ "text": "袋はいりますか。", "translation_vi": "Bạn có cần túi không ạ?" }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-shop-008",
+      "term": "かばん",
+      "meaning_vi": "túi xách, cặp",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": { "kana": "かばん", "romaji": "kaban", "notes": "Chú ý âm ん cuối chiếm 1 mora." },
+      "examples": [{ "text": "そのかばんを見せてください。", "translation_vi": "Cho tôi xem chiếc túi đó." }],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    { "step_id": "step-vocab-preview", "title": "Học từ vựng", "type": "vocabulary_preview", "order": 0, "required_for_unlock": true },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-preview"], "min_items_seen": 8, "checkpoint_min_score": 80 },
+      "payload": {
+        "pass_score": 80,
+        "questions": [
+          {
+            "question_id": "ja-shop-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa của '安い'",
+            "options": [
+              { "id": "a", "label": "rẻ" },
+              { "id": "b", "label": "đắt" },
+              { "id": "c", "label": "túi xách" }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "安い (やすい) nghĩa là rẻ; trái nghĩa với 高い (たかい - đắt).",
+            "vocabulary_ids": ["ja-n5-shop-005"]
+          },
+          {
+            "question_id": "ja-shop-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ tiếng Nhật với nghĩa tiếng Việt",
+            "options": [
+              { "id": "p1", "label": "いくら" },
+              { "id": "p2", "label": "円" },
+              { "id": "p3", "label": "袋" }
+            ],
+            "correct_answer": { "いくら": "bao nhiêu tiền", "円": "yên (tiền Nhật)", "袋": "túi đựng đồ" },
+            "explanation_vi": "Ghi nhớ: これはいくらですか。",
+            "vocabulary_ids": ["ja-n5-shop-002", "ja-n5-shop-003", "ja-n5-shop-007"]
+          },
+          {
+            "question_id": "ja-shop-q3",
+            "kind": "fill_blank",
+            "prompt": "これを ___ 。(Cho tôi lấy cái này.)",
+            "correct_answer": "ください",
+            "explanation_vi": "Mẫu [Vật] をください dùng khi mua hàng rất thông dụng.",
+            "vocabulary_ids": ["ja-n5-shop-006"]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Hỏi giá và đặt mua",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "payload": {
+        "points": [
+          {
+            "title": "Mẫu [Vật] は いくらですか",
+            "pattern": "このかばんはいくらですか。 — 二千円です。",
+            "note_vi": "Nhớ trợ từ は đọc là 'wa' và đặt いくら ngay trước ですか."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B tại cửa hàng",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "payload": {
+        "scenario": "Hỏi giá chiếc túi xách và quyết định mua.",
+        "roles": { "A": "Nhân viên cửa hàng", "B": "Khách hàng" },
+        "turns": [
+          { "turn_id": "t1", "speaker": "A", "text": "いらっしゃいませ。", "pronunciation": "irasshaimase", "translation_vi": "Xin kính chào quý khách." },
+          { "turn_id": "t2", "speaker": "B", "text": "すみません、このかばんはいくらですか。", "pronunciation": "sumimasen, kono kaban wa ikura desu ka.", "translation_vi": "Xin lỗi, chiếc túi này giá bao nhiêu ạ?" },
+          { "turn_id": "t3", "speaker": "A", "text": "二千円です。", "pronunciation": "nisen-en desu.", "translation_vi": "2.000 yên ạ." },
+          { "turn_id": "t4", "speaker": "B", "text": "安いですね。これをください。", "pronunciation": "yasui desu ne. kore o kudasai.", "translation_vi": "Rẻ nhỉ. Cho tôi lấy cái này." }
+        ]
+      }
+    },
+    { "step_id": "step-summary", "title": "Tổng kết & lịch ôn", "type": "summary", "order": 4, "required_for_unlock": false }
+  ],
+  "content_review_status": "draft",
+  "source": [{ "name": "Polyglot Voice Studio internal sample draft (JLPT N5 reference)", "license": "internal-draft", "accessed_at": "2026-12-27" }]
+}

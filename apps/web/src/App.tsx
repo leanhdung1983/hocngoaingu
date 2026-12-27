@@ -9,6 +9,7 @@ import {
   IconEye,
   IconLayers,
   IconLock,
+  IconMic,
   IconSend,
   IconSparkle,
   IconSwap,
@@ -51,6 +52,38 @@ function formatPronunciation(item: VocabItem): string {
     .join(" · ");
 }
 
+function normalizeSpoken(text: string): string {
+  return text
+    .toLowerCase()
+    .replace(/[.,!?。，！？、〜～"'`\-_]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+interface SpeechCheckResult {
+  status: "ok" | "retry" | "info";
+  message: string;
+}
+
+interface BrowserSpeechRecognition {
+  lang: string;
+  interimResults: boolean;
+  maxAlternatives: number;
+  start: () => void;
+  stop: () => void;
+  onresult: ((ev: { results: ArrayLike<ArrayLike<{ transcript: string }>> }) => void) | null;
+  onerror: ((ev: { error: string }) => void) | null;
+  onend: (() => void) | null;
+}
+
+function getSpeechRecognitionCtor(): (new () => BrowserSpeechRecognition) | null {
+  const w = window as unknown as {
+    SpeechRecognition?: new () => BrowserSpeechRecognition;
+    webkitSpeechRecognition?: new () => BrowserSpeechRecognition;
+  };
+  return w.SpeechRecognition || w.webkitSpeechRecognition || null;
+}
+
 export function App() {
   const [view, setView] = useState<ViewTab>("learn");
   const [curricula, setCurricula] = useState<Curriculum[]>([]);
@@ -60,6 +93,8 @@ export function App() {
   const [flow, setFlow] = useState<FlowStepState[]>([]);
   const [activeStepId, setActiveStepId] = useState<string>("step-vocab-preview");
   const [seenIds, setSeenIds] = useState<Set<string>>(new Set());
+  const [listeningVocabId, setListeningVocabId] = useState<string | null>(null);
+  const [speechFeedback, setSpeechFeedback] = useState<Record<string, SpeechCheckResult>>({});
   const [showPron, setShowPron] = useState(true);
   const [showVi, setShowVi] = useState(true);
   const [rate, setRate] = useState(0.9);
@@ -111,11 +146,95 @@ export function App() {
     setCpResult(null);
     setCpAnswers({});
     setSeenIds(new Set());
+    setSpeechFeedback({});
+    setListeningVocabId(null);
     setRoleplayLog([]);
     const [detail, flowData] = await Promise.all([api.getLesson(lessonId), api.getFlow(lessonId)]);
     setLesson(detail);
     setFlow(flowData.steps);
     setActiveStepId(flowData.steps[0]?.step_id ?? "step-vocab-preview");
+  }
+
+  function handleSpeakCheck(item: VocabItem) {
+    if (!lesson) return;
+    const Ctor = getSpeechRecognitionCtor();
+    if (!Ctor) {
+      setSpeechFeedback((prev) => ({
+        ...prev,
+        [item.vocabulary_id]: {
+          status: "info",
+          message:
+            "Trình duyệt này chưa hỗ trợ nhận diện giọng nói (SpeechRecognition). Bạn vẫn có thể nghe mẫu và tự luyện nói.",
+        },
+      }));
+      return;
+    }
+
+    const recognition = new Ctor();
+    recognition.lang = lesson.locale;
+    recognition.interimResults = false;
+    recognition.maxAlternatives = 3;
+    setListeningVocabId(item.vocabulary_id);
+    setSpeechFeedback((prev) => ({
+      ...prev,
+      [item.vocabulary_id]: { status: "info", message: `Đang nghe (${lesson.locale})... hãy nói "${item.term}".` },
+    }));
+
+    recognition.onresult = (event) => {
+      const candidates: string[] = [];
+      for (let i = 0; i < event.results[0].length; i++) {
+        candidates.push(event.results[0][i].transcript);
+      }
+      const heardRaw = candidates[0] || "";
+      const targets = [item.term, item.pronunciation?.kana || ""]
+        .filter(Boolean)
+        .map(normalizeSpoken);
+      const matched = candidates.some((c) => {
+        const norm = normalizeSpoken(c);
+        return targets.some((t) => norm === t || (t.length >= 2 && norm.includes(t)));
+      });
+
+      if (matched) {
+        setSpeechFeedback((prev) => ({
+          ...prev,
+          [item.vocabulary_id]: {
+            status: "ok",
+            message: `Khớp từ nhận diện: "${heardRaw}". (Gợi ý STT trình duyệt, không phải điểm âm vị chứng chỉ.)`,
+          },
+        }));
+        handleMarkSeen(item, true);
+      } else {
+        setSpeechFeedback((prev) => ({
+          ...prev,
+          [item.vocabulary_id]: {
+            status: "retry",
+            message: `Nghe được: "${heardRaw || "(không rõ)"}". Hãy nghe lại mẫu và thử đọc chậm rõ hơn.`,
+          },
+        }));
+      }
+    };
+
+    recognition.onerror = (event) => {
+      const msg =
+        event.error === "not-allowed" || event.error === "service-not-allowed"
+          ? "Bạn chưa cấp quyền micro. Vui lòng bật quyền micro hoặc tiếp tục học bằng văn bản."
+          : "Không nghe rõ âm thanh. Hãy thử lại ở nơi yên tĩnh hơn.";
+      setSpeechFeedback((prev) => ({
+        ...prev,
+        [item.vocabulary_id]: { status: "info", message: msg },
+      }));
+      setListeningVocabId(null);
+    };
+
+    recognition.onend = () => {
+      setListeningVocabId((curr) => (curr === item.vocabulary_id ? null : curr));
+    };
+
+    try {
+      recognition.start();
+    } catch {
+      setListeningVocabId(null);
+    }
   }
 
   async function refreshSrs(languageCode: LanguageCode) {
@@ -414,7 +533,7 @@ export function App() {
             <section className="card">
               <h2 className="card-title">Học từ vựng trước khi vào hội thoại</h2>
               <p className="section-sub">
-                Chạm nút loa để nghe phát âm và đánh dấu tất cả {totalVocab} từ để mở bài kiểm tra nhanh.
+                Chạm nút loa để nghe phát âm, bấm <strong>Nói thử</strong> để kiểm tra khớp từ bằng nhận diện giọng nói trình duyệt (không thay thế điểm âm vị chuyên biệt), và đánh dấu đủ {totalVocab} từ để mở checkpoint.
               </p>
               <div className="vocab-grid">
                 {lesson.vocabulary_set.map((item) => {
@@ -447,9 +566,23 @@ export function App() {
                             {showVi && <div className="ex-vi">{item.examples[0].translation_vi}</div>}
                           </div>
                         )}
+                        {speechFeedback[item.vocabulary_id] && (
+                          <div className={`speech-feedback ${speechFeedback[item.vocabulary_id].status}`} role="status">
+                            {speechFeedback[item.vocabulary_id].message}
+                          </div>
+                        )}
                       </div>
 
                       <div className="vocab-footer">
+                        <button
+                          className={`mic-btn ${listeningVocabId === item.vocabulary_id ? "listening" : ""}`}
+                          aria-label={`Luyện nói từ ${item.term}`}
+                          disabled={listeningVocabId !== null && listeningVocabId !== item.vocabulary_id}
+                          onClick={() => handleSpeakCheck(item)}
+                        >
+                          <IconMic size={16} />
+                          {listeningVocabId === item.vocabulary_id ? "Đang nghe..." : "Nói thử"}
+                        </button>
                         <button
                           className={`btn ${isSeen ? "btn-success" : "btn-soft"}`}
                           onClick={() => handleMarkSeen(item, false)}
@@ -459,7 +592,7 @@ export function App() {
                               <IconCheck size={15} /> Đã xem
                             </>
                           ) : (
-                            "Đánh dấu đã xem"
+                            "Đã xem"
                           )}
                         </button>
                       </div>

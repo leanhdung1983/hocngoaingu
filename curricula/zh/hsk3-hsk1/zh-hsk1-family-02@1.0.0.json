@@ -1,0 +1,189 @@
+{
+  "lesson_id": "zh-hsk1-family-02",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "zh",
+  "locale": "zh-CN",
+  "framework": "HSK",
+  "framework_version": "3.0",
+  "level": "HSK1",
+  "is_internal_level": false,
+  "topic": "Family & People",
+  "title": "Giới thiệu gia đình (我的家人)",
+  "estimated_minutes": 18,
+  "can_do": [
+    "Nói số thành viên trong gia đình bằng lượng từ 口.",
+    "Giới thiệu bố, mẹ, anh chị em và nghề nghiệp cơ bản."
+  ],
+  "skills": ["vocabulary", "listening", "pronunciation", "speaking", "interaction"],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "zh-hsk1-fam-001",
+      "term": "家",
+      "meaning_vi": "nhà, gia đình",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": { "pinyin": "jiā", "tone_pattern": "1", "notes": "Âm j không bật hơi, mặt lưỡi." },
+      "examples": [{ "text": "我家有四口人。", "pronunciation": "Wǒ jiā yǒu sì kǒu rén.", "translation_vi": "Nhà tôi có 4 người." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-fam-002",
+      "term": "爸爸",
+      "meaning_vi": "bố",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": { "pinyin": "bàba", "tone_pattern": "4-0", "notes": "Âm thứ hai đọc thanh nhẹ." },
+      "examples": [{ "text": "我爸爸是医生。", "pronunciation": "Wǒ bàba shì yīshēng.", "translation_vi": "Bố tôi là bác sĩ." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-fam-003",
+      "term": "妈妈",
+      "meaning_vi": "mẹ",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": { "pinyin": "māma", "tone_pattern": "1-0", "notes": "Âm thứ hai đọc thanh nhẹ." },
+      "examples": [{ "text": "我妈妈很喜欢喝茶。", "pronunciation": "Wǒ māma hěn xǐhuan hē chá.", "translation_vi": "Mẹ tôi rất thích uống trà." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-fam-004",
+      "term": "哥哥",
+      "meaning_vi": "anh trai",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": { "pinyin": "gēge", "tone_pattern": "1-0", "notes": "Âm g không bật hơi." },
+      "examples": [{ "text": "这是我哥哥。", "pronunciation": "Zhè shì wǒ gēge.", "translation_vi": "Đây là anh trai tôi." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-fam-005",
+      "term": "姐姐",
+      "meaning_vi": "chị gái",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": { "pinyin": "jiějie", "tone_pattern": "3-0", "notes": "Âm sau đọc thanh nhẹ." },
+      "examples": [{ "text": "我姐姐在北京工作。", "pronunciation": "Wǒ jiějie zài Běijīng gōngzuò.", "translation_vi": "Chị gái tôi làm việc ở Bắc Kinh." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-fam-006",
+      "term": "口",
+      "meaning_vi": "lượng từ đếm nhân khẩu",
+      "part_of_speech": "classifier",
+      "is_required": true,
+      "pronunciation": { "pinyin": "kǒu", "tone_pattern": "3", "notes": "Âm k bật hơi; dùng cho số người trong nhà." },
+      "examples": [{ "text": "你家有几口人？", "pronunciation": "Nǐ jiā yǒu jǐ kǒu rén?", "translation_vi": "Nhà bạn có mấy người?" }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-fam-007",
+      "term": "医生",
+      "meaning_vi": "bác sĩ",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": { "pinyin": "yīshēng", "tone_pattern": "1-1", "notes": "Hán-Việt: y sinh." },
+      "examples": [{ "text": "她是好医生。", "pronunciation": "Tā shì hǎo yīshēng.", "translation_vi": "Cô ấy là bác sĩ giỏi." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "zh-hsk1-fam-008",
+      "term": "工作",
+      "meaning_vi": "làm việc / công việc",
+      "part_of_speech": "verb",
+      "is_required": true,
+      "pronunciation": { "pinyin": "gōngzuò", "tone_pattern": "1-4", "notes": "Hán-Việt: công tác." },
+      "examples": [{ "text": "你在哪儿工作？", "pronunciation": "Nǐ zài nǎr gōngzuò?", "translation_vi": "Bạn làm việc ở đâu?" }],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    { "step_id": "step-vocab-preview", "title": "Học từ vựng", "type": "vocabulary_preview", "order": 0, "required_for_unlock": true },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-preview"], "min_items_seen": 8, "checkpoint_min_score": 80 },
+      "payload": {
+        "pass_score": 80,
+        "questions": [
+          {
+            "question_id": "zh-fam-q1",
+            "kind": "listen_choose",
+            "prompt": "Chọn nghĩa của '医生'",
+            "options": [
+              { "id": "a", "label": "bác sĩ" },
+              { "id": "b", "label": "chị gái" },
+              { "id": "c", "label": "gia đình" }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "医生 (yīshēng) nghĩa là bác sĩ.",
+            "vocabulary_ids": ["zh-hsk1-fam-007"]
+          },
+          {
+            "question_id": "zh-fam-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ tiếng Trung với nghĩa tiếng Việt",
+            "options": [
+              { "id": "p1", "label": "哥哥" },
+              { "id": "p2", "label": "姐姐" },
+              { "id": "p3", "label": "工作" }
+            ],
+            "correct_answer": { "哥哥": "anh trai", "姐姐": "chị gái", "工作": "làm việc / công việc" },
+            "explanation_vi": "Các danh từ thân tộc lặp âm đều đọc thanh nhẹ ở âm sau.",
+            "vocabulary_ids": ["zh-hsk1-fam-004", "zh-hsk1-fam-005", "zh-hsk1-fam-008"]
+          },
+          {
+            "question_id": "zh-fam-q3",
+            "kind": "fill_blank",
+            "prompt": "我家有四 ___ 人。",
+            "correct_answer": "口",
+            "explanation_vi": "Dùng lượng từ 口 (kǒu) khi hỏi hoặc nói số người trong gia đình.",
+            "vocabulary_ids": ["zh-hsk1-fam-006"]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Dùng 有 để nói sở hữu / số lượng",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "payload": {
+        "points": [
+          {
+            "title": "Cấu trúc 我家有 + Số + 口人",
+            "pattern": "你家有几口人？ — 我家有四口人。",
+            "note_vi": "Khi dùng phủ định với 有, luôn dùng 没 (没有), KHÔNG dùng 不."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B hỏi về gia đình",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "payload": {
+        "scenario": "Hai người bạn hỏi thăm về thành viên và nghề nghiệp gia đình.",
+        "roles": { "A": "Bạn Trung Quốc", "B": "Bạn Việt Nam" },
+        "turns": [
+          { "turn_id": "t1", "speaker": "A", "text": "你家有几口人？", "pronunciation": "Nǐ jiā yǒu jǐ kǒu rén?", "translation_vi": "Nhà bạn có mấy người?" },
+          { "turn_id": "t2", "speaker": "B", "text": "我家有四口人：爸爸、妈妈、姐姐和我。", "pronunciation": "Wǒ jiā yǒu sì kǒu rén: bàba, māma, jiějie hé wǒ.", "translation_vi": "Nhà tôi có 4 người: bố, mẹ, chị gái và tôi." },
+          { "turn_id": "t3", "speaker": "A", "text": "你爸爸做什么工作？", "pronunciation": "Nǐ bàba zuò shénme gōngzuò?", "translation_vi": "Bố bạn làm nghề gì?" },
+          { "turn_id": "t4", "speaker": "B", "text": "我爸爸是医生。", "pronunciation": "Wǒ bàba shì yīshēng.", "translation_vi": "Bố tôi là bác sĩ." }
+        ]
+      }
+    },
+    { "step_id": "step-summary", "title": "Tổng kết & lịch ôn", "type": "summary", "order": 4, "required_for_unlock": false }
+  ],
+  "content_review_status": "draft",
+  "source": [{ "name": "Polyglot Voice Studio internal sample draft (HSK 3.0 Level 1)", "license": "internal-draft", "accessed_at": "2026-12-27" }]
+}
