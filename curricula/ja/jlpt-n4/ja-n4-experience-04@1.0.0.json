@@ -1,0 +1,386 @@
+{
+  "lesson_id": "ja-n4-experience-04",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "N4",
+  "is_internal_level": false,
+  "topic": "Experiences & Memories",
+  "title": "Kinh nghiệm, kỷ niệm và cảm nhận (経験と感想)",
+  "estimated_minutes": 22,
+  "can_do": [
+    "Kể về trải nghiệm đã từng làm bằng 〜たことがあります.",
+    "Liệt kê nhiều trải nghiệm bằng 〜たり〜たりします."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-n4-experience-04-v01",
+      "term": "経験",
+      "meaning_vi": "kinh nghiệm, trải nghiệm",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "けいけん",
+        "romaji": "keiken",
+        "notes": "Hán-Việt: kinh nghiệm."
+      },
+      "examples": [
+        {
+          "text": "いい 経験に なりました。",
+          "translation_vi": "Đã trở thành trải nghiệm tốt."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-experience-04-v02",
+      "term": "思い出",
+      "meaning_vi": "kỷ niệm",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "おもいで",
+        "romaji": "omoide",
+        "notes": "Phân biệt với おもいだす (nhớ lại)."
+      },
+      "examples": [
+        {
+          "text": "日本の 旅行は いい 思い出です。",
+          "translation_vi": "Chuyến đi Nhật là kỷ niệm đẹp."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-experience-04-v03",
+      "term": "登る",
+      "meaning_vi": "leo (núi)",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "のぼる",
+        "romaji": "noboru",
+        "notes": "Đi với trợ từ に."
+      },
+      "examples": [
+        {
+          "text": "山に 登った ことが ありますか。",
+          "translation_vi": "Bạn đã từng leo núi chưa?"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-experience-04-v04",
+      "term": "泳ぐ",
+      "meaning_vi": "bơi",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "およぐ",
+        "romaji": "oyogu",
+        "notes": "Thể て: およいで."
+      },
+      "examples": [
+        {
+          "text": "海で 泳ぎました。",
+          "translation_vi": "Tôi đã bơi ở biển."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-experience-04-v05",
+      "term": "乗る",
+      "meaning_vi": "lên (tàu, xe)",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "のる",
+        "romaji": "noru",
+        "notes": "Đi với trợ từ に."
+      },
+      "examples": [
+        {
+          "text": "新幹線に 乗った ことが あります。",
+          "translation_vi": "Tôi từng đi tàu Shinkansen."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-experience-04-v06",
+      "term": "怖い",
+      "meaning_vi": "đáng sợ, sợ",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "こわい",
+        "romaji": "kowai",
+        "notes": "Tính từ đuôi い."
+      },
+      "examples": [
+        {
+          "text": "最初は ちょっと 怖かったです。",
+          "translation_vi": "Lúc đầu hơi sợ một chút."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-experience-04-v07",
+      "term": "びっくり",
+      "meaning_vi": "giật mình, bất ngờ",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "びっくり",
+        "romaji": "bikkuri",
+        "notes": "Từ tượng thanh/tình thái phổ biến."
+      },
+      "examples": [
+        {
+          "text": "とても びっくりしました。",
+          "translation_vi": "Tôi đã rất bất ngờ."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-experience-04-v08",
+      "term": "慣れる",
+      "meaning_vi": "quen với",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "なれる",
+        "romaji": "nareru",
+        "notes": "Đi với trợ từ に."
+      },
+      "examples": [
+        {
+          "text": "日本の 生活に 慣れました。",
+          "translation_vi": "Tôi đã quen với cuộc sống ở Nhật."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-experience-04-v09",
+      "term": "素晴らしい",
+      "meaning_vi": "tuyệt vời",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "すばらしい",
+        "romaji": "subarashii",
+        "notes": "Trang trọng hơn すごい."
+      },
+      "examples": [
+        {
+          "text": "素晴らしい 景色でした。",
+          "translation_vi": "Phong cảnh thật tuyệt vời."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-experience-04-v10",
+      "term": "感想",
+      "meaning_vi": "cảm nhận, suy nghĩ",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "かんそう",
+        "romaji": "kansou",
+        "notes": "Hán-Việt: cảm tưởng."
+      },
+      "examples": [
+        {
+          "text": "感想を 聞かせて ください。",
+          "translation_vi": "Hãy cho tôi nghe cảm nhận của bạn."
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 10
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "ja-n4-experience-04-q1",
+            "kind": "listen_choose",
+            "prompt": "Nghe và chọn nghĩa đúng của '経験'",
+            "options": [
+              {
+                "id": "a",
+                "label": "kinh nghiệm, trải nghiệm"
+              },
+              {
+                "id": "b",
+                "label": "kỷ niệm"
+              },
+              {
+                "id": "c",
+                "label": "leo (núi)"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'経験' (けいけん) nghĩa là 'kinh nghiệm, trải nghiệm'.",
+            "vocabulary_ids": [
+              "ja-n4-experience-04-v01"
+            ]
+          },
+          {
+            "question_id": "ja-n4-experience-04-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ tiếng Nhật với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "思い出"
+              },
+              {
+                "id": "p2",
+                "label": "登る"
+              },
+              {
+                "id": "p3",
+                "label": "泳ぐ"
+              }
+            ],
+            "correct_answer": {
+              "思い出": "kỷ niệm",
+              "登る": "leo (núi)",
+              "泳ぐ": "bơi"
+            },
+            "explanation_vi": "Ôn kỹ cách đọc kana và nghĩa ngữ cảnh của nhóm từ trọng tâm.",
+            "vocabulary_ids": [
+              "ja-n4-experience-04-v02",
+              "ja-n4-experience-04-v03",
+              "ja-n4-experience-04-v04"
+            ]
+          },
+          {
+            "question_id": "ja-n4-experience-04-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ tiếng Nhật có nghĩa 'kinh nghiệm, trải nghiệm': ___",
+            "correct_answer": "経験",
+            "explanation_vi": "Đáp án đúng: '経験' (けいけん).",
+            "vocabulary_ids": [
+              "ja-n4-experience-04-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Lưu ý",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Kinh nghiệm 〜たことが ある",
+            "pattern": "富士山に 登った ことが あります (Tôi từng leo núi Phú Sĩ).",
+            "note_vi": "Chỉ dùng động từ thể た (quá khứ) đứng trước ことがある."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại thực tế: Experiences & Memories",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "日本へ 行った ことが ありますか。",
+            "pronunciation": "nihon e itta koto ga arimasu ka.",
+            "translation_vi": "Bạn đã từng đi Nhật chưa?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "はい、去年 京都へ 行きました。本当に 素晴らしい 思い出です。",
+            "pronunciation": "hai, kyonen kyouto e ikimashita. hontou ni subarashii omoide desu.",
+            "translation_vi": "Rồi, năm ngoái tôi đi Kyoto. Thật sự là kỷ niệm tuyệt vời."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "もう 日本の 食べ物に 慣れましたか。",
+            "pronunciation": "mou nihon no tabemono ni naremashita ka.",
+            "translation_vi": "Bạn đã quen với đồ ăn Nhật chưa?"
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "はい、最初は 少し びっくりしましたが、今は 大好きです。",
+            "pronunciation": "hai, saisho wa sukoshi bikkuri shimashita ga, ima wa daisuki desu.",
+            "translation_vi": "Rồi, lúc đầu hơi bất ngờ chút nhưng giờ tôi rất thích."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Polyglot Voice Studio Japanese expansion pack (JLPT reference — not official exam list)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

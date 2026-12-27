@@ -1,0 +1,386 @@
+{
+  "lesson_id": "ja-n5-hobbies-05",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "N5",
+  "is_internal_level": false,
+  "topic": "Hobbies & Weekend",
+  "title": "Sở thích và hoạt động cuối tuần (趣味と週末)",
+  "estimated_minutes": 20,
+  "can_do": [
+    "Giới thiệu sở thích cá nhân bằng mẫu わたしの しゅみは 〜ことです.",
+    "Rủ bạn cùng tham gia hoạt động cuối tuần bằng 〜ませんか / 〜ましょう."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-n5-hobbies-05-v01",
+      "term": "趣味",
+      "meaning_vi": "sở thích",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "しゅみ",
+        "romaji": "shumi",
+        "notes": "Hán-Việt: thú vị."
+      },
+      "examples": [
+        {
+          "text": "わたしの 趣味は どくしょです。",
+          "translation_vi": "Sở thích của tôi là đọc sách."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-hobbies-05-v02",
+      "term": "音楽",
+      "meaning_vi": "âm nhạc",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "おんがく",
+        "romaji": "ongaku",
+        "notes": "Cụm: 音楽を ききます."
+      },
+      "examples": [
+        {
+          "text": "音楽を きくのが すきです。",
+          "translation_vi": "Tôi thích nghe nhạc."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-hobbies-05-v03",
+      "term": "映画",
+      "meaning_vi": "phim điện ảnh",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "えいが",
+        "romaji": "eiga",
+        "notes": "Trường âm えい (ē)."
+      },
+      "examples": [
+        {
+          "text": "しゅうまつ 映画を みます。",
+          "translation_vi": "Cuối tuần tôi xem phim."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-hobbies-05-v04",
+      "term": "料理",
+      "meaning_vi": "nấu ăn / món ăn",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "りょうり",
+        "romaji": "ryouri",
+        "notes": "Trường âm りょう (ryō)."
+      },
+      "examples": [
+        {
+          "text": "にほんの 料理を つくります。",
+          "translation_vi": "Tôi nấu món Nhật."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-hobbies-05-v05",
+      "term": "散歩",
+      "meaning_vi": "đi dạo",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "さんぽ",
+        "romaji": "sanpo",
+        "notes": "Đi với trợ từ を khi nói đi dạo trong không gian."
+      },
+      "examples": [
+        {
+          "text": "こうえんを 散歩します。",
+          "translation_vi": "Tôi đi dạo trong công viên."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-hobbies-05-v06",
+      "term": "スポーツ",
+      "meaning_vi": "thể thao",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "スポーツ",
+        "romaji": "supootsu",
+        "notes": "Trường âm ポー."
+      },
+      "examples": [
+        {
+          "text": "どんな スポーツを しますか。",
+          "translation_vi": "Bạn chơi môn thể thao nào?"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-hobbies-05-v07",
+      "term": "週末",
+      "meaning_vi": "cuối tuần",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "しゅうまつ",
+        "romaji": "shuumatsu",
+        "notes": "Trường âm しゅう."
+      },
+      "examples": [
+        {
+          "text": "週末に ともだちと あいます。",
+          "translation_vi": "Cuối tuần tôi gặp bạn."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-hobbies-05-v08",
+      "term": "一緒に",
+      "meaning_vi": "cùng nhau",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "いっしょに",
+        "romaji": "issho ni",
+        "notes": "Chú ý âm ngắt っ (i-ssho)."
+      },
+      "examples": [
+        {
+          "text": "一緒に いきませんか。",
+          "translation_vi": "Đi cùng nhau nhé?"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-hobbies-05-v09",
+      "term": "楽しい",
+      "meaning_vi": "vui vẻ, thú vị",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "たのしい",
+        "romaji": "tanoshii",
+        "notes": "Tính từ đuôi い."
+      },
+      "examples": [
+        {
+          "text": "とても 楽しい いちにちでした。",
+          "translation_vi": "Đó là một ngày rất vui."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-hobbies-05-v10",
+      "term": "写真",
+      "meaning_vi": "bức ảnh",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "しゃしん",
+        "romaji": "shashin",
+        "notes": "Cụm: 写真を とります."
+      },
+      "examples": [
+        {
+          "text": "りょこうで 写真を とります。",
+          "translation_vi": "Tôi chụp ảnh khi đi du lịch."
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 10
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "ja-n5-hobbies-05-q1",
+            "kind": "listen_choose",
+            "prompt": "Nghe và chọn nghĩa đúng của '趣味'",
+            "options": [
+              {
+                "id": "a",
+                "label": "sở thích"
+              },
+              {
+                "id": "b",
+                "label": "âm nhạc"
+              },
+              {
+                "id": "c",
+                "label": "phim điện ảnh"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'趣味' (しゅみ) nghĩa là 'sở thích'.",
+            "vocabulary_ids": [
+              "ja-n5-hobbies-05-v01"
+            ]
+          },
+          {
+            "question_id": "ja-n5-hobbies-05-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ tiếng Nhật với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "音楽"
+              },
+              {
+                "id": "p2",
+                "label": "映画"
+              },
+              {
+                "id": "p3",
+                "label": "料理"
+              }
+            ],
+            "correct_answer": {
+              "音楽": "âm nhạc",
+              "映画": "phim điện ảnh",
+              "料理": "nấu ăn / món ăn"
+            },
+            "explanation_vi": "Ôn kỹ cách đọc kana và nghĩa ngữ cảnh của nhóm từ trọng tâm.",
+            "vocabulary_ids": [
+              "ja-n5-hobbies-05-v02",
+              "ja-n5-hobbies-05-v03",
+              "ja-n5-hobbies-05-v04"
+            ]
+          },
+          {
+            "question_id": "ja-n5-hobbies-05-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ tiếng Nhật có nghĩa 'sở thích': ___",
+            "correct_answer": "趣味",
+            "explanation_vi": "Đáp án đúng: '趣味' (しゅみ).",
+            "vocabulary_ids": [
+              "ja-n5-hobbies-05-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Lưu ý",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Danh từ hóa hành động với こと",
+            "pattern": "しゅみは えいがを みる ことです (Sở thích là xem phim).",
+            "note_vi": "Đặt こと sau động từ thể từ điển để biến cụm động từ thành danh từ."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại thực tế: Hobbies & Weekend",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "週末は いつも なにを しますか。",
+            "pronunciation": "shuumatsu wa itsumo nani o shimasu ka.",
+            "translation_vi": "Cuối tuần bạn thường làm gì?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "音楽を きいたり、こうえんを 散歩したり します。",
+            "pronunciation": "ongaku o kiitari, kouen o sanpo shitari shimasu.",
+            "translation_vi": "Tôi nghe nhạc và đi dạo công viên."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "わたしは 映画を みるのが すきです。一緒に みませんか。",
+            "pronunciation": "watashi wa eiga o miru no ga suki desu. issho ni mimasen ka.",
+            "translation_vi": "Tôi thích xem phim. Cùng đi xem nhé?"
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "いいですね！行きましょう。",
+            "pronunciation": "ii desu ne! ikimashou.",
+            "translation_vi": "Hay quá! Cùng đi nào."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Polyglot Voice Studio Japanese expansion pack (JLPT reference — not official exam list)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "lesson_id": "ja-n5-weather-04",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "N5",
+  "is_internal_level": false,
+  "topic": "Weather & Seasons",
+  "title": "Thời tiết và bốn mùa (天気と季節)",
+  "estimated_minutes": 20,
+  "can_do": [
+    "Hỏi và mô tả thời tiết hôm nay/hôm qua bằng thì quá khứ của tính từ.",
+    "Nói về mùa yêu thích và lý do đơn giản."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-n5-weather-04-v01",
+      "term": "天気",
+      "meaning_vi": "thời tiết",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "てんき",
+        "romaji": "tenki",
+        "notes": "Hán-Việt: thiên khí."
+      },
+      "examples": [
+        {
+          "text": "きょうは いい 天気ですね。",
+          "translation_vi": "Hôm nay thời tiết đẹp nhỉ."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-weather-04-v02",
+      "term": "暑い",
+      "meaning_vi": "nóng (thời tiết)",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "あつい",
+        "romaji": "atsui",
+        "notes": "Phân biệt Kanji 暑い (thời tiết) với 熱い (đồ vật nóng)."
+      },
+      "examples": [
+        {
+          "text": "なつは とても 暑いです。",
+          "translation_vi": "Mùa hè rất nóng."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-weather-04-v03",
+      "term": "寒い",
+      "meaning_vi": "lạnh (thời tiết)",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "さむい",
+        "romaji": "samui",
+        "notes": "Phân biệt với つめたい (lạnh đồ uống/chạm vào)."
+      },
+      "examples": [
+        {
+          "text": "きょうは きのうより 寒いです。",
+          "translation_vi": "Hôm nay lạnh hơn hôm qua."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-weather-04-v04",
+      "term": "暖かい",
+      "meaning_vi": "ấm áp",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "あたたかい",
+        "romaji": "atatakai",
+        "notes": "Cũng dùng để chỉ thời tiết dễ chịu."
+      },
+      "examples": [
+        {
+          "text": "はるは 暖かくて いいです。",
+          "translation_vi": "Mùa xuân ấm áp dễ chịu."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-weather-04-v05",
+      "term": "涼しい",
+      "meaning_vi": "mát mẻ",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "すずしい",
+        "romaji": "suzushii",
+        "notes": "Trường âm しい."
+      },
+      "examples": [
+        {
+          "text": "あきは 涼しいですね。",
+          "translation_vi": "Mùa thu mát mẻ nhỉ."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-weather-04-v06",
+      "term": "雨",
+      "meaning_vi": "mưa",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "あめ",
+        "romaji": "ame",
+        "notes": "Cụm: 雨が ふります (trời mưa)."
+      },
+      "examples": [
+        {
+          "text": "あしたは 雨でしょう。",
+          "translation_vi": "Ngày mai chắc sẽ mưa."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-weather-04-v07",
+      "term": "雪",
+      "meaning_vi": "tuyết",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ゆき",
+        "romaji": "yuki",
+        "notes": "Không nhầm với いき (hơi thở/đi)."
+      },
+      "examples": [
+        {
+          "text": "ふゆに 雪が ふります。",
+          "translation_vi": "Mùa đông có tuyết rơi."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-weather-04-v08",
+      "term": "春",
+      "meaning_vi": "mùa xuân",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "はる",
+        "romaji": "haru",
+        "notes": "1 trong 4 mùa: 春・夏・秋・冬."
+      },
+      "examples": [
+        {
+          "text": "春の さくらが きれいです。",
+          "translation_vi": "Hoa anh đào mùa xuân thật đẹp."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-weather-04-v09",
+      "term": "夏",
+      "meaning_vi": "mùa hè",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "なつ",
+        "romaji": "natsu",
+        "notes": "2 mora ngắn."
+      },
+      "examples": [
+        {
+          "text": "夏に うみへ いきます。",
+          "translation_vi": "Mùa hè tôi đi biển."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-weather-04-v10",
+      "term": "季節",
+      "meaning_vi": "mùa (trong năm)",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "きせつ",
+        "romaji": "kisetsu",
+        "notes": "Hán-Việt: quý tiết."
+      },
+      "examples": [
+        {
+          "text": "どの 季節が すきですか。",
+          "translation_vi": "Bạn thích mùa nào?"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 10
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "ja-n5-weather-04-q1",
+            "kind": "listen_choose",
+            "prompt": "Nghe và chọn nghĩa đúng của '天気'",
+            "options": [
+              {
+                "id": "a",
+                "label": "thời tiết"
+              },
+              {
+                "id": "b",
+                "label": "nóng (thời tiết)"
+              },
+              {
+                "id": "c",
+                "label": "lạnh (thời tiết)"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'天気' (てんき) nghĩa là 'thời tiết'.",
+            "vocabulary_ids": [
+              "ja-n5-weather-04-v01"
+            ]
+          },
+          {
+            "question_id": "ja-n5-weather-04-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ tiếng Nhật với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "暑い"
+              },
+              {
+                "id": "p2",
+                "label": "寒い"
+              },
+              {
+                "id": "p3",
+                "label": "暖かい"
+              }
+            ],
+            "correct_answer": {
+              "暑い": "nóng (thời tiết)",
+              "寒い": "lạnh (thời tiết)",
+              "暖かい": "ấm áp"
+            },
+            "explanation_vi": "Ôn kỹ cách đọc kana và nghĩa ngữ cảnh của nhóm từ trọng tâm.",
+            "vocabulary_ids": [
+              "ja-n5-weather-04-v02",
+              "ja-n5-weather-04-v03",
+              "ja-n5-weather-04-v04"
+            ]
+          },
+          {
+            "question_id": "ja-n5-weather-04-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ tiếng Nhật có nghĩa 'thời tiết': ___",
+            "correct_answer": "天気",
+            "explanation_vi": "Đáp án đúng: '天気' (てんき).",
+            "vocabulary_ids": [
+              "ja-n5-weather-04-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Lưu ý",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Thì quá khứ tính từ đuôi い",
+            "pattern": "あつい (nóng) → あつかった (đã nóng) / さむくない → さむくなかった",
+            "note_vi": "Chỉ bỏ い cuối rồi thêm かった; không nói 'あついでした'."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại thực tế: Weather & Seasons",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "きょうは とても いい 天気ですね。",
+            "pronunciation": "kyou wa totemo ii tenki desu ne.",
+            "translation_vi": "Hôm nay thời tiết đẹp quá nhỉ."
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "はい、暖かくて 気持ちがいいです。",
+            "pronunciation": "hai, atatakakute kimochi ga ii desu.",
+            "translation_vi": "Vâng, ấm áp và dễ chịu thật."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "どの 季節が いちばん すきですか。",
+            "pronunciation": "dono kisetsu ga ichiban suki desu ka.",
+            "translation_vi": "Bạn thích mùa nào nhất?"
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "わたしは 涼しい あきが すきです。",
+            "pronunciation": "watashi wa suzushii aki ga suki desu.",
+            "translation_vi": "Tôi thích mùa thu mát mẻ."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Polyglot Voice Studio Japanese expansion pack (JLPT reference — not official exam list)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

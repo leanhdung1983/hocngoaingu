@@ -1,0 +1,386 @@
+{
+  "lesson_id": "ja-n4-giving-02",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "N4",
+  "is_internal_level": false,
+  "topic": "Giving, Receiving & Helping",
+  "title": "Cho – nhận và nhờ giúp đỡ (あげる・くれる・もらう)",
+  "estimated_minutes": 22,
+  "can_do": [
+    "Dùng đúng 3 động từ cho–nhận あげる / くれる / もらう theo góc nhìn người nói.",
+    "Nhờ bạn bè hoặc đồng nghiệp giúp đỡ lịch sự bằng 〜ていただけませんか."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-n4-giving-02-v01",
+      "term": "あげる",
+      "meaning_vi": "tặng, cho (người khác)",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "あげる",
+        "romaji": "ageru",
+        "notes": "Không dùng cho người ngoài tặng mình."
+      },
+      "examples": [
+        {
+          "text": "誕生日に 花を あげました。",
+          "translation_vi": "Tôi đã tặng hoa vào ngày sinh nhật."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-giving-02-v02",
+      "term": "くれる",
+      "meaning_vi": "tặng, cho (tôi)",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "くれる",
+        "romaji": "kureru",
+        "notes": "Chủ ngữ là người cho; tân ngữ gián tiếp là mình."
+      },
+      "examples": [
+        {
+          "text": "兄が 本を くれました。",
+          "translation_vi": "Anh trai đã cho tôi quyển sách."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-giving-02-v03",
+      "term": "もらう",
+      "meaning_vi": "nhận được",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "もらう",
+        "romaji": "morau",
+        "notes": "Đi với trợ từ に/から trước người cho."
+      },
+      "examples": [
+        {
+          "text": "先生に 教えて もらいました。",
+          "translation_vi": "Tôi được thầy/cô dạy giúp."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-giving-02-v04",
+      "term": "手伝う",
+      "meaning_vi": "giúp đỡ",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "てつだう",
+        "romaji": "tetsudau",
+        "notes": "Cụm hay gặp: 〜て手伝う."
+      },
+      "examples": [
+        {
+          "text": "引っ越しを 手伝って くれました。",
+          "translation_vi": "Bạn ấy đã giúp tôi chuyển nhà."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-giving-02-v05",
+      "term": "貸す",
+      "meaning_vi": "cho mượn",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "かす",
+        "romaji": "kasu",
+        "notes": "Trái nghĩa với 借りる (mượn)."
+      },
+      "examples": [
+        {
+          "text": "ペンを 貸して ください。",
+          "translation_vi": "Làm ơn cho tôi mượn bút."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-giving-02-v06",
+      "term": "借りる",
+      "meaning_vi": "mượn",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "かりる",
+        "romaji": "kariru",
+        "notes": "Động từ nhóm 2 đặc biệt."
+      },
+      "examples": [
+        {
+          "text": "図書館で 本を 借りました。",
+          "translation_vi": "Tôi đã mượn sách ở thư viện."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-giving-02-v07",
+      "term": "教える",
+      "meaning_vi": "dạy, chỉ cho",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "おしえる",
+        "romaji": "oshieru",
+        "notes": "Nghĩa rộng: dạy học, chỉ đường, báo tin."
+      },
+      "examples": [
+        {
+          "text": "道を 教えて ください。",
+          "translation_vi": "Xin hãy chỉ đường cho tôi."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-giving-02-v08",
+      "term": "プレゼント",
+      "meaning_vi": "món quà",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "プレゼント",
+        "romaji": "purezento",
+        "notes": "Từ vay mượn tiếng Anh present."
+      },
+      "examples": [
+        {
+          "text": "素敵な プレゼントを もらいました。",
+          "translation_vi": "Tôi nhận được món quà tuyệt vời."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-giving-02-v09",
+      "term": "誕生日",
+      "meaning_vi": "ngày sinh nhật",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "たんじょうび",
+        "romaji": "tanjoubi",
+        "notes": "Hán-Việt: đản sinh nhật."
+      },
+      "examples": [
+        {
+          "text": "誕生日は いつですか。",
+          "translation_vi": "Sinh nhật bạn là khi nào?"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-giving-02-v10",
+      "term": "親切",
+      "meaning_vi": "tốt bụng, nhiệt tình",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "しんせつ",
+        "romaji": "shinsetsu",
+        "notes": "Tính từ đuôi な."
+      },
+      "examples": [
+        {
+          "text": "とても 親切な 人ですね。",
+          "translation_vi": "Thật là một người tốt bụng."
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 10
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "ja-n4-giving-02-q1",
+            "kind": "listen_choose",
+            "prompt": "Nghe và chọn nghĩa đúng của 'あげる'",
+            "options": [
+              {
+                "id": "a",
+                "label": "tặng, cho (người khác)"
+              },
+              {
+                "id": "b",
+                "label": "tặng, cho (tôi)"
+              },
+              {
+                "id": "c",
+                "label": "nhận được"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'あげる' (あげる) nghĩa là 'tặng, cho (người khác)'.",
+            "vocabulary_ids": [
+              "ja-n4-giving-02-v01"
+            ]
+          },
+          {
+            "question_id": "ja-n4-giving-02-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ tiếng Nhật với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "くれる"
+              },
+              {
+                "id": "p2",
+                "label": "もらう"
+              },
+              {
+                "id": "p3",
+                "label": "手伝う"
+              }
+            ],
+            "correct_answer": {
+              "くれる": "tặng, cho (tôi)",
+              "もらう": "nhận được",
+              "手伝う": "giúp đỡ"
+            },
+            "explanation_vi": "Ôn kỹ cách đọc kana và nghĩa ngữ cảnh của nhóm từ trọng tâm.",
+            "vocabulary_ids": [
+              "ja-n4-giving-02-v02",
+              "ja-n4-giving-02-v03",
+              "ja-n4-giving-02-v04"
+            ]
+          },
+          {
+            "question_id": "ja-n4-giving-02-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ tiếng Nhật có nghĩa 'tặng, cho (người khác)': ___",
+            "correct_answer": "あげる",
+            "explanation_vi": "Đáp án đúng: 'あげる' (あげる).",
+            "vocabulary_ids": [
+              "ja-n4-giving-02-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Lưu ý",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Phân biệt あげる / くれる / もらう",
+            "pattern": "わたしは 友達に 辞書を もらいました。/ 友達が わたしに 辞書を くれました。",
+            "note_vi": "くれる luôn hướng về phía người nói (わたし); あげる hướng ra ngoài."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại thực tế: Giving, Receiving & Helping",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "この 辞書、いいですね。買ったんですか。",
+            "pronunciation": "kono jisho, ii desu ne. katta n desu ka.",
+            "translation_vi": "Cuốn từ điển này hay nhỉ. Bạn mua à?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "いいえ、誕生日に 姉が くれました。",
+            "pronunciation": "iie, tanjoubi ni ane ga kuremashita.",
+            "translation_vi": "Không, chị gái đã tặng tôi dịp sinh nhật đấy."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "そうですか。少し 借りても いいですか。",
+            "pronunciation": "sou desu ka. sukoshi karite mo ii desu ka.",
+            "translation_vi": "Vậy à. Tôi mượn một chút được không?"
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "はい、どうぞ。いつでも 貸しますよ。",
+            "pronunciation": "hai, douzo. itsudemo kashimasu yo.",
+            "translation_vi": "Được chứ. Lúc nào tôi cũng cho mượn."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Polyglot Voice Studio Japanese expansion pack (JLPT reference — not official exam list)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "lesson_id": "ja-n1-literature-04",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "N1",
+  "is_internal_level": false,
+  "topic": "Aesthetics & Nuanced Expression",
+  "title": "Mỹ học, diễn giải và sắc thái biểu cảm (美学と表現)",
+  "estimated_minutes": 35,
+  "can_do": [
+    "Cảm nhận và diễn tả các khái niệm mỹ học, ẩn dụ tinh tế trong tiếng Nhật.",
+    "Phân biệt sắc thái tinh vi giữa diễn đạt trực diện và hàm súc."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-n1-literature-04-v01",
+      "term": "余韻",
+      "meaning_vi": "dư âm, dư vị lắng đọng",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "よいん",
+        "romaji": "yoin",
+        "notes": "Từ mỹ học rất đặc trưng của Nhật."
+      },
+      "examples": [
+        {
+          "text": "美しい 旋律が 余韻を 残す。",
+          "translation_vi": "Giai điệu đẹp để lại dư âm sâu lắng."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n1-literature-04-v02",
+      "term": "繊細",
+      "meaning_vi": "tinh tế, nhạy cảm",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "せんさい",
+        "romaji": "sensai",
+        "notes": "Hán-Việt: tiêm tế."
+      },
+      "examples": [
+        {
+          "text": "繊細な 筆致で 描かれている。",
+          "translation_vi": "Được khắc họa bằng nét bút tinh tế."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n1-literature-04-v03",
+      "term": "象徴",
+      "meaning_vi": "biểu tượng",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "しょうちょう",
+        "romaji": "shouchou",
+        "notes": "Hán-Việt: tượng trưng."
+      },
+      "examples": [
+        {
+          "text": "桜は 春の 象徴と される。",
+          "translation_vi": "Hoa anh đào được xem là biểu tượng mùa xuân."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n1-literature-04-v04",
+      "term": "情緒",
+      "meaning_vi": "cảm xúc, tình tứ, không khí",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "じょうちょ",
+        "romaji": "joucho",
+        "notes": "Cũng đọc là じょうしょ."
+      },
+      "examples": [
+        {
+          "text": "古い 町並みには 情緒が ある。",
+          "translation_vi": "Khu phố cổ mang vẻ tình tứ riêng."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n1-literature-04-v05",
+      "term": "調和",
+      "meaning_vi": "hài hòa",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ちょうわ",
+        "romaji": "chouwa",
+        "notes": "Hán-Việt: điều hòa."
+      },
+      "examples": [
+        {
+          "text": "伝統と 現代が 調和している。",
+          "translation_vi": "Truyền thống và hiện đại hòa quyện."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n1-literature-04-v06",
+      "term": "簡潔",
+      "meaning_vi": "cô đọng, súc tích",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "かんけつ",
+        "romaji": "kanketsu",
+        "notes": "Hán-Việt: giản khiết."
+      },
+      "examples": [
+        {
+          "text": "簡潔でありながら 深い 表現。",
+          "translation_vi": "Diễn đạt ngắn gọn nhưng sâu sắc."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n1-literature-04-v07",
+      "term": "奥深い",
+      "meaning_vi": "sâu sắc, thâm trầm",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "おくぶかい",
+        "romaji": "okubukai",
+        "notes": "Cảm nhận chiều sâu văn hóa."
+      },
+      "examples": [
+        {
+          "text": "日本語は 奥深い 言語です。",
+          "translation_vi": "Tiếng Nhật là ngôn ngữ sâu sắc."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n1-literature-04-v08",
+      "term": "捉える",
+      "meaning_vi": "nắm bắt (ý nghĩa, khoảnh khắc)",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "とらえる",
+        "romaji": "toraeru",
+        "notes": "Dùng rộng trong nghệ thuật/văn chương."
+      },
+      "examples": [
+        {
+          "text": "一瞬の 表情を 捉える。",
+          "translation_vi": "Nắm bắt khoảnh khắc biểu cảm."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n1-literature-04-v09",
+      "term": "趣",
+      "meaning_vi": "nét duyên, phong vị riêng",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "おもむき",
+        "romaji": "omomuki",
+        "notes": "Từ giàu sắc thái văn chương."
+      },
+      "examples": [
+        {
+          "text": "季節ごとに 趣が 異なる。",
+          "translation_vi": "Mỗi mùa mang một phong vị riêng."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n1-literature-04-v10",
+      "term": "表現力",
+      "meaning_vi": "năng lực biểu đạt",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ひょうげんりょく",
+        "romaji": "hyougenryoku",
+        "notes": "Hán-Việt: biểu hiện lực."
+      },
+      "examples": [
+        {
+          "text": "豊かな 表現力を 身につける。",
+          "translation_vi": "Rèn luyện khả năng biểu đạt phong phú."
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 10
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "ja-n1-literature-04-q1",
+            "kind": "listen_choose",
+            "prompt": "Nghe và chọn nghĩa đúng của '余韻'",
+            "options": [
+              {
+                "id": "a",
+                "label": "dư âm, dư vị lắng đọng"
+              },
+              {
+                "id": "b",
+                "label": "tinh tế, nhạy cảm"
+              },
+              {
+                "id": "c",
+                "label": "biểu tượng"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'余韻' (よいん) nghĩa là 'dư âm, dư vị lắng đọng'.",
+            "vocabulary_ids": [
+              "ja-n1-literature-04-v01"
+            ]
+          },
+          {
+            "question_id": "ja-n1-literature-04-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ tiếng Nhật với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "繊細"
+              },
+              {
+                "id": "p2",
+                "label": "象徴"
+              },
+              {
+                "id": "p3",
+                "label": "情緒"
+              }
+            ],
+            "correct_answer": {
+              "繊細": "tinh tế, nhạy cảm",
+              "象徴": "biểu tượng",
+              "情緒": "cảm xúc, tình tứ, không khí"
+            },
+            "explanation_vi": "Ôn kỹ cách đọc kana và nghĩa ngữ cảnh của nhóm từ trọng tâm.",
+            "vocabulary_ids": [
+              "ja-n1-literature-04-v02",
+              "ja-n1-literature-04-v03",
+              "ja-n1-literature-04-v04"
+            ]
+          },
+          {
+            "question_id": "ja-n1-literature-04-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ tiếng Nhật có nghĩa 'dư âm, dư vị lắng đọng': ___",
+            "correct_answer": "余韻",
+            "explanation_vi": "Đáp án đúng: '余韻' (よいん).",
+            "vocabulary_ids": [
+              "ja-n1-literature-04-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Lưu ý",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Cảm nhận tinh tế 〜ならではの (chỉ riêng ... mới có)",
+            "pattern": "日本ならではの 美意識を 感じる。",
+            "note_vi": "Diễn tả nét độc đáo đặc trưng không nơi nào/ai khác có được."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại thực tế: Aesthetics & Nuanced Expression",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "この 作品は 簡潔でありながら、深い 余韻が 残りますね。",
+            "pronunciation": "kono sakuhin wa kanketsu de ari nagara, fukai yoin ga nokorimasu ne.",
+            "translation_vi": "Tác phẩm này tuy súc tích nhưng để lại dư âm thật sâu lắng nhỉ."
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "ええ、季節の 情緒を 繊細に 捉えていると 思います。",
+            "pronunciation": "ee, kisetsu no joucho o sensai ni toraete iru to omoimasu.",
+            "translation_vi": "Vâng, tôi thấy nó nắm bắt không khí bốn mùa thật tinh tế."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "伝統と 現代の 調和が、日本ならではの 趣を 生んでいます。",
+            "pronunciation": "dentou to gendai no chouwa ga, nihon naradewa no omomuki o unde imasu.",
+            "translation_vi": "Sự hài hòa truyền thống và hiện đại tạo nên phong vị rất riêng của Nhật."
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "言葉の 奥深さを 改めて 実感しますね。",
+            "pronunciation": "kotoba no okubukasa o aratamete jikkan shimasu ne.",
+            "translation_vi": "Càng cảm nhận rõ chiều sâu của ngôn từ nhỉ."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Polyglot Voice Studio Japanese expansion pack (JLPT reference — not official exam list)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "lesson_id": "ja-n4-rules-03",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "N4",
+  "is_internal_level": false,
+  "topic": "Rules & Permissions",
+  "title": "Quy định, xin phép và cấm đoán (許可とルール)",
+  "estimated_minutes": 22,
+  "can_do": [
+    "Hỏi xin phép bằng 〜てもいいですか và từ chối lịch sự bằng 〜てはいけません.",
+    "Hiểu các biển báo, nội quy phổ biến ở trường học, thư viện, bảo tàng."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-n4-rules-03-v01",
+      "term": "許可",
+      "meaning_vi": "sự cho phép",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "きょか",
+        "romaji": "kyoka",
+        "notes": "Hán-Việt: hứa khả."
+      },
+      "examples": [
+        {
+          "text": "撮影の 許可を もらいます。",
+          "translation_vi": "Xin phép chụp ảnh."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-rules-03-v02",
+      "term": "禁止",
+      "meaning_vi": "cấm",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "きんし",
+        "romaji": "kinshi",
+        "notes": "Hán-Việt: cấm chỉ."
+      },
+      "examples": [
+        {
+          "text": "ここは 駐車禁止です。",
+          "translation_vi": "Ở đây cấm đỗ xe."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-rules-03-v03",
+      "term": "撮影",
+      "meaning_vi": "chụp ảnh, quay phim",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "さつえい",
+        "romaji": "satsuei",
+        "notes": "Âm 撮影 thường thấy trên biển báo Nhật."
+      },
+      "examples": [
+        {
+          "text": "館内は 撮影禁止です。",
+          "translation_vi": "Trong tòa nhà cấm chụp ảnh."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-rules-03-v04",
+      "term": "静か",
+      "meaning_vi": "yên tĩnh",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "しずか",
+        "romaji": "shizuka",
+        "notes": "Tính từ đuôi な."
+      },
+      "examples": [
+        {
+          "text": "図書館では 静かに して ください。",
+          "translation_vi": "Ở thư viện xin giữ yên tĩnh."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-rules-03-v05",
+      "term": "守る",
+      "meaning_vi": "tuân thủ, giữ gìn",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "まもる",
+        "romaji": "mamoru",
+        "notes": "Cũng có nghĩa là bảo vệ."
+      },
+      "examples": [
+        {
+          "text": "ルールを 守らなければ なりません。",
+          "translation_vi": "Phải tuân thủ quy định."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-rules-03-v06",
+      "term": "吸う",
+      "meaning_vi": "hút (thuốc), hít",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "すう",
+        "romaji": "suu",
+        "notes": "Thể て: すって."
+      },
+      "examples": [
+        {
+          "text": "ここで たばこを 吸っては いけません。",
+          "translation_vi": "Không được hút thuốc ở đây."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-rules-03-v07",
+      "term": "駐車",
+      "meaning_vi": "đỗ xe",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ちゅうしゃ",
+        "romaji": "chuusha",
+        "notes": "Cụm: 駐車場 (bãi đỗ xe)."
+      },
+      "examples": [
+        {
+          "text": "駅の 前に 駐車できません。",
+          "translation_vi": "Không thể đỗ xe trước nhà ga."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-rules-03-v08",
+      "term": "入る",
+      "meaning_vi": "vào",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "はいる",
+        "romaji": "hairu",
+        "notes": "Động từ nhóm 1 đặc biệt."
+      },
+      "examples": [
+        {
+          "text": "靴を 脱いで 入って ください。",
+          "translation_vi": "Vui lòng cởi giày rồi bước vào."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-rules-03-v09",
+      "term": "脱ぐ",
+      "meaning_vi": "cởi (giày, áo)",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ぬぐ",
+        "romaji": "nugu",
+        "notes": "Thể て: ぬいで."
+      },
+      "examples": [
+        {
+          "text": "玄関で 靴を 脱ぎます。",
+          "translation_vi": "Cởi giày ở lối vào nhà."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n4-rules-03-v10",
+      "term": "必要",
+      "meaning_vi": "cần thiết",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ひつよう",
+        "romaji": "hitsuyou",
+        "notes": "Tính từ đuôi な."
+      },
+      "examples": [
+        {
+          "text": "学生証が 必要です。",
+          "translation_vi": "Cần có thẻ sinh viên."
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 10
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "ja-n4-rules-03-q1",
+            "kind": "listen_choose",
+            "prompt": "Nghe và chọn nghĩa đúng của '許可'",
+            "options": [
+              {
+                "id": "a",
+                "label": "sự cho phép"
+              },
+              {
+                "id": "b",
+                "label": "cấm"
+              },
+              {
+                "id": "c",
+                "label": "chụp ảnh, quay phim"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'許可' (きょか) nghĩa là 'sự cho phép'.",
+            "vocabulary_ids": [
+              "ja-n4-rules-03-v01"
+            ]
+          },
+          {
+            "question_id": "ja-n4-rules-03-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ tiếng Nhật với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "禁止"
+              },
+              {
+                "id": "p2",
+                "label": "撮影"
+              },
+              {
+                "id": "p3",
+                "label": "静か"
+              }
+            ],
+            "correct_answer": {
+              "禁止": "cấm",
+              "撮影": "chụp ảnh, quay phim",
+              "静か": "yên tĩnh"
+            },
+            "explanation_vi": "Ôn kỹ cách đọc kana và nghĩa ngữ cảnh của nhóm từ trọng tâm.",
+            "vocabulary_ids": [
+              "ja-n4-rules-03-v02",
+              "ja-n4-rules-03-v03",
+              "ja-n4-rules-03-v04"
+            ]
+          },
+          {
+            "question_id": "ja-n4-rules-03-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ tiếng Nhật có nghĩa 'sự cho phép': ___",
+            "correct_answer": "許可",
+            "explanation_vi": "Đáp án đúng: '許可' (きょか).",
+            "vocabulary_ids": [
+              "ja-n4-rules-03-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Lưu ý",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Xin phép và cấm đoán",
+            "pattern": "〜ても いいですか (Có được ... không?) / 〜ては いけません (Không được ...)",
+            "note_vi": "Trong giao tiếp thân mật, 〜てはいけません hay rút gọn thành 〜ちゃだめ."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại thực tế: Rules & Permissions",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "すみません、ここで 写真を 撮っても いいですか。",
+            "pronunciation": "sumimasen, koko de shashin o totte mo ii desu ka.",
+            "translation_vi": "Xin lỗi, tôi chụp ảnh ở đây được không?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "申し訳ありません。ここは 撮影禁止なんです。",
+            "pronunciation": "moushiwake arimasen. koko wa satsuei kinshi nan desu.",
+            "translation_vi": "Rất xin lỗi. Ở đây cấm chụp ảnh ạ."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "分かりました。静かに 見て 回ります。",
+            "pronunciation": "wakarimashita. shizuka ni mite mawarimasu.",
+            "translation_vi": "Tôi hiểu rồi. Tôi sẽ xem yên tĩnh."
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "ありがとうございます。ルールを 守って くださって 助かります。",
+            "pronunciation": "arigatou gozaimasu. ruuru o mamotte kudasatte tasukarimasu.",
+            "translation_vi": "Cảm ơn quý khách đã tuân thủ nội quy ạ."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Polyglot Voice Studio Japanese expansion pack (JLPT reference — not official exam list)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "lesson_id": "ja-pre-n5-numbers-02",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "Pre-N5",
+  "is_internal_level": true,
+  "topic": "Numbers, Money & Age",
+  "title": "Số đếm, tiền tệ và tuổi tác (数字・お金・年齢)",
+  "estimated_minutes": 18,
+  "can_do": [
+    "Đếm số cơ bản từ 1 đến 100 và đọc số tiền yên đơn giản.",
+    "Hỏi và trả lời tuổi tác lịch sự (〜さい)."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-pre-n5-numbers-02-v01",
+      "term": "いち",
+      "meaning_vi": "số một (1)",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "いち",
+        "romaji": "ichi",
+        "notes": "2 mora ngắn: i-chi."
+      },
+      "examples": [
+        {
+          "text": "いちばん すきです。",
+          "translation_vi": "Tôi thích nhất."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-numbers-02-v02",
+      "term": "に",
+      "meaning_vi": "số hai (2)",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "に",
+        "romaji": "ni",
+        "notes": "Đọc ngắn, rõ."
+      },
+      "examples": [
+        {
+          "text": "りんごが ふたつと みかんが にこ。",
+          "translation_vi": "Có 2 quả táo và 2 quả quýt."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-numbers-02-v03",
+      "term": "さん",
+      "meaning_vi": "số ba (3)",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "さん",
+        "romaji": "san",
+        "notes": "Âm ん chiếm 1 mora."
+      },
+      "examples": [
+        {
+          "text": "さんじに あいましょう。",
+          "translation_vi": "Hãy gặp nhau lúc 3 giờ."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-numbers-02-v04",
+      "term": "よん",
+      "meaning_vi": "số bốn (4)",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "よん",
+        "romaji": "yon",
+        "notes": "Thường dùng よん thay vì し để tránh nhầm với từ chết."
+      },
+      "examples": [
+        {
+          "text": "よんかいに あります。",
+          "translation_vi": "Nó ở tầng 4."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-numbers-02-v05",
+      "term": "ご",
+      "meaning_vi": "số năm (5)",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ご",
+        "romaji": "go",
+        "notes": "1 mora ngắn."
+      },
+      "examples": [
+        {
+          "text": "ごひゃくえんです。",
+          "translation_vi": "500 yên ạ."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-numbers-02-v06",
+      "term": "ひゃく",
+      "meaning_vi": "một trăm (100)",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ひゃく",
+        "romaji": "hyaku",
+        "notes": "Âm ghép ひゃ đọc liền 1 nhịp."
+      },
+      "examples": [
+        {
+          "text": "ひゃくえんショップへ いきます。",
+          "translation_vi": "Tôi đi cửa hàng 100 yên."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-numbers-02-v07",
+      "term": "せん",
+      "meaning_vi": "một nghìn (1.000)",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "せん",
+        "romaji": "sen",
+        "notes": "Chú ý 3.000 là さんぜん (biến âm)."
+      },
+      "examples": [
+        {
+          "text": "この ペンは せんえんです。",
+          "translation_vi": "Cây bút này giá 1.000 yên."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-numbers-02-v08",
+      "term": "えん",
+      "meaning_vi": "yên (tiền Nhật)",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "えん",
+        "romaji": "en",
+        "notes": "Không đọc là 'yên' kiểu tiếng Việt."
+      },
+      "examples": [
+        {
+          "text": "にせんえんで おねがいします。",
+          "translation_vi": "2.000 yên ạ."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-numbers-02-v09",
+      "term": "さい",
+      "meaning_vi": "tuổi",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "さい",
+        "romaji": "sai",
+        "notes": "20 tuổi có cách đọc đặc biệt là はたち."
+      },
+      "examples": [
+        {
+          "text": "わたしは にじゅっさいです。",
+          "translation_vi": "Tôi 20 tuổi (hoặc はたち)."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-numbers-02-v10",
+      "term": "いくら",
+      "meaning_vi": "bao nhiêu tiền",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "いくら",
+        "romaji": "ikura",
+        "notes": "Dùng để hỏi giá tiền."
+      },
+      "examples": [
+        {
+          "text": "これは いくらですか。",
+          "translation_vi": "Cái này bao nhiêu tiền?"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 10
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "ja-pre-n5-numbers-02-q1",
+            "kind": "listen_choose",
+            "prompt": "Nghe và chọn nghĩa đúng của 'いち'",
+            "options": [
+              {
+                "id": "a",
+                "label": "số một (1)"
+              },
+              {
+                "id": "b",
+                "label": "số hai (2)"
+              },
+              {
+                "id": "c",
+                "label": "số ba (3)"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'いち' (いち) nghĩa là 'số một (1)'.",
+            "vocabulary_ids": [
+              "ja-pre-n5-numbers-02-v01"
+            ]
+          },
+          {
+            "question_id": "ja-pre-n5-numbers-02-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ tiếng Nhật với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "に"
+              },
+              {
+                "id": "p2",
+                "label": "さん"
+              },
+              {
+                "id": "p3",
+                "label": "よん"
+              }
+            ],
+            "correct_answer": {
+              "に": "số hai (2)",
+              "さん": "số ba (3)",
+              "よん": "số bốn (4)"
+            },
+            "explanation_vi": "Ôn kỹ cách đọc kana và nghĩa ngữ cảnh của nhóm từ trọng tâm.",
+            "vocabulary_ids": [
+              "ja-pre-n5-numbers-02-v02",
+              "ja-pre-n5-numbers-02-v03",
+              "ja-pre-n5-numbers-02-v04"
+            ]
+          },
+          {
+            "question_id": "ja-pre-n5-numbers-02-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ tiếng Nhật có nghĩa 'số một (1)': ___",
+            "correct_answer": "いち",
+            "explanation_vi": "Đáp án đúng: 'いち' (いち).",
+            "vocabulary_ids": [
+              "ja-pre-n5-numbers-02-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Lưu ý",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Cách nói tuổi và số tiền",
+            "pattern": "[Số] + さい (tuổi) / [Số] + えん (yên)",
+            "note_vi": "Lưu ý biến âm: いっさい (1 tuổi), はっさい (8 tuổi), じゅっさい (10 tuổi), はたち (20 tuổi)."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại thực tế: Numbers, Money & Age",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "すみません、これは いくらですか。",
+            "pronunciation": "sumimasen, kore wa ikura desu ka.",
+            "translation_vi": "Xin lỗi, cái này giá bao nhiêu ạ?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "せんえんです。",
+            "pronunciation": "sen-en desu.",
+            "translation_vi": "1.000 yên ạ."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "じゃあ、みっつ ください。",
+            "pronunciation": "jaa, mittsu kudasai.",
+            "translation_vi": "Vậy cho tôi 3 cái ạ."
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "さんぜんえんに なります。ありがとうございます。",
+            "pronunciation": "sanzen-en ni narimasu. arigatou gozaimasu.",
+            "translation_vi": "Tổng cộng 3.000 yên ạ. Cảm ơn quý khách."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Polyglot Voice Studio Japanese expansion pack (JLPT reference — not official exam list)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

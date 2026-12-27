@@ -1,0 +1,386 @@
+{
+  "lesson_id": "ja-pre-n5-classroom-03",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "Pre-N5",
+  "is_internal_level": true,
+  "topic": "Classroom Expressions",
+  "title": "Giao tiếp trong lớp học (教室のことば)",
+  "estimated_minutes": 16,
+  "can_do": [
+    "Hiểu các yêu cầu cơ bản của giáo viên: nghe, nói, đọc, viết, mở sách.",
+    "Hỏi lại lịch sự khi chưa nghe rõ hoặc chưa hiểu."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-pre-n5-classroom-03-v01",
+      "term": "せんせい",
+      "meaning_vi": "giáo viên, thầy/cô",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "せんせい",
+        "romaji": "sensei",
+        "notes": "Trường âm ở せい đọc là sē."
+      },
+      "examples": [
+        {
+          "text": "せんせい、しつもんが あります。",
+          "translation_vi": "Thưa thầy/cô, em có câu hỏi ạ."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-classroom-03-v02",
+      "term": "がくせい",
+      "meaning_vi": "học sinh, sinh viên",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "がくせい",
+        "romaji": "gakusei",
+        "notes": "Chú ý khử âm u ở く."
+      },
+      "examples": [
+        {
+          "text": "わたしは がくせいです。",
+          "translation_vi": "Tôi là học sinh."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-classroom-03-v03",
+      "term": "きょうしつ",
+      "meaning_vi": "phòng học",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "きょうしつ",
+        "romaji": "kyoushitsu",
+        "notes": "Trường âm きょう (kyō)."
+      },
+      "examples": [
+        {
+          "text": "きょうしつは にかいです。",
+          "translation_vi": "Phòng học ở tầng 2."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-classroom-03-v04",
+      "term": "きいて",
+      "meaning_vi": "hãy nghe",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "きいて",
+        "romaji": "kiite",
+        "notes": "Phân biệt きて (đến) với きいて (nghe)."
+      },
+      "examples": [
+        {
+          "text": "よく きいて ください。",
+          "translation_vi": "Hãy nghe kỹ nhé."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-classroom-03-v05",
+      "term": "みて",
+      "meaning_vi": "hãy nhìn / xem",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "みて",
+        "romaji": "mite",
+        "notes": "2 mora ngắn."
+      },
+      "examples": [
+        {
+          "text": "ここを みて ください。",
+          "translation_vi": "Hãy nhìn vào đây."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-classroom-03-v06",
+      "term": "よんで",
+      "meaning_vi": "hãy đọc",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "よんで",
+        "romaji": "yonde",
+        "notes": "Âm ん nối với で."
+      },
+      "examples": [
+        {
+          "text": "つぎの ぶんを よんで ください。",
+          "translation_vi": "Hãy đọc câu tiếp theo."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-classroom-03-v07",
+      "term": "かいて",
+      "meaning_vi": "hãy viết",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "かいて",
+        "romaji": "kaite",
+        "notes": "Từ gốc かく (viết)."
+      },
+      "examples": [
+        {
+          "text": "ノートに かいて ください。",
+          "translation_vi": "Hãy viết vào vở."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-classroom-03-v08",
+      "term": "もういちど",
+      "meaning_vi": "một lần nữa",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "もういちど",
+        "romaji": "mou ichido",
+        "notes": "Rất hữu ích khi mới bắt đầu học nghe."
+      },
+      "examples": [
+        {
+          "text": "もういちど おねがいします。",
+          "translation_vi": "Xin hãy nói lại lần nữa ạ."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-classroom-03-v09",
+      "term": "わかります",
+      "meaning_vi": "hiểu",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "わかります",
+        "romaji": "wakarimasu",
+        "notes": "Phủ định: わかりません (không hiểu)."
+      },
+      "examples": [
+        {
+          "text": "はい、わかりました。",
+          "translation_vi": "Vâng, tôi hiểu rồi."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-classroom-03-v10",
+      "term": "しつもん",
+      "meaning_vi": "câu hỏi",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "しつもん",
+        "romaji": "shitsumon",
+        "notes": "Hán-Việt: chất vấn (nhưng nghĩa nhẹ là câu hỏi)."
+      },
+      "examples": [
+        {
+          "text": "しつもんは ありますか。",
+          "translation_vi": "Các bạn có câu hỏi không?"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 10
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "ja-pre-n5-classroom-03-q1",
+            "kind": "listen_choose",
+            "prompt": "Nghe và chọn nghĩa đúng của 'せんせい'",
+            "options": [
+              {
+                "id": "a",
+                "label": "giáo viên, thầy/cô"
+              },
+              {
+                "id": "b",
+                "label": "học sinh, sinh viên"
+              },
+              {
+                "id": "c",
+                "label": "phòng học"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'せんせい' (せんせい) nghĩa là 'giáo viên, thầy/cô'.",
+            "vocabulary_ids": [
+              "ja-pre-n5-classroom-03-v01"
+            ]
+          },
+          {
+            "question_id": "ja-pre-n5-classroom-03-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ tiếng Nhật với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "がくせい"
+              },
+              {
+                "id": "p2",
+                "label": "きょうしつ"
+              },
+              {
+                "id": "p3",
+                "label": "きいて"
+              }
+            ],
+            "correct_answer": {
+              "がくせい": "học sinh, sinh viên",
+              "きょうしつ": "phòng học",
+              "きいて": "hãy nghe"
+            },
+            "explanation_vi": "Ôn kỹ cách đọc kana và nghĩa ngữ cảnh của nhóm từ trọng tâm.",
+            "vocabulary_ids": [
+              "ja-pre-n5-classroom-03-v02",
+              "ja-pre-n5-classroom-03-v03",
+              "ja-pre-n5-classroom-03-v04"
+            ]
+          },
+          {
+            "question_id": "ja-pre-n5-classroom-03-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ tiếng Nhật có nghĩa 'giáo viên, thầy/cô': ___",
+            "correct_answer": "せんせい",
+            "explanation_vi": "Đáp án đúng: 'せんせい' (せんせい).",
+            "vocabulary_ids": [
+              "ja-pre-n5-classroom-03-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Lưu ý",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Câu yêu cầu lịch sự 〜てください",
+            "pattern": "もう一度 いってください (Xin hãy nói lại một lần nữa).",
+            "note_vi": "Đặt もういちど (một lần nữa) trước động từ thể て để nhờ nhắc lại tự nhiên."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại thực tế: Classroom Expressions",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "きょうかしょを あけて、いっしょに よんで ください。",
+            "pronunciation": "kyoukasho o akete, issho ni yonde kudasai.",
+            "translation_vi": "Hãy mở sách giáo khoa và cùng đọc nhé."
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "すみません、もういちど おねがいします。",
+            "pronunciation": "sumimasen, mou ichido onegaishimasu.",
+            "translation_vi": "Xin lỗi, thầy/cô nói lại một lần nữa được không ạ?"
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "はい。じゅうページを みて、きいて ください。",
+            "pronunciation": "hai. juu peeji o mite, kiite kudasai.",
+            "translation_vi": "Được. Hãy nhìn trang 10 và nghe nhé."
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "はい、わかりました。ありがとうございます。",
+            "pronunciation": "hai, wakarimashita. arigatou gozaimasu.",
+            "translation_vi": "Vâng, em hiểu rồi ạ. Cảm ơn thầy/cô."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Polyglot Voice Studio Japanese expansion pack (JLPT reference — not official exam list)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

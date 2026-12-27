@@ -1,0 +1,386 @@
+{
+  "lesson_id": "ja-n1-law-03",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "N1",
+  "is_internal_level": false,
+  "topic": "Legal Norms & Accountability",
+  "title": "Pháp lý, quy chuẩn và trách nhiệm giải trình (法規範と責任)",
+  "estimated_minutes": 35,
+  "can_do": [
+    "Hiểu thuật ngữ pháp lý và quản trị doanh nghiệp trong văn bản chính thức.",
+    "Lập luận chặt chẽ về nghĩa vụ, tuân thủ và trách nhiệm giải trình."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-n1-law-03-v01",
+      "term": "法令",
+      "meaning_vi": "pháp lệnh, quy định pháp luật",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ほうれい",
+        "romaji": "hourei",
+        "notes": "Cụm: 法令遵守 (compliance)."
+      },
+      "examples": [
+        {
+          "text": "法令遵守を 徹底します。",
+          "translation_vi": "Triển khai triệt để tuân thủ pháp luật."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n1-law-03-v02",
+      "term": "遵守",
+      "meaning_vi": "tuân thủ nghiêm ngặt",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "じゅんしゅ",
+        "romaji": "junshu",
+        "notes": "Hán-Việt: tuân thủ."
+      },
+      "examples": [
+        {
+          "text": "規定を 遵守する 義務が ある。",
+          "translation_vi": "Có nghĩa vụ tuân thủ quy định."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n1-law-03-v03",
+      "term": "義務",
+      "meaning_vi": "nghĩa vụ",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ぎむ",
+        "romaji": "gimu",
+        "notes": "Hán-Việt: nghĩa vụ."
+      },
+      "examples": [
+        {
+          "text": "説明責任を 果たす 義務。",
+          "translation_vi": "Nghĩa vụ thực hiện trách nhiệm giải trình."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n1-law-03-v04",
+      "term": "違反",
+      "meaning_vi": "vi phạm",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "いはん",
+        "romaji": "ihan",
+        "notes": "Hán-Việt: vi phản."
+      },
+      "examples": [
+        {
+          "text": "規約違反が 確認された。",
+          "translation_vi": "Đã xác nhận có vi phạm điều khoản."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n1-law-03-v05",
+      "term": "処罰",
+      "meaning_vi": "xử phạt",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "しょばつ",
+        "romaji": "shobatsu",
+        "notes": "Hán-Việt: xử phạt."
+      },
+      "examples": [
+        {
+          "text": "厳格な 処罰の 対象と なる。",
+          "translation_vi": "Là đối tượng bị xử phạt nghiêm khắc."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n1-law-03-v06",
+      "term": "妥当",
+      "meaning_vi": "hợp lý, thỏa đáng",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "だとう",
+        "romaji": "datou",
+        "notes": "Hán-Việt: thỏa đương."
+      },
+      "examples": [
+        {
+          "text": "その 判断は 妥当だと 考える。",
+          "translation_vi": "Cho rằng phán đoán đó là thỏa đáng."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n1-law-03-v07",
+      "term": "適用",
+      "meaning_vi": "áp dụng (luật, quy tắc)",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "てきよう",
+        "romaji": "tekiyou",
+        "notes": "Hán-Việt: thích dụng."
+      },
+      "examples": [
+        {
+          "text": "新制度は 来期から 適用される。",
+          "translation_vi": "Chế độ mới áp dụng từ kỳ sau."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n1-law-03-v08",
+      "term": "免除",
+      "meaning_vi": "miễn trừ",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "めんじょ",
+        "romaji": "menjo",
+        "notes": "Hán-Việt: miễn trừ."
+      },
+      "examples": [
+        {
+          "text": "一定条件下で 手数料が 免除される。",
+          "translation_vi": "Miễn phí trong điều kiện nhất định."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n1-law-03-v09",
+      "term": "是正",
+      "meaning_vi": "chỉnh sửa, khắc phục sai lệch",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ぜせい",
+        "romaji": "zesei",
+        "notes": "Từ cao cấp thường gặp ở N1."
+      },
+      "examples": [
+        {
+          "text": "問題点の 是正を 求める。",
+          "translation_vi": "Yêu cầu khắc phục các điểm sai sót."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n1-law-03-v10",
+      "term": "透明性",
+      "meaning_vi": "tính minh bạch",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "とうめいせい",
+        "romaji": "toumeisei",
+        "notes": "Hán-Việt: thấu minh tính."
+      },
+      "examples": [
+        {
+          "text": "意思決定の 透明性を 高める。",
+          "translation_vi": "Nâng cao tính minh bạch khi ra quyết định."
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 10
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "ja-n1-law-03-q1",
+            "kind": "listen_choose",
+            "prompt": "Nghe và chọn nghĩa đúng của '法令'",
+            "options": [
+              {
+                "id": "a",
+                "label": "pháp lệnh, quy định pháp luật"
+              },
+              {
+                "id": "b",
+                "label": "tuân thủ nghiêm ngặt"
+              },
+              {
+                "id": "c",
+                "label": "nghĩa vụ"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'法令' (ほうれい) nghĩa là 'pháp lệnh, quy định pháp luật'.",
+            "vocabulary_ids": [
+              "ja-n1-law-03-v01"
+            ]
+          },
+          {
+            "question_id": "ja-n1-law-03-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ tiếng Nhật với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "遵守"
+              },
+              {
+                "id": "p2",
+                "label": "義務"
+              },
+              {
+                "id": "p3",
+                "label": "違反"
+              }
+            ],
+            "correct_answer": {
+              "遵守": "tuân thủ nghiêm ngặt",
+              "義務": "nghĩa vụ",
+              "違反": "vi phạm"
+            },
+            "explanation_vi": "Ôn kỹ cách đọc kana và nghĩa ngữ cảnh của nhóm từ trọng tâm.",
+            "vocabulary_ids": [
+              "ja-n1-law-03-v02",
+              "ja-n1-law-03-v03",
+              "ja-n1-law-03-v04"
+            ]
+          },
+          {
+            "question_id": "ja-n1-law-03-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ tiếng Nhật có nghĩa 'pháp lệnh, quy định pháp luật': ___",
+            "correct_answer": "法令",
+            "explanation_vi": "Đáp án đúng: '法令' (ほうれい).",
+            "vocabulary_ids": [
+              "ja-n1-law-03-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Lưu ý",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Cấm kỵ/Nghĩa vụ tuyệt đối 〜てはならない",
+            "pattern": "いかなる 理由が あっても、契約違反を しては ならない。",
+            "note_vi": "Mạnh và trang trọng hơn 〜てはいけない, dùng trong văn bản quy định."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại thực tế: Legal Norms & Accountability",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "今回の 規約違反に 対し、どのような 是正措置を とる 予定ですか。",
+            "pronunciation": "konkai no kiyaku ihan ni taishi, dono you na zesei sochi o toru yotei desu ka.",
+            "translation_vi": "Đối với vi phạm lần này, quý công ty dự kiến khắc phục ra sao?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "まず 事実関係を 公表し、透明性の 確保を 最優先と いたします。",
+            "pronunciation": "mazu jijitsu kankei o kouhyou shi, toumeisei no kakuho o saiyuusen to itashimasu.",
+            "translation_vi": "Trước tiên chúng tôi công bố sự việc và ưu tiên đảm bảo tính minh bạch."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "新ルールの 適用開始は いつですか。",
+            "pronunciation": "shin ruuru no tekiyou kaishi wa itsu desu ka.",
+            "translation_vi": "Khi nào bắt đầu áp dụng quy tắc mới?"
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "来月から 全員に 適用し、法令遵守を 徹底いたします。",
+            "pronunciation": "raigetsu kara zen-in ni tekiyou shi, hourei junshu o tettei itashimasu.",
+            "translation_vi": "Áp dụng cho toàn thể từ tháng sau và quán triệt tuân thủ pháp luật."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Polyglot Voice Studio Japanese expansion pack (JLPT reference — not official exam list)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

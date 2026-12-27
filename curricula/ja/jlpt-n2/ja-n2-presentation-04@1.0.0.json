@@ -1,0 +1,386 @@
+{
+  "lesson_id": "ja-n2-presentation-04",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "N2",
+  "is_internal_level": false,
+  "topic": "Presentations & Data Analysis",
+  "title": "Thuyết trình và phân tích số liệu (プレゼン・分析)",
+  "estimated_minutes": 30,
+  "can_do": [
+    "Trình bày biểu đồ, xu hướng tăng giảm và rút ra kết luận rõ ràng.",
+    "Chuyển ý mạch lạc trong buổi thuyết trình bằng tiếng Nhật."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-n2-presentation-04-v01",
+      "term": "調査",
+      "meaning_vi": "khảo sát, điều tra",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ちょうさ",
+        "romaji": "chousa",
+        "notes": "Hán-Việt: điều tra."
+      },
+      "examples": [
+        {
+          "text": "アンケート調査を 実施しました。",
+          "translation_vi": "Đã thực hiện khảo sát bằng bảng hỏi."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n2-presentation-04-v02",
+      "term": "分析",
+      "meaning_vi": "phân tích",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ぶんせき",
+        "romaji": "bunseki",
+        "notes": "Hán-Việt: phân tích."
+      },
+      "examples": [
+        {
+          "text": "データを 詳細に 分析します。",
+          "translation_vi": "Phân tích dữ liệu chi tiết."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n2-presentation-04-v03",
+      "term": "傾向",
+      "meaning_vi": "xu hướng, khuynh hướng",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "けいこう",
+        "romaji": "keikou",
+        "notes": "Hán-Việt: khuynh hướng."
+      },
+      "examples": [
+        {
+          "text": "若年層で 利用が 増える 傾向が あります。",
+          "translation_vi": "Có xu hướng nhóm trẻ sử dụng tăng."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n2-presentation-04-v04",
+      "term": "割合",
+      "meaning_vi": "tỷ lệ",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "わりあい",
+        "romaji": "wariai",
+        "notes": "Hay đi cùng biểu đồ tròn."
+      },
+      "examples": [
+        {
+          "text": "全体の 六割に 達する 割合です。",
+          "translation_vi": "Tỷ lệ đạt tới 60% tổng thể."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n2-presentation-04-v05",
+      "term": "比較",
+      "meaning_vi": "so sánh",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ひかく",
+        "romaji": "hikaku",
+        "notes": "Hán-Việt: tỷ giảo."
+      },
+      "examples": [
+        {
+          "text": "前年と 比較して 二割 増えました。",
+          "translation_vi": "So với năm trước tăng 20%."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n2-presentation-04-v06",
+      "term": "上昇",
+      "meaning_vi": "tăng lên (chỉ số)",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "じょうしょう",
+        "romaji": "joushou",
+        "notes": "Trái nghĩa: 低下 (giảm xuống)."
+      },
+      "examples": [
+        {
+          "text": "顧客満足度が 上昇しています。",
+          "translation_vi": "Mức độ hài lòng khách hàng đang tăng."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n2-presentation-04-v07",
+      "term": "低下",
+      "meaning_vi": "sụt giảm",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ていか",
+        "romaji": "teika",
+        "notes": "Hán-Việt: đê hạ."
+      },
+      "examples": [
+        {
+          "text": "解約率の 低下が 目標です。",
+          "translation_vi": "Mục tiêu là giảm tỷ lệ hủy dịch vụ."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n2-presentation-04-v08",
+      "term": "根拠",
+      "meaning_vi": "căn cứ, cơ sở",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "こんきょ",
+        "romaji": "konkyo",
+        "notes": "Hán-Việt: căn cứ."
+      },
+      "examples": [
+        {
+          "text": "明確な 根拠に 基づいて 提案します。",
+          "translation_vi": "Đề xuất dựa trên căn cứ rõ ràng."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n2-presentation-04-v09",
+      "term": "結論",
+      "meaning_vi": "kết luận",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "けつろん",
+        "romaji": "ketsuron",
+        "notes": "Hán-Việt: kết luận."
+      },
+      "examples": [
+        {
+          "text": "最後に 結論を まとめます。",
+          "translation_vi": "Cuối cùng tôi xin tóm tắt kết luận."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n2-presentation-04-v10",
+      "term": "概要",
+      "meaning_vi": "khái quát, tổng quan",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "がいよう",
+        "romaji": "gaiyou",
+        "notes": "Hán-Việt: khái yếu."
+      },
+      "examples": [
+        {
+          "text": "まず 全体の 概要を お伝えします。",
+          "translation_vi": "Trước tiên tôi xin trình bày tổng quan."
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 10
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "ja-n2-presentation-04-q1",
+            "kind": "listen_choose",
+            "prompt": "Nghe và chọn nghĩa đúng của '調査'",
+            "options": [
+              {
+                "id": "a",
+                "label": "khảo sát, điều tra"
+              },
+              {
+                "id": "b",
+                "label": "phân tích"
+              },
+              {
+                "id": "c",
+                "label": "xu hướng, khuynh hướng"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'調査' (ちょうさ) nghĩa là 'khảo sát, điều tra'.",
+            "vocabulary_ids": [
+              "ja-n2-presentation-04-v01"
+            ]
+          },
+          {
+            "question_id": "ja-n2-presentation-04-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ tiếng Nhật với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "分析"
+              },
+              {
+                "id": "p2",
+                "label": "傾向"
+              },
+              {
+                "id": "p3",
+                "label": "割合"
+              }
+            ],
+            "correct_answer": {
+              "分析": "phân tích",
+              "傾向": "xu hướng, khuynh hướng",
+              "割合": "tỷ lệ"
+            },
+            "explanation_vi": "Ôn kỹ cách đọc kana và nghĩa ngữ cảnh của nhóm từ trọng tâm.",
+            "vocabulary_ids": [
+              "ja-n2-presentation-04-v02",
+              "ja-n2-presentation-04-v03",
+              "ja-n2-presentation-04-v04"
+            ]
+          },
+          {
+            "question_id": "ja-n2-presentation-04-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ tiếng Nhật có nghĩa 'khảo sát, điều tra': ___",
+            "correct_answer": "調査",
+            "explanation_vi": "Đáp án đúng: '調査' (ちょうさ).",
+            "vocabulary_ids": [
+              "ja-n2-presentation-04-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Lưu ý",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Trình bày căn cứ 〜に 基づいて (dựa trên)",
+            "pattern": "調査結果に 基づいて、改善案を ご説明します。",
+            "note_vi": "Thường dùng ở phần mở đầu phân tích dữ liệu và thuyết trình."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại thực tế: Presentations & Data Analysis",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "まず 調査結果の 概要から ご説明いたします。",
+            "pronunciation": "mazu chousa kekka no gaiyou kara gosetsumei itashimasu.",
+            "translation_vi": "Trước tiên tôi xin giải thích từ phần tổng quan kết quả khảo sát."
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "前年と 比較して、どのような 傾向が 見られましたか。",
+            "pronunciation": "zennen to hikaku shite, dono you na keikou ga miraremashita ka.",
+            "translation_vi": "So với năm trước thì thấy xu hướng nào ạ?"
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "満足度が 上昇し、離脱の 割合は 低下しています。",
+            "pronunciation": "manzokudo ga joushou shi, ridatsu no wariai wa teika shite imasu.",
+            "translation_vi": "Độ hài lòng tăng lên và tỷ lệ rời bỏ đang giảm xuống."
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "明確な 根拠が ありますね。結論の スライドを 見せて ください。",
+            "pronunciation": "meikaku na konkyo ga arimasu ne. ketsuron no suraido o misete kudasai.",
+            "translation_vi": "Có căn cứ rõ ràng thật. Cho tôi xem slide kết luận nhé."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Polyglot Voice Studio Japanese expansion pack (JLPT reference — not official exam list)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

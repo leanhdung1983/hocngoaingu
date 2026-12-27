@@ -1,0 +1,386 @@
+{
+  "lesson_id": "ja-pre-n5-colors-04",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "Pre-N5",
+  "is_internal_level": true,
+  "topic": "Colors & Basic Sizes",
+  "title": "Màu sắc và kích cỡ cơ bản (色・大きさ)",
+  "estimated_minutes": 16,
+  "can_do": [
+    "Gọi tên 6 màu sắc phổ biến và mô tả kích cỡ lớn/nhỏ/mới/cũ.",
+    "Chọn đồ vật theo màu sắc đơn giản khi mua sắm."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-pre-n5-colors-04-v01",
+      "term": "あかい",
+      "meaning_vi": "màu đỏ",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "あかい",
+        "romaji": "akai",
+        "notes": "Tính từ đuôi い."
+      },
+      "examples": [
+        {
+          "text": "あかい りんごが すきです。",
+          "translation_vi": "Tôi thích táo đỏ."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-colors-04-v02",
+      "term": "あおい",
+      "meaning_vi": "màu xanh dương",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "あおい",
+        "romaji": "aoi",
+        "notes": "Ở Nhật あおい cũng dùng cho đèn xanh giao thông."
+      },
+      "examples": [
+        {
+          "text": "あおい そらが きれいですね。",
+          "translation_vi": "Bầu trời xanh đẹp nhỉ."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-colors-04-v03",
+      "term": "しろい",
+      "meaning_vi": "màu trắng",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "しろい",
+        "romaji": "shiroi",
+        "notes": "Chú ý âm し không tròn môi."
+      },
+      "examples": [
+        {
+          "text": "しろい シャツを かいます。",
+          "translation_vi": "Tôi mua áo sơ mi trắng."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-colors-04-v04",
+      "term": "くろい",
+      "meaning_vi": "màu đen",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "くろい",
+        "romaji": "kuroi",
+        "notes": "3 mora đều nhịp."
+      },
+      "examples": [
+        {
+          "text": "くろい くつを さがしています。",
+          "translation_vi": "Tôi đang tìm giày đen."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-colors-04-v05",
+      "term": "きいろい",
+      "meaning_vi": "màu vàng",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "きいろい",
+        "romaji": "kiiroi",
+        "notes": "Chú ý trường âm きい (kii)."
+      },
+      "examples": [
+        {
+          "text": "きいろい はなが さきました。",
+          "translation_vi": "Hoa vàng đã nở."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-colors-04-v06",
+      "term": "みどり",
+      "meaning_vi": "màu xanh lá",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "みどり",
+        "romaji": "midori",
+        "notes": "Danh từ → đi với の trước danh từ khác."
+      },
+      "examples": [
+        {
+          "text": "みどりの かばんが いいです。",
+          "translation_vi": "Chiếc túi màu xanh lá được đấy."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-colors-04-v07",
+      "term": "おおきい",
+      "meaning_vi": "to, lớn",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "おおきい",
+        "romaji": "ookii",
+        "notes": "Có hai trường âm おお và きい."
+      },
+      "examples": [
+        {
+          "text": "おおきい いえに すみたいです。",
+          "translation_vi": "Tôi muốn sống ở ngôi nhà lớn."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-colors-04-v08",
+      "term": "ちいさい",
+      "meaning_vi": "nhỏ, bé",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ちいさい",
+        "romaji": "chiisai",
+        "notes": "Trường âm ちい (chii)."
+      },
+      "examples": [
+        {
+          "text": "ちいさい いぬが かわいいです。",
+          "translation_vi": "Chú chó nhỏ thật dễ thương."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-colors-04-v09",
+      "term": "あたらしい",
+      "meaning_vi": "mới",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "あたらしい",
+        "romaji": "atarashii",
+        "notes": "Trái nghĩa với ふるい (cũ)."
+      },
+      "examples": [
+        {
+          "text": "あたらしい けいたいを かいました。",
+          "translation_vi": "Tôi đã mua điện thoại mới."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-pre-n5-colors-04-v10",
+      "term": "ふるい",
+      "meaning_vi": "cũ",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ふるい",
+        "romaji": "furui",
+        "notes": "Âm ふ thổi nhẹ giữa hai môi."
+      },
+      "examples": [
+        {
+          "text": "これは ふるい ほんです。",
+          "translation_vi": "Đây là quyển sách cũ."
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 10
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "ja-pre-n5-colors-04-q1",
+            "kind": "listen_choose",
+            "prompt": "Nghe và chọn nghĩa đúng của 'あかい'",
+            "options": [
+              {
+                "id": "a",
+                "label": "màu đỏ"
+              },
+              {
+                "id": "b",
+                "label": "màu xanh dương"
+              },
+              {
+                "id": "c",
+                "label": "màu trắng"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'あかい' (あかい) nghĩa là 'màu đỏ'.",
+            "vocabulary_ids": [
+              "ja-pre-n5-colors-04-v01"
+            ]
+          },
+          {
+            "question_id": "ja-pre-n5-colors-04-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ tiếng Nhật với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "あおい"
+              },
+              {
+                "id": "p2",
+                "label": "しろい"
+              },
+              {
+                "id": "p3",
+                "label": "くろい"
+              }
+            ],
+            "correct_answer": {
+              "あおい": "màu xanh dương",
+              "しろい": "màu trắng",
+              "くろい": "màu đen"
+            },
+            "explanation_vi": "Ôn kỹ cách đọc kana và nghĩa ngữ cảnh của nhóm từ trọng tâm.",
+            "vocabulary_ids": [
+              "ja-pre-n5-colors-04-v02",
+              "ja-pre-n5-colors-04-v03",
+              "ja-pre-n5-colors-04-v04"
+            ]
+          },
+          {
+            "question_id": "ja-pre-n5-colors-04-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ tiếng Nhật có nghĩa 'màu đỏ': ___",
+            "correct_answer": "あかい",
+            "explanation_vi": "Đáp án đúng: 'あかい' (あかい).",
+            "vocabulary_ids": [
+              "ja-pre-n5-colors-04-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Lưu ý",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Tính từ đuôi い đứng trước danh từ",
+            "pattern": "あかい りんご (quả táo đỏ) / おおきい かばん (cái túi to)",
+            "note_vi": "Tính từ đuôi い giữ nguyên い khi bổ nghĩa trực tiếp cho danh từ."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại thực tế: Colors & Basic Sizes",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "どの かばんが いいですか。",
+            "pronunciation": "dono kaban ga ii desu ka.",
+            "translation_vi": "Bạn thích chiếc túi nào?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "あの くろい かばんが いいです。",
+            "pronunciation": "ano kuroi kaban ga ii desu.",
+            "translation_vi": "Tôi thích chiếc túi màu đen kia."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "おおきい ですか、ちいさい ですか。",
+            "pronunciation": "ookii desu ka, chiisai desu ka.",
+            "translation_vi": "Loại to hay loại nhỏ ạ?"
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "ちいさい あたらしいのが いいです。",
+            "pronunciation": "chiisai atarashii no ga ii desu.",
+            "translation_vi": "Loại nhỏ và mới ấy ạ."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Polyglot Voice Studio Japanese expansion pack (JLPT reference — not official exam list)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

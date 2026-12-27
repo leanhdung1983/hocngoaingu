@@ -1,0 +1,386 @@
+{
+  "lesson_id": "ja-n3-housing-02",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "N3",
+  "is_internal_level": false,
+  "topic": "Housing & Neighbors",
+  "title": "Thuê nhà, hàng xóm và sự cố sinh hoạt (住まいと近所)",
+  "estimated_minutes": 25,
+  "can_do": [
+    "Trao đổi về giá thuê, tiền cọc, môi trường sống và các sự cố nhỏ trong nhà.",
+    "Gọi điện báo hỏng thiết bị cho công ty quản lý nhà."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-n3-housing-02-v01",
+      "term": "家賃",
+      "meaning_vi": "tiền thuê nhà",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "やちん",
+        "romaji": "yachin",
+        "notes": "Khác với 敷金 (tiền đặt cọc)."
+      },
+      "examples": [
+        {
+          "text": "家賃は 月に 七万円です。",
+          "translation_vi": "Tiền thuê nhà mỗi tháng 7 vạn yên."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n3-housing-02-v02",
+      "term": "契約",
+      "meaning_vi": "hợp đồng",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "けいやく",
+        "romaji": "keiyaku",
+        "notes": "Hán-Việt: khế ước."
+      },
+      "examples": [
+        {
+          "text": "二年間の 契約を 結びました。",
+          "translation_vi": "Tôi đã ký hợp đồng 2 năm."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n3-housing-02-v03",
+      "term": "引っ越し",
+      "meaning_vi": "việc chuyển nhà",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ひっこし",
+        "romaji": "hikkoshi",
+        "notes": "Chú ý âm ngắt っ."
+      },
+      "examples": [
+        {
+          "text": "来月 引っ越しを する 予定です。",
+          "translation_vi": "Tháng sau tôi dự định chuyển nhà."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n3-housing-02-v04",
+      "term": "壊れる",
+      "meaning_vi": "bị hỏng",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "こわれる",
+        "romaji": "kowareru",
+        "notes": "Tự động từ; tha động từ là 壊す."
+      },
+      "examples": [
+        {
+          "text": "洗濯機が 壊れて しまいました。",
+          "translation_vi": "Máy giặt bị hỏng mất rồi."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n3-housing-02-v05",
+      "term": "修理",
+      "meaning_vi": "sửa chữa",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "しゅうり",
+        "romaji": "shuuri",
+        "notes": "Hán-Việt: tu lý."
+      },
+      "examples": [
+        {
+          "text": "すぐに 修理を お願いします。",
+          "translation_vi": "Xin hãy sửa chữa sớm giúp tôi."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n3-housing-02-v06",
+      "term": "近所",
+      "meaning_vi": "hàng xóm, vùng lân cận",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "きんじょ",
+        "romaji": "kinjo",
+        "notes": "Đọc là きんじょ (biến âm)."
+      },
+      "examples": [
+        {
+          "text": "近所の 人は 親切です。",
+          "translation_vi": "Hàng xóm xung quanh rất tốt bụng."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n3-housing-02-v07",
+      "term": "騒音",
+      "meaning_vi": "tiếng ồn",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "そうおん",
+        "romaji": "souon",
+        "notes": "Hán-Việt: tao âm."
+      },
+      "examples": [
+        {
+          "text": "夜遅くの 騒音が 気になります。",
+          "translation_vi": "Tôi bận tâm tiếng ồn lúc khuya."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n3-housing-02-v08",
+      "term": "管理会社",
+      "meaning_vi": "công ty quản lý nhà",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "かんりがいしゃ",
+        "romaji": "kanri gaisha",
+        "notes": "Nơi báo sự cố nhà thuê ở Nhật."
+      },
+      "examples": [
+        {
+          "text": "管理会社に 連絡しました。",
+          "translation_vi": "Tôi đã liên hệ công ty quản lý."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n3-housing-02-v09",
+      "term": "設備",
+      "meaning_vi": "trang thiết bị, tiện nghi",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "せつび",
+        "romaji": "setsubi",
+        "notes": "Hán-Việt: thiết bị."
+      },
+      "examples": [
+        {
+          "text": "部屋の 設備は 新しいです。",
+          "translation_vi": "Trang thiết bị trong phòng còn mới."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n3-housing-02-v10",
+      "term": "ゴミ分別",
+      "meaning_vi": "phân loại rác",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ゴミぶんべつ",
+        "romaji": "gomi bunbetsu",
+        "notes": "Thói quen bắt buộc khi sống ở Nhật."
+      },
+      "examples": [
+        {
+          "text": "ゴミ分別を 忘れないで ください。",
+          "translation_vi": "Đừng quên phân loại rác nhé."
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 10
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "ja-n3-housing-02-q1",
+            "kind": "listen_choose",
+            "prompt": "Nghe và chọn nghĩa đúng của '家賃'",
+            "options": [
+              {
+                "id": "a",
+                "label": "tiền thuê nhà"
+              },
+              {
+                "id": "b",
+                "label": "hợp đồng"
+              },
+              {
+                "id": "c",
+                "label": "việc chuyển nhà"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'家賃' (やちん) nghĩa là 'tiền thuê nhà'.",
+            "vocabulary_ids": [
+              "ja-n3-housing-02-v01"
+            ]
+          },
+          {
+            "question_id": "ja-n3-housing-02-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ tiếng Nhật với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "契約"
+              },
+              {
+                "id": "p2",
+                "label": "引っ越し"
+              },
+              {
+                "id": "p3",
+                "label": "壊れる"
+              }
+            ],
+            "correct_answer": {
+              "契約": "hợp đồng",
+              "引っ越し": "việc chuyển nhà",
+              "壊れる": "bị hỏng"
+            },
+            "explanation_vi": "Ôn kỹ cách đọc kana và nghĩa ngữ cảnh của nhóm từ trọng tâm.",
+            "vocabulary_ids": [
+              "ja-n3-housing-02-v02",
+              "ja-n3-housing-02-v03",
+              "ja-n3-housing-02-v04"
+            ]
+          },
+          {
+            "question_id": "ja-n3-housing-02-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ tiếng Nhật có nghĩa 'tiền thuê nhà': ___",
+            "correct_answer": "家賃",
+            "explanation_vi": "Đáp án đúng: '家賃' (やちん).",
+            "vocabulary_ids": [
+              "ja-n3-housing-02-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Lưu ý",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Diễn tả trạng thái sau khi hỏng/sự cố 〜てしまう",
+            "pattern": "エアコンが 壊れて しまいました (Điều hòa bị hỏng mất rồi).",
+            "note_vi": "〜てしまう thể hiện sự tiếc nuối hoặc hoàn tất ngoài ý muốn."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại thực tế: Housing & Neighbors",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "もしもし、管理会社です。どう なさいましたか。",
+            "pronunciation": "moshi moshi, kanri gaisha desu. dou nasaimashita ka.",
+            "translation_vi": "Alo, công ty quản lý nghe ạ. Có chuyện gì thế ạ?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "すみません、部屋の エアコンが 壊れて しまいました。",
+            "pronunciation": "sumimasen, heya no eakon ga kowarete shimaimashita.",
+            "translation_vi": "Xin lỗi, điều hòa trong phòng tôi bị hỏng mất rồi."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "いつごろ 修理に うかがえば よろしいでしょうか。",
+            "pronunciation": "itsugoro shuuri ni ukagaeba yoroshii deshou ka.",
+            "translation_vi": "Khoảng khi nào chúng tôi qua sửa thì tiện ạ?"
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "あしたの 午後なら 在宅していますので、お願いします。",
+            "pronunciation": "ashita no gogo nara zaitaku shite imasu node, onegaishimasu.",
+            "translation_vi": "Chiều mai tôi có ở nhà nên nhờ anh/chị qua giúp nhé."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Polyglot Voice Studio Japanese expansion pack (JLPT reference — not official exam list)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

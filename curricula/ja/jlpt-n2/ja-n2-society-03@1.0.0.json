@@ -1,0 +1,386 @@
+{
+  "lesson_id": "ja-n2-society-03",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "N2",
+  "is_internal_level": false,
+  "topic": "Aging Society & Welfare",
+  "title": "Xã hội đô thị, già hóa dân số và phúc lợi (社会と高齢化)",
+  "estimated_minutes": 30,
+  "can_do": [
+    "Thảo luận về các vấn đề xã hội nổi bật ở Nhật như ít con, già hóa (少子高齢化).",
+    "Sử dụng từ ghép Hán-Nhật chính xác trong bài đọc/nghe JLPT N2."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-n2-society-03-v01",
+      "term": "高齢化",
+      "meaning_vi": "già hóa dân số",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "こうれいか",
+        "romaji": "koureika",
+        "notes": "Cụm cốt lõi: 少子高齢化."
+      },
+      "examples": [
+        {
+          "text": "高齢化が 急速に 進んでいます。",
+          "translation_vi": "Tình trạng già hóa tiến triển nhanh."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n2-society-03-v02",
+      "term": "少子化",
+      "meaning_vi": "giảm tỷ lệ sinh",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "しょうしか",
+        "romaji": "shoushika",
+        "notes": "Hán-Việt: thiếu tử hóa."
+      },
+      "examples": [
+        {
+          "text": "少子化対策が 議論されています。",
+          "translation_vi": "Các biện pháp ứng phó ít con đang được bàn luận."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n2-society-03-v03",
+      "term": "福祉",
+      "meaning_vi": "phúc lợi",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ふくし",
+        "romaji": "fukushi",
+        "notes": "Hán-Việt: phúc chỉ."
+      },
+      "examples": [
+        {
+          "text": "地域の 福祉サービスを 充実させます。",
+          "translation_vi": "Nâng cao dịch vụ phúc lợi địa phương."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n2-society-03-v04",
+      "term": "介護",
+      "meaning_vi": "chăm sóc người cao tuổi",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "かいご",
+        "romaji": "kaigo",
+        "notes": "Ngành trọng điểm tại Nhật."
+      },
+      "examples": [
+        {
+          "text": "介護人材の 不足が 深刻です。",
+          "translation_vi": "Thiếu nhân lực chăm sóc đang nghiêm trọng."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n2-society-03-v05",
+      "term": "対策",
+      "meaning_vi": "biện pháp đối phó",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "たいさく",
+        "romaji": "taisaku",
+        "notes": "Hán-Việt: đối sách."
+      },
+      "examples": [
+        {
+          "text": "早急な 対策が 求められます。",
+          "translation_vi": "Cần biện pháp khẩn trương."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n2-society-03-v06",
+      "term": "深刻",
+      "meaning_vi": "nghiêm trọng",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "しんこく",
+        "romaji": "shinkoku",
+        "notes": "Hán-Việt: thâm khắc."
+      },
+      "examples": [
+        {
+          "text": "深刻な 社会課題に なっています。",
+          "translation_vi": "Đã thành bài toán xã hội nghiêm trọng."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n2-society-03-v07",
+      "term": "不足",
+      "meaning_vi": "thiếu hụt",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ふそく",
+        "romaji": "fusoku",
+        "notes": "Hán-Việt: bất túc."
+      },
+      "examples": [
+        {
+          "text": "人手不足を 補う 仕組み。",
+          "translation_vi": "Cơ chế bù đắp thiếu hụt nhân lực."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n2-society-03-v08",
+      "term": "支援",
+      "meaning_vi": "hỗ trợ, trợ giúp",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "しえん",
+        "romaji": "shien",
+        "notes": "Trang trọng hơn 助ける."
+      },
+      "examples": [
+        {
+          "text": "子育て世代への 支援が 重要です。",
+          "translation_vi": "Hỗ trợ thế hệ nuôi con rất quan trọng."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n2-society-03-v09",
+      "term": "増加",
+      "meaning_vi": "gia tăng",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ぞうか",
+        "romaji": "zouka",
+        "notes": "Trái nghĩa: 減少 (giảm sút)."
+      },
+      "examples": [
+        {
+          "text": "一人暮らしの 世帯が 増加しています。",
+          "translation_vi": "Số hộ gia đình sống một mình đang tăng."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n2-society-03-v10",
+      "term": "課題",
+      "meaning_vi": "vấn đề, bài toán cần giải quyết",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "かだい",
+        "romaji": "kadai",
+        "notes": "Từ khóa xuất hiện dày đặc ở N2/N1."
+      },
+      "examples": [
+        {
+          "text": "持続可能な 社会は 大きな 課題です。",
+          "translation_vi": "Xã hội bền vững là thách thức lớn."
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 10
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "ja-n2-society-03-q1",
+            "kind": "listen_choose",
+            "prompt": "Nghe và chọn nghĩa đúng của '高齢化'",
+            "options": [
+              {
+                "id": "a",
+                "label": "già hóa dân số"
+              },
+              {
+                "id": "b",
+                "label": "giảm tỷ lệ sinh"
+              },
+              {
+                "id": "c",
+                "label": "phúc lợi"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'高齢化' (こうれいか) nghĩa là 'già hóa dân số'.",
+            "vocabulary_ids": [
+              "ja-n2-society-03-v01"
+            ]
+          },
+          {
+            "question_id": "ja-n2-society-03-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ tiếng Nhật với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "少子化"
+              },
+              {
+                "id": "p2",
+                "label": "福祉"
+              },
+              {
+                "id": "p3",
+                "label": "介護"
+              }
+            ],
+            "correct_answer": {
+              "少子化": "giảm tỷ lệ sinh",
+              "福祉": "phúc lợi",
+              "介護": "chăm sóc người cao tuổi"
+            },
+            "explanation_vi": "Ôn kỹ cách đọc kana và nghĩa ngữ cảnh của nhóm từ trọng tâm.",
+            "vocabulary_ids": [
+              "ja-n2-society-03-v02",
+              "ja-n2-society-03-v03",
+              "ja-n2-society-03-v04"
+            ]
+          },
+          {
+            "question_id": "ja-n2-society-03-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ tiếng Nhật có nghĩa 'già hóa dân số': ___",
+            "correct_answer": "高齢化",
+            "explanation_vi": "Đáp án đúng: '高齢化' (こうれいか).",
+            "vocabulary_ids": [
+              "ja-n2-society-03-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Lưu ý",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Mức độ tăng tiến 〜つつある (đang dần ...)",
+            "pattern": "労働人口が 減少しつつ ある。",
+            "note_vi": "Sắc thái văn viết/báo chí, trang trọng hơn 〜ている."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại thực tế: Aging Society & Welfare",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "少子高齢化に よって、介護の 人手不足が 深刻に なっていますね。",
+            "pronunciation": "shoushi koureika ni yotte, kaigo no hitode busoku ga shinkoku ni natte imasu ne.",
+            "translation_vi": "Vì ít con và già hóa nên việc thiếu nhân lực chăm sóc ngày càng nghiêm trọng nhỉ."
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "ええ、地域での 福祉支援が 今後 ますます 重要に なる でしょう。",
+            "pronunciation": "ee, chiiki de no fukushi shien ga kongo masumasu juuyou ni naru deshou.",
+            "translation_vi": "Vâng, hỗ trợ phúc lợi ở địa phương sắp tới sẽ ngày càng quan trọng."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "どんな 対策が 効果的だと お考えですか。",
+            "pronunciation": "donna taisaku ga koukateki da to okangae desu ka.",
+            "translation_vi": "Bạn nghĩ biện pháp nào sẽ hiệu quả?"
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "技術の 活用と 働く 環境の 改善を 同時に 進める ことです。",
+            "pronunciation": "gijutsu no katsuyou to hataraku kankyou no kaizen o douji ni susumeru koto desu.",
+            "translation_vi": "Ứng dụng công nghệ đồng thời cải thiện môi trường làm việc."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Polyglot Voice Studio Japanese expansion pack (JLPT reference — not official exam list)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

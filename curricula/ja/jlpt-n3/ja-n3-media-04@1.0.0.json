@@ -1,0 +1,386 @@
+{
+  "lesson_id": "ja-n3-media-04",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "N3",
+  "is_internal_level": false,
+  "topic": "News, Social Media & Opinions",
+  "title": "Tin tức, mạng xã hội và bày tỏ ý kiến (ニュースと意見)",
+  "estimated_minutes": 25,
+  "can_do": [
+    "Tóm tắt một tin tức ngắn và nêu ý kiến tán thành/phản đối kèm lý do.",
+    "Cảnh báo về thông tin sai lệch trên mạng xã hội."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-n3-media-04-v01",
+      "term": "記事",
+      "meaning_vi": "bài báo",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "きじ",
+        "romaji": "kiji",
+        "notes": "Hán-Việt: ký sự."
+      },
+      "examples": [
+        {
+          "text": "今朝の 記事を 読みました。",
+          "translation_vi": "Tôi đã đọc bài báo sáng nay."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n3-media-04-v02",
+      "term": "情報",
+      "meaning_vi": "thông tin",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "じょうほう",
+        "romaji": "jouhou",
+        "notes": "Hán-Việt: tình báo (nhưng nghĩa chung là thông tin)."
+      },
+      "examples": [
+        {
+          "text": "正しい 情報を 探すのが 大事です。",
+          "translation_vi": "Tìm thông tin đúng rất quan trọng."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n3-media-04-v03",
+      "term": "影響",
+      "meaning_vi": "ảnh hưởng",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "えいきょう",
+        "romaji": "eikyou",
+        "notes": "Hán-Việt: ảnh hưởng."
+      },
+      "examples": [
+        {
+          "text": "SNSは 若者に 大きな 影響を 与えます。",
+          "translation_vi": "MXH gây ảnh hưởng lớn tới giới trẻ."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n3-media-04-v04",
+      "term": "意見",
+      "meaning_vi": "ý kiến",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "いけん",
+        "romaji": "iken",
+        "notes": "Hán-Việt: ý kiến."
+      },
+      "examples": [
+        {
+          "text": "いろいろな 意見を 聞きたいです。",
+          "translation_vi": "Tôi muốn nghe nhiều ý kiến khác nhau."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n3-media-04-v05",
+      "term": "賛成",
+      "meaning_vi": "tán thành, đồng ý",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "さんせい",
+        "romaji": "sansei",
+        "notes": "Trái nghĩa: 反対 (phản đối)."
+      },
+      "examples": [
+        {
+          "text": "その 考えに 賛成です。",
+          "translation_vi": "Tôi tán thành ý kiến đó."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n3-media-04-v06",
+      "term": "反対",
+      "meaning_vi": "phản đối",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "はんたい",
+        "romaji": "hantai",
+        "notes": "Hán-Việt: phản đối."
+      },
+      "examples": [
+        {
+          "text": "私は 反対の 立場です。",
+          "translation_vi": "Tôi ở lập trường phản đối."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n3-media-04-v07",
+      "term": "広がる",
+      "meaning_vi": "lan rộng",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ひろがる",
+        "romaji": "hirogaru",
+        "notes": "Tự động từ; tha động từ là 広げる."
+      },
+      "examples": [
+        {
+          "text": "うわさが あっという間に 広がりました。",
+          "translation_vi": "Tin đồn lan rộng trong chớp mắt."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n3-media-04-v08",
+      "term": "信頼",
+      "meaning_vi": "tin cậy, tin tưởng",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "しんらい",
+        "romaji": "shinrai",
+        "notes": "Hán-Việt: tín lại."
+      },
+      "examples": [
+        {
+          "text": "信頼できる 情報源を 確認します。",
+          "translation_vi": "Kiểm tra nguồn tin đáng tin cậy."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n3-media-04-v09",
+      "term": "話題",
+      "meaning_vi": "chủ đề bàn tán",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "わだい",
+        "romaji": "wadai",
+        "notes": "Hán-Việt: thoại đề."
+      },
+      "examples": [
+        {
+          "text": "最近 よく 話題に なっています。",
+          "translation_vi": "Gần đây thường thành chủ đề bàn tán."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n3-media-04-v10",
+      "term": "気をつける",
+      "meaning_vi": "cẩn thận, chú ý",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "きをつける",
+        "romaji": "ki o tsukeru",
+        "notes": "Cụm động từ dùng cực kỳ nhiều ở N3."
+      },
+      "examples": [
+        {
+          "text": "偽の 情報に 気をつけて ください。",
+          "translation_vi": "Hãy cẩn thận với thông tin giả."
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 10
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "ja-n3-media-04-q1",
+            "kind": "listen_choose",
+            "prompt": "Nghe và chọn nghĩa đúng của '記事'",
+            "options": [
+              {
+                "id": "a",
+                "label": "bài báo"
+              },
+              {
+                "id": "b",
+                "label": "thông tin"
+              },
+              {
+                "id": "c",
+                "label": "ảnh hưởng"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'記事' (きじ) nghĩa là 'bài báo'.",
+            "vocabulary_ids": [
+              "ja-n3-media-04-v01"
+            ]
+          },
+          {
+            "question_id": "ja-n3-media-04-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ tiếng Nhật với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "情報"
+              },
+              {
+                "id": "p2",
+                "label": "影響"
+              },
+              {
+                "id": "p3",
+                "label": "意見"
+              }
+            ],
+            "correct_answer": {
+              "情報": "thông tin",
+              "影響": "ảnh hưởng",
+              "意見": "ý kiến"
+            },
+            "explanation_vi": "Ôn kỹ cách đọc kana và nghĩa ngữ cảnh của nhóm từ trọng tâm.",
+            "vocabulary_ids": [
+              "ja-n3-media-04-v02",
+              "ja-n3-media-04-v03",
+              "ja-n3-media-04-v04"
+            ]
+          },
+          {
+            "question_id": "ja-n3-media-04-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ tiếng Nhật có nghĩa 'bài báo': ___",
+            "correct_answer": "記事",
+            "explanation_vi": "Đáp án đúng: '記事' (きじ).",
+            "vocabulary_ids": [
+              "ja-n3-media-04-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Lưu ý",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Trích dẫn tin đồn/báo chí 〜によると〜そうだ",
+            "pattern": "ニュースに よると、来月から 値上がりする そうです。",
+            "note_vi": "Dùng khi thuật lại thông tin nghe/đọc từ nguồn đáng tin."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại thực tế: News, Social Media & Opinions",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "今朝の ニュース、見ましたか。SNSの 影響に ついての 記事でした。",
+            "pronunciation": "kesa no nyuusu, mimashita ka. SNS no eikyou ni tsuite no kiji deshita.",
+            "translation_vi": "Bạn xem tin sáng nay chưa? Bài báo về ảnh hưởng của mạng xã hội đấy."
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "はい、読みました。便利な 一方で、間違った 情報も すぐ 広がりますね。",
+            "pronunciation": "hai, yomimashita. benri na ippou de, machigatta jouhou mo sugu hirogarimasu ne.",
+            "translation_vi": "Rồi, tôi đọc rồi. Tiện thật đấy nhưng tin sai cũng lan rất nhanh nhỉ."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "信頼できる ソースか 確認する ことが 大切ですよね。",
+            "pronunciation": "shinrai dekiru soosu ka kakunin suru koto ga taisetsu desu yo ne.",
+            "translation_vi": "Kiểm tra xem có phải nguồn đáng tin không quan trọng thật."
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "まったく 賛成です。気をつけて 使いたいと 思います。",
+            "pronunciation": "mattaku sansei desu. ki o tsukete tsukaitai to omoimasu.",
+            "translation_vi": "Tôi hoàn toàn tán thành. Tôi cũng muốn sử dụng cẩn thận hơn."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Polyglot Voice Studio Japanese expansion pack (JLPT reference — not official exam list)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}

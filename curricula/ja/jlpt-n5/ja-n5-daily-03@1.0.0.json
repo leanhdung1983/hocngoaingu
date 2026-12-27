@@ -1,0 +1,386 @@
+{
+  "lesson_id": "ja-n5-daily-03",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "N5",
+  "is_internal_level": false,
+  "topic": "Daily Routine",
+  "title": "Sinh hoạt hằng ngày và thói quen (毎日の生活)",
+  "estimated_minutes": 20,
+  "can_do": [
+    "Kể lại lịch trình một ngày từ sáng đến tối với mốc thời gian cụ thể.",
+    "Sử dụng thành thạo các trợ từ に, を, で, へ trong sinh hoạt."
+  ],
+  "skills": [
+    "vocabulary",
+    "listening",
+    "pronunciation",
+    "speaking",
+    "interaction"
+  ],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "ja-n5-daily-03-v01",
+      "term": "起きます",
+      "meaning_vi": "thức dậy",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "おきます",
+        "romaji": "okimasu",
+        "notes": "Động từ nhóm 2."
+      },
+      "examples": [
+        {
+          "text": "まいあさ ろくじに 起きます。",
+          "translation_vi": "Sáng nào tôi cũng dậy lúc 6 giờ."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-daily-03-v02",
+      "term": "寝ます",
+      "meaning_vi": "đi ngủ",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "ねます",
+        "romaji": "nemasu",
+        "notes": "Trái nghĩa với 起きます."
+      },
+      "examples": [
+        {
+          "text": "じゅういちじに 寝ます。",
+          "translation_vi": "Tôi đi ngủ lúc 11 giờ."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-daily-03-v03",
+      "term": "朝ごはん",
+      "meaning_vi": "bữa sáng",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "あさごはん",
+        "romaji": "asagohan",
+        "notes": "ごはん cũng có nghĩa là cơm."
+      },
+      "examples": [
+        {
+          "text": "朝ごはんを たべます。",
+          "translation_vi": "Tôi ăn bữa sáng."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-daily-03-v04",
+      "term": "食べます",
+      "meaning_vi": "ăn",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "たべます",
+        "romaji": "tabemasu",
+        "notes": "Tân ngữ đi với trợ từ を."
+      },
+      "examples": [
+        {
+          "text": "パンと たまごを 食べます。",
+          "translation_vi": "Tôi ăn bánh mì và trứng."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-daily-03-v05",
+      "term": "飲みます",
+      "meaning_vi": "uống",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "のみます",
+        "romaji": "nomimasu",
+        "notes": "Nhóm 1 → thể て là のんで."
+      },
+      "examples": [
+        {
+          "text": "まいにち コーヒーを 飲みます。",
+          "translation_vi": "Tôi uống cà phê mỗi ngày."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-daily-03-v06",
+      "term": "行きます",
+      "meaning_vi": "đi",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "いきます",
+        "romaji": "ikimasu",
+        "notes": "Ngoại lệ thể て: いって."
+      },
+      "examples": [
+        {
+          "text": "でんしゃで かいしゃへ 行きます。",
+          "translation_vi": "Tôi đi công ty bằng tàu điện."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-daily-03-v07",
+      "term": "帰ります",
+      "meaning_vi": "trở về (nhà)",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "かえります",
+        "romaji": "kaerimasu",
+        "notes": "Động từ nhóm 1."
+      },
+      "examples": [
+        {
+          "text": "ろくじに いえへ 帰ります。",
+          "translation_vi": "Tôi về nhà lúc 6 giờ."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-daily-03-v08",
+      "term": "勉強します",
+      "meaning_vi": "học tập",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "べんきょうします",
+        "romaji": "benkyou shimasu",
+        "notes": "Tránh bẫy Hán-Việt: 勉強 là học, KHÔNG phải miễn cưỡng."
+      },
+      "examples": [
+        {
+          "text": "よる にほんごを 勉強します。",
+          "translation_vi": "Buổi tối tôi học tiếng Nhật."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-daily-03-v09",
+      "term": "毎日",
+      "meaning_vi": "mỗi ngày",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "まいにち",
+        "romaji": "mainichi",
+        "notes": "Không đi kèm trợ từ に."
+      },
+      "examples": [
+        {
+          "text": "毎日 うんどうします。",
+          "translation_vi": "Tôi tập thể dục mỗi ngày."
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "ja-n5-daily-03-v10",
+      "term": "シャワーを浴びます",
+      "meaning_vi": "tắm vòi sen",
+      "is_required": true,
+      "pronunciation": {
+        "kana": "シャワーをあびます",
+        "romaji": "shawaa o abimasu",
+        "notes": "Cụm động từ hay dùng ở N5."
+      },
+      "examples": [
+        {
+          "text": "よる シャワーを浴びます。",
+          "translation_vi": "Buổi tối tôi tắm vòi sen."
+        }
+      ],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    {
+      "step_id": "step-vocab-preview",
+      "title": "Học từ vựng",
+      "type": "vocabulary_preview",
+      "order": 0,
+      "required_for_unlock": true
+    },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-preview"
+        ],
+        "min_items_seen": 10
+      },
+      "payload": {
+        "pass_score": 80,
+        "shuffle_seed_supported": true,
+        "questions": [
+          {
+            "question_id": "ja-n5-daily-03-q1",
+            "kind": "listen_choose",
+            "prompt": "Nghe và chọn nghĩa đúng của '起きます'",
+            "options": [
+              {
+                "id": "a",
+                "label": "thức dậy"
+              },
+              {
+                "id": "b",
+                "label": "đi ngủ"
+              },
+              {
+                "id": "c",
+                "label": "bữa sáng"
+              }
+            ],
+            "correct_answer": "a",
+            "explanation_vi": "'起きます' (おきます) nghĩa là 'thức dậy'.",
+            "vocabulary_ids": [
+              "ja-n5-daily-03-v01"
+            ]
+          },
+          {
+            "question_id": "ja-n5-daily-03-q2",
+            "kind": "match_pairs",
+            "prompt": "Ghép từ tiếng Nhật với nghĩa tiếng Việt",
+            "options": [
+              {
+                "id": "p1",
+                "label": "寝ます"
+              },
+              {
+                "id": "p2",
+                "label": "朝ごはん"
+              },
+              {
+                "id": "p3",
+                "label": "食べます"
+              }
+            ],
+            "correct_answer": {
+              "寝ます": "đi ngủ",
+              "朝ごはん": "bữa sáng",
+              "食べます": "ăn"
+            },
+            "explanation_vi": "Ôn kỹ cách đọc kana và nghĩa ngữ cảnh của nhóm từ trọng tâm.",
+            "vocabulary_ids": [
+              "ja-n5-daily-03-v02",
+              "ja-n5-daily-03-v03",
+              "ja-n5-daily-03-v04"
+            ]
+          },
+          {
+            "question_id": "ja-n5-daily-03-q3",
+            "kind": "fill_blank",
+            "prompt": "Gõ lại từ tiếng Nhật có nghĩa 'thức dậy': ___",
+            "correct_answer": "起きます",
+            "explanation_vi": "Đáp án đúng: '起きます' (おきます).",
+            "vocabulary_ids": [
+              "ja-n5-daily-03-v01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-grammar",
+      "title": "Ngữ pháp & Lưu ý",
+      "type": "grammar",
+      "order": 2,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "points": [
+          {
+            "title": "Trợ từ に (thời điểm) và を (tân ngữ)",
+            "pattern": "まいあさ しちじに おきます。/ あさごはんを たべます。",
+            "note_vi": "Không thêm に sau きょう, あした, まいにち, まいあさ."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": {
+        "requires_step_ids": [
+          "step-vocab-checkpoint"
+        ],
+        "checkpoint_min_score": 80
+      },
+      "payload": {
+        "scenario": "Hội thoại thực tế: Daily Routine",
+        "roles": {
+          "A": "Người A",
+          "B": "Người B"
+        },
+        "turns": [
+          {
+            "turn_id": "t1",
+            "speaker": "A",
+            "text": "まいあさ なんじに 起きますか。",
+            "pronunciation": "maiasa nanji ni okimasu ka.",
+            "translation_vi": "Mỗi sáng bạn dậy lúc mấy giờ?"
+          },
+          {
+            "turn_id": "t2",
+            "speaker": "B",
+            "text": "ろくじはんに 起きます。それから 朝ごはんを 食べます。",
+            "pronunciation": "rokujihan ni okimasu. sorekara asagohan o tabemasu.",
+            "translation_vi": "Tôi dậy lúc 6 giờ rưỡi. Sau đó tôi ăn sáng."
+          },
+          {
+            "turn_id": "t3",
+            "speaker": "A",
+            "text": "よるは なにを しますか。",
+            "pronunciation": "yoru wa nani o shimasu ka.",
+            "translation_vi": "Buổi tối bạn làm gì?"
+          },
+          {
+            "turn_id": "t4",
+            "speaker": "B",
+            "text": "いちじかん にほんごを 勉強して、じゅういちじに 寝ます。",
+            "pronunciation": "ichijikan nihongo o benkyou shite, juuichiji ni nemasu.",
+            "translation_vi": "Tôi học tiếng Nhật 1 tiếng rồi đi ngủ lúc 11 giờ."
+          }
+        ]
+      }
+    },
+    {
+      "step_id": "step-summary",
+      "title": "Tổng kết & lịch ôn",
+      "type": "summary",
+      "order": 4,
+      "required_for_unlock": false
+    }
+  ],
+  "content_review_status": "draft",
+  "source": [
+    {
+      "name": "Polyglot Voice Studio Japanese expansion pack (JLPT reference — not official exam list)",
+      "license": "internal-draft",
+      "accessed_at": "2026-12-27"
+    }
+  ]
+}
