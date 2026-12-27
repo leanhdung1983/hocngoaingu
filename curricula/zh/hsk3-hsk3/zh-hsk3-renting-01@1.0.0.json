@@ -1,0 +1,68 @@
+{
+  "lesson_id": "zh-hsk3-renting-01",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "zh",
+  "locale": "zh-CN",
+  "framework": "HSK",
+  "framework_version": "3.0",
+  "level": "HSK3",
+  "is_internal_level": false,
+  "topic": "Housing & Daily Life",
+  "title": "Thuê nhà và so sánh điều kiện (租房子)",
+  "estimated_minutes": 22,
+  "can_do": [
+    "Mô tả vị trí, tiện ích và giá thuê nhà bằng câu so sánh 比.",
+    "Hỏi điều kiện hợp đồng thuê đơn giản."
+  ],
+  "skills": ["vocabulary", "listening", "pronunciation", "speaking", "interaction"],
+  "vocabulary_set": [
+    { "vocabulary_id": "zh-hsk3-rnt-001", "term": "附近", "meaning_vi": "gần đây, lân cận", "part_of_speech": "noun", "is_required": true, "pronunciation": { "pinyin": "fùjìn", "tone_pattern": "4-4", "notes": "Hán-Việt: phụ cận." }, "examples": [{ "text": "地铁站附近有超市吗？", "translation_vi": "Gần ga tàu điện ngầm có siêu thị không?" }], "review_status": "draft" },
+    { "vocabulary_id": "zh-hsk3-rnt-002", "term": "方便", "meaning_vi": "thuận tiện", "part_of_speech": "adjective", "is_required": true, "pronunciation": { "pinyin": "fāngbiàn", "tone_pattern": "1-4", "notes": "Hán-Việt: phương tiện (ở đây nghĩa là tiện lợi)." }, "examples": [{ "text": "这里交通很方便。", "translation_vi": "Giao thông ở đây rất thuận tiện." }], "review_status": "draft" },
+    { "vocabulary_id": "zh-hsk3-rnt-003", "term": "环境", "meaning_vi": "môi trường, không gian sống", "part_of_speech": "noun", "is_required": true, "pronunciation": { "pinyin": "huánjìng", "tone_pattern": "2-4", "notes": "Hán-Việt: hoàn cảnh." }, "examples": [{ "text": "小区环境很安静。", "translation_vi": "Môi trường khu chung cư rất yên tĩnh." }], "review_status": "draft" },
+    { "vocabulary_id": "zh-hsk3-rnt-004", "term": "安静", "meaning_vi": "yên tĩnh", "part_of_speech": "adjective", "is_required": true, "pronunciation": { "pinyin": "ānjìng", "tone_pattern": "1-4", "notes": "Hán-Việt: an tĩnh." }, "examples": [{ "text": "晚上这里很安静。", "translation_vi": "Buổi tối ở đây rất yên tĩnh." }], "review_status": "draft" },
+    { "vocabulary_id": "zh-hsk3-rnt-005", "term": "房租", "meaning_vi": "tiền thuê nhà", "part_of_speech": "noun", "is_required": true, "pronunciation": { "pinyin": "fángzū", "tone_pattern": "2-1", "notes": "Âm z không bật hơi." }, "examples": [{ "text": "每个月房租多少钱？", "translation_vi": "Tiền thuê nhà mỗi tháng bao nhiêu?" }], "review_status": "draft" },
+    { "vocabulary_id": "zh-hsk3-rnt-006", "term": "搬", "meaning_vi": "chuyển (nhà, đồ)", "part_of_speech": "verb", "is_required": true, "pronunciation": { "pinyin": "bān", "tone_pattern": "1", "notes": "Cụm quen thuộc: 搬家 (chuyển nhà)." }, "examples": [{ "text": "我打算下个月搬家。", "translation_vi": "Tôi dự định tháng sau chuyển nhà." }], "review_status": "draft" }
+  ],
+  "learning_flow": [
+    { "step_id": "step-vocab-preview", "title": "Học từ vựng", "type": "vocabulary_preview", "order": 0, "required_for_unlock": true },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-preview"], "min_items_seen": 6, "checkpoint_min_score": 80 },
+      "payload": {
+        "pass_score": 80,
+        "questions": [
+          { "question_id": "zh-hsk3-q1", "kind": "listen_choose", "prompt": "Chọn nghĩa của '房租'", "options": [{ "id": "a", "label": "tiền thuê nhà" }, { "id": "b", "label": "yên tĩnh" }, { "id": "c", "label": "lân cận" }], "correct_answer": "a", "explanation_vi": "房租 (fángzū) nghĩa là tiền thuê nhà.", "vocabulary_ids": ["zh-hsk3-rnt-005"] },
+          { "question_id": "zh-hsk3-q2", "kind": "match_pairs", "prompt": "Ghép từ với nghĩa", "options": [{ "id": "p1", "label": "附近" }, { "id": "p2", "label": "方便" }, { "id": "p3", "label": "环境" }], "correct_answer": { "附近": "gần đây, lân cận", "方便": "thuận tiện", "环境": "môi trường, không gian sống" }, "explanation_vi": "Chú ý 方便 trong tiếng Trung mang nghĩa 'tiện lợi'.", "vocabulary_ids": ["zh-hsk3-rnt-001", "zh-hsk3-rnt-002", "zh-hsk3-rnt-003"] },
+          { "question_id": "zh-hsk3-q3", "kind": "fill_blank", "prompt": "我下个月打算 ___ 家。", "correct_answer": "搬", "explanation_vi": "搬家 (bānjiā) là chuyển nhà.", "vocabulary_ids": ["zh-hsk3-rnt-006"] }
+        ]
+      }
+    },
+    { "step_id": "step-grammar", "title": "Câu so sánh A 比 B + Tính từ", "type": "grammar", "order": 2, "required_for_unlock": false, "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 }, "payload": { "points": [{ "title": "Tránh thêm 很 trong câu 比", "pattern": "这套房子比那套安静多了。", "note_vi": "Không nói '比...很安静'; dùng 多了 / 一点儿 để chỉ mức độ." }] } },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B xem nhà",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "payload": {
+        "scenario": "Trao đổi với chủ nhà về tiện ích và giá thuê.",
+        "roles": { "A": "Chủ nhà", "B": "Người thuê" },
+        "turns": [
+          { "turn_id": "t1", "speaker": "B", "text": "请问，这附近交通方便吗？", "translation_vi": "Xin hỏi, giao thông gần đây có thuận tiện không?" },
+          { "turn_id": "t2", "speaker": "A", "text": "很方便，离地铁站很近，而且环境也很安静。", "translation_vi": "Rất tiện, cách ga tàu điện rất gần, mà môi trường cũng yên tĩnh." },
+          { "turn_id": "t3", "speaker": "B", "text": "每个月房租是多少？", "translation_vi": "Tiền thuê nhà mỗi tháng bao nhiêu ạ?" },
+          { "turn_id": "t4", "speaker": "A", "text": "三千块，比附近别的房子便宜。", "translation_vi": "3.000 tệ, rẻ hơn các căn khác gần đây." }
+        ]
+      }
+    },
+    { "step_id": "step-summary", "title": "Tổng kết & lịch ôn", "type": "summary", "order": 4, "required_for_unlock": false }
+  ],
+  "content_review_status": "draft",
+  "source": [{ "name": "Polyglot Voice Studio internal sample draft (HSK 3.0 Level 3)", "license": "internal-draft", "accessed_at": "2026-12-27" }]
+}

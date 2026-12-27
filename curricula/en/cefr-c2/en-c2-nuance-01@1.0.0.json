@@ -1,0 +1,68 @@
+{
+  "lesson_id": "en-c2-nuance-01",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "en",
+  "locale": "en-US",
+  "framework": "CEFR",
+  "framework_version": "2020-companion",
+  "level": "C2",
+  "is_internal_level": false,
+  "topic": "Nuance, Register & Synthesis",
+  "title": "Navigating nuance and diplomatic register (Sắc thái & diễn đạt ngoại giao)",
+  "estimated_minutes": 40,
+  "can_do": [
+    "Phân biệt sắc thái tinh vi của từ đồng nghĩa và ngữ vực trang trọng.",
+    "Tổng hợp luận điểm trái chiều (mediation) một cách sắc sảo và khách quan."
+  ],
+  "skills": ["vocabulary", "listening", "pronunciation", "speaking", "interaction"],
+  "vocabulary_set": [
+    { "vocabulary_id": "en-c2-nua-001", "term": "nuance", "meaning_vi": "sắc thái tinh vi", "part_of_speech": "noun", "is_required": true, "pronunciation": { "ipa": "/ˈnuːɑːns/", "notes": "Nhấn âm 1 (US) hoặc âm 2 (một số giọng UK)." }, "examples": [{ "text": "Translating idioms requires sensitivity to nuance.", "translation_vi": "Dịch thành ngữ đòi hỏi sự nhạy cảm với sắc thái." }], "review_status": "draft" },
+    { "vocabulary_id": "en-c2-nua-002", "term": "pragmatic", "meaning_vi": "thực tế, thực dụng theo hướng tích cực", "part_of_speech": "adjective", "is_required": true, "pronunciation": { "ipa": "/præɡˈmætɪk/", "notes": "Nhấn âm 2: prag-MAT-ic." }, "examples": [{ "text": "The committee opted for a pragmatic compromise.", "translation_vi": "Ủy ban đã chọn một giải pháp dung hòa thực tế." }], "review_status": "draft" },
+    { "vocabulary_id": "en-c2-nua-003", "term": "ambiguous", "meaning_vi": "mơ hồ, có thể hiểu nhiều nghĩa", "part_of_speech": "adjective", "is_required": true, "pronunciation": { "ipa": "/æmˈbɪɡjuəs/", "notes": "Phân biệt với ambivalent (lưỡng lự, trái chiều cảm xúc)." }, "examples": [{ "text": "The clause was deliberately left ambiguous.", "translation_vi": "Điều khoản này cố ý để ngỏ đa nghĩa." }], "review_status": "draft" },
+    { "vocabulary_id": "en-c2-nua-004", "term": "underscores", "meaning_vi": "nhấn mạnh, làm nổi bật", "part_of_speech": "verb", "is_required": true, "pronunciation": { "ipa": "/ˌʌndərˈskɔːrz/", "notes": "Đồng nghĩa trang trọng hơn của highlights." }, "examples": [{ "text": "The finding underscores the urgency of reform.", "translation_vi": "Phát hiện này làm nổi bật tính cấp thiết của cải cách." }], "review_status": "draft" },
+    { "vocabulary_id": "en-c2-nua-005", "term": "caveat", "meaning_vi": "lưu ý/điều kiện giới hạn đi kèm", "part_of_speech": "noun", "is_required": true, "pronunciation": { "ipa": "/ˈkæviæt/", "notes": "Hay dùng khi trình bày số liệu hoặc kết luận." }, "examples": [{ "text": "I endorse the plan, with one important caveat.", "translation_vi": "Tôi ủng hộ kế hoạch, kèm theo một lưu ý quan trọng." }], "review_status": "draft" },
+    { "vocabulary_id": "en-c2-nua-006", "term": "ubiquitous", "meaning_vi": "phổ biến khắp nơi", "part_of_speech": "adjective", "is_required": true, "pronunciation": { "ipa": "/juːˈbɪkwɪtəs/", "notes": "Nhấn âm 2: u-BIQ-ui-tous." }, "examples": [{ "text": "Smartphones have become ubiquitous in modern life.", "translation_vi": "Điện thoại thông minh đã trở nên phổ biến khắp nơi." }], "review_status": "draft" }
+  ],
+  "learning_flow": [
+    { "step_id": "step-vocab-preview", "title": "Học từ vựng", "type": "vocabulary_preview", "order": 0, "required_for_unlock": true },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-preview"], "min_items_seen": 6, "checkpoint_min_score": 80 },
+      "payload": {
+        "pass_score": 80,
+        "questions": [
+          { "question_id": "en-c2-q1", "kind": "listen_choose", "prompt": "Chọn nghĩa của 'caveat'", "options": [{ "id": "a", "label": "lưu ý/điều kiện giới hạn" }, { "id": "b", "label": "phổ biến khắp nơi" }, { "id": "c", "label": "thực tế" }], "correct_answer": "a", "explanation_vi": "'Caveat' nêu điều kiện kèm theo một nhận định.", "vocabulary_ids": ["en-c2-nua-005"] },
+          { "question_id": "en-c2-q2", "kind": "match_pairs", "prompt": "Ghép từ với nghĩa", "options": [{ "id": "p1", "label": "nuance" }, { "id": "p2", "label": "ambiguous" }, { "id": "p3", "label": "ubiquitous" }], "correct_answer": { "nuance": "sắc thái tinh vi", "ambiguous": "mơ hồ, có thể hiểu nhiều nghĩa", "ubiquitous": "phổ biến khắp nơi" }, "explanation_vi": "Từ vựng diễn đạt tinh tế cấp C2.", "vocabulary_ids": ["en-c2-nua-001", "en-c2-nua-003", "en-c2-nua-006"] },
+          { "question_id": "en-c2-q3", "kind": "fill_blank", "prompt": "The finding ___ the need for transparency.", "correct_answer": "underscores", "explanation_vi": "'Underscores' mang sắc thái học thuật trang trọng.", "vocabulary_ids": ["en-c2-nua-004"] }
+        ]
+      }
+    },
+    { "step_id": "step-grammar", "title": "Nominalisation & understatement", "type": "grammar", "order": 2, "required_for_unlock": false, "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 }, "payload": { "points": [{ "title": "Chuyển động từ sang danh từ hóa", "pattern": "The implementation of stricter safeguards underscores our commitment.", "note_vi": "Tạo văn phong khách quan, cô đọng trong văn bản chính luận/học thuật." }] } },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B tọa đàm chuyên gia",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "payload": {
+        "scenario": "Bình luận về tác động của AI trong giáo dục ngôn ngữ.",
+        "roles": { "A": "Điều phối viên", "B": "Chuyên gia giáo dục" },
+        "turns": [
+          { "turn_id": "t1", "speaker": "A", "text": "With AI tutors becoming ubiquitous, do you think human teachers are still indispensable?", "translation_vi": "Khi gia sư AI ngày càng phổ biến khắp nơi, bạn có nghĩ giáo viên vẫn không thể thay thế không?" },
+          { "turn_id": "t2", "speaker": "B", "text": "I'd adopt a pragmatic stance: AI excels at drill, yet human nuance remains vital for genuine communication.", "translation_vi": "Tôi giữ quan điểm thực tế: AI giỏi ở phần luyện tập, nhưng sắc thái con người vẫn thiết yếu cho giao tiếp thật." },
+          { "turn_id": "t3", "speaker": "A", "text": "What caveat would you add for learners?", "translation_vi": "Bạn muốn bổ sung lưu ý nào cho người học?" },
+          { "turn_id": "t4", "speaker": "B", "text": "Avoid treating ambiguous automated scores as official proficiency benchmarks.", "translation_vi": "Đừng coi các điểm số tự động mơ hồ là thước đo năng lực chính thức." }
+        ]
+      }
+    },
+    { "step_id": "step-summary", "title": "Tổng kết & lịch ôn", "type": "summary", "order": 4, "required_for_unlock": false }
+  ],
+  "content_review_status": "draft",
+  "source": [{ "name": "Polyglot Voice Studio internal sample draft (CEFR C2)", "license": "internal-draft", "accessed_at": "2026-12-27" }]
+}

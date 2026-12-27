@@ -1,0 +1,68 @@
+{
+  "lesson_id": "zh-hsk4-pressure-01",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "zh",
+  "locale": "zh-CN",
+  "framework": "HSK",
+  "framework_version": "3.0",
+  "level": "HSK4",
+  "is_internal_level": false,
+  "topic": "Work & Stress Management",
+  "title": "Quản lý áp lực và hiệu suất (压力与效率)",
+  "estimated_minutes": 25,
+  "can_do": [
+    "Thảo luận nguyên nhân áp lực và cách điều chỉnh thói quen làm việc.",
+    "Luyện đọc/nghe khi ẩn Pinyin mặc định."
+  ],
+  "skills": ["vocabulary", "listening", "pronunciation", "speaking", "interaction"],
+  "vocabulary_set": [
+    { "vocabulary_id": "zh-hsk4-prs-001", "term": "压力", "meaning_vi": "áp lực", "part_of_speech": "noun", "is_required": true, "pronunciation": { "pinyin": "yālì", "tone_pattern": "1-4", "notes": "Hán-Việt: áp lực." }, "examples": [{ "text": "最近工作压力很大。", "translation_vi": "Gần đây áp lực công việc rất lớn." }], "review_status": "draft" },
+    { "vocabulary_id": "zh-hsk4-prs-002", "term": "紧张", "meaning_vi": "hồi hộp, căng thẳng", "part_of_speech": "adjective", "is_required": true, "pronunciation": { "pinyin": "jǐnzhāng", "tone_pattern": "3-1", "notes": "Lưu ý bẫy Hán-Việt: 紧张 ≠ 'khẩn trương' (nhanh lên) mà là lo lắng/căng thẳng!" }, "examples": [{ "text": "面试前我有点儿紧张。", "translation_vi": "Trước khi phỏng vấn tôi hơi hồi hộp." }], "review_status": "draft" },
+    { "vocabulary_id": "zh-hsk4-prs-003", "term": "安排", "meaning_vi": "sắp xếp, bố trí", "part_of_speech": "verb", "is_required": true, "pronunciation": { "pinyin": "ānpái", "tone_pattern": "1-2", "notes": "Collocation: 安排时间 (sắp xếp thời gian)." }, "examples": [{ "text": "我们要合理安排时间。", "translation_vi": "Chúng ta cần sắp xếp thời gian hợp lý." }], "review_status": "draft" },
+    { "vocabulary_id": "zh-hsk4-prs-004", "term": "效率", "meaning_vi": "hiệu suất", "part_of_speech": "noun", "is_required": true, "pronunciation": { "pinyin": "xiàolǜ", "tone_pattern": "4-4", "notes": "Chú ý nguyên âm ü ở 率 (lǜ)." }, "examples": [{ "text": "休息好能提高效率。", "translation_vi": "Nghỉ ngơi tốt có thể nâng cao hiệu suất." }], "review_status": "draft" },
+    { "vocabulary_id": "zh-hsk4-prs-005", "term": "坚持", "meaning_vi": "kiên trì", "part_of_speech": "verb", "is_required": true, "pronunciation": { "pinyin": "jiānchí", "tone_pattern": "1-2", "notes": "Hán-Việt: kiên trì." }, "examples": [{ "text": "只要坚持，就能进步。", "translation_vi": "Chỉ cần kiên trì là sẽ tiến bộ." }], "review_status": "draft" },
+    { "vocabulary_id": "zh-hsk4-prs-006", "term": "放松", "meaning_vi": "thư giãn, thả lỏng", "part_of_speech": "verb", "is_required": true, "pronunciation": { "pinyin": "fàngsōng", "tone_pattern": "4-1", "notes": "Trái nghĩa với 紧张." }, "examples": [{ "text": "下班后记得放松一下。", "translation_vi": "Sau giờ làm nhớ thư giãn một chút." }], "review_status": "draft" }
+  ],
+  "learning_flow": [
+    { "step_id": "step-vocab-preview", "title": "Học từ vựng", "type": "vocabulary_preview", "order": 0, "required_for_unlock": true },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-preview"], "min_items_seen": 6, "checkpoint_min_score": 80 },
+      "payload": {
+        "pass_score": 80,
+        "questions": [
+          { "question_id": "zh-hsk4-q1", "kind": "listen_choose", "prompt": "Chọn nghĩa đúng của '紧张'", "options": [{ "id": "a", "label": "hồi hộp, căng thẳng" }, { "id": "b", "label": "nhanh chóng" }, { "id": "c", "label": "hiệu suất" }], "correct_answer": "a", "explanation_vi": "Tránh nhầm với nghĩa tiếng Việt của 'khẩn trương'!", "vocabulary_ids": ["zh-hsk4-prs-002"] },
+          { "question_id": "zh-hsk4-q2", "kind": "match_pairs", "prompt": "Ghép từ với nghĩa", "options": [{ "id": "p1", "label": "压力" }, { "id": "p2", "label": "安排" }, { "id": "p3", "label": "放松" }], "correct_answer": { "压力": "áp lực", "安排": "sắp xếp, bố trí", "放松": "thư giãn, thả lỏng" }, "explanation_vi": "Từ khóa thiết yếu của HSK 4.", "vocabulary_ids": ["zh-hsk4-prs-001", "zh-hsk4-prs-003", "zh-hsk4-prs-006"] },
+          { "question_id": "zh-hsk4-q3", "kind": "fill_blank", "prompt": "提高工作 ___ (nâng cao hiệu suất).", "correct_answer": "效率", "explanation_vi": "效率 (xiàolǜ) nghĩa là hiệu suất.", "vocabulary_ids": ["zh-hsk4-prs-004"] }
+        ]
+      }
+    },
+    { "step_id": "step-grammar", "title": "Cấu trúc 只要……就……", "type": "grammar", "order": 2, "required_for_unlock": false, "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 }, "payload": { "points": [{ "title": "Điều kiện đủ: 只要……就……", "pattern": "只要合理安排时间，效率就会提高。", "note_vi": "Nghĩa là 'chỉ cần ... thì ...'." }] } },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B chia sẻ kinh nghiệm",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "payload": {
+        "scenario": "Đồng nghiệp khuyên cách giảm căng thẳng trước dự án lớn.",
+        "roles": { "A": "Đồng nghiệp", "B": "Bạn" },
+        "turns": [
+          { "turn_id": "t1", "speaker": "A", "text": "你看起来有点儿紧张，是不是工作压力太大了？", "translation_vi": "Trông bạn hơi căng thẳng, có phải áp lực công việc lớn quá không?" },
+          { "turn_id": "t2", "speaker": "B", "text": "是的，任务很多，我担心做不完。", "translation_vi": "Đúng vậy, nhiều việc quá, tôi lo làm không kịp." },
+          { "turn_id": "t3", "speaker": "A", "text": "别着急，先安排好顺序，晚上也记得放松。", "translation_vi": "Đừng vội, cứ sắp xếp thứ tự trước, buổi tối nhớ thư giãn." },
+          { "turn_id": "t4", "speaker": "B", "text": "谢谢！只要坚持这个习惯，效率肯定会提高。", "translation_vi": "Cảm ơn! Chỉ cần kiên trì thói quen này, hiệu suất chắc chắn sẽ tăng." }
+        ]
+      }
+    },
+    { "step_id": "step-summary", "title": "Tổng kết & lịch ôn", "type": "summary", "order": 4, "required_for_unlock": false }
+  ],
+  "content_review_status": "draft",
+  "source": [{ "name": "Polyglot Voice Studio internal sample draft (HSK 3.0 Level 4)", "license": "internal-draft", "accessed_at": "2026-12-27" }]
+}

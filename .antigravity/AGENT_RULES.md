@@ -25,3 +25,4 @@
 22. Implement the reference HTML's useful capabilities (language switch, level filters, lesson progress, vocabulary cards/audio, pronunciation/transcript/translation toggles, roleplay A/B, text fallback, tutor, listening quiz) as production modules; do not copy its heuristic scoring or treat browser speech APIs as universal.
 23. Do not call scripted sample dialogue an AI Tutor. AI Tutor requires backend provider integration, guardrails, quota, error handling and clear offline fallback.
 24. Never label JLPT as N6. Use N5–N1; Pre-N5 may exist only as an internal pre-course label. Version the selected HSK curriculum explicitly.
+25. After completing each design/implementation task and verifying that all relevant checks/tests/builds pass, automatically commit and push the changes to GitHub (`origin main`) without waiting for a separate push request (never force-push or commit secrets/temp `data/`).

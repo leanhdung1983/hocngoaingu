@@ -1,0 +1,68 @@
+{
+  "lesson_id": "zh-hsk5-innovation-01",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "zh",
+  "locale": "zh-CN",
+  "framework": "HSK",
+  "framework_version": "3.0",
+  "level": "HSK5",
+  "is_internal_level": false,
+  "topic": "Technology & Society",
+  "title": "Đổi mới sáng tạo và thích ứng (创新与适应)",
+  "estimated_minutes": 28,
+  "can_do": [
+    "Trình bày lợi ích và hạn chế của công nghệ trong đời sống hiện đại.",
+    "Sử dụng liên từ văn viết (尽管 / 然而 / 因此) mạch lạc."
+  ],
+  "skills": ["vocabulary", "listening", "pronunciation", "speaking", "interaction"],
+  "vocabulary_set": [
+    { "vocabulary_id": "zh-hsk5-inn-001", "term": "创新", "meaning_vi": "đổi mới sáng tạo", "part_of_speech": "verb", "is_required": true, "pronunciation": { "pinyin": "chuàngxīn", "tone_pattern": "4-1", "notes": "Âm ch uốn lưỡi bật hơi." }, "examples": [{ "text": "企业需要不断创新。", "translation_vi": "Doanh nghiệp cần không ngừng đổi mới." }], "review_status": "draft" },
+    { "vocabulary_id": "zh-hsk5-inn-002", "term": "适应", "meaning_vi": "thích ứng", "part_of_speech": "verb", "is_required": true, "pronunciation": { "pinyin": "shìyìng", "tone_pattern": "4-4", "notes": "Hán-Việt: thích ứng." }, "examples": [{ "text": "我们需要学会适应变化。", "translation_vi": "Chúng ta cần học cách thích ứng với thay đổi." }], "review_status": "draft" },
+    { "vocabulary_id": "zh-hsk5-inn-003", "term": "趋势", "meaning_vi": "xu hướng", "part_of_speech": "noun", "is_required": true, "pronunciation": { "pinyin": "qūshì", "tone_pattern": "1-4", "notes": "Hán-Việt: xu thế." }, "examples": [{ "text": "远程办公成为新趋势。", "translation_vi": "Làm việc từ xa trở thành xu hướng mới." }], "review_status": "draft" },
+    { "vocabulary_id": "zh-hsk5-inn-004", "term": "明显", "meaning_vi": "rõ rệt, rõ ràng", "part_of_speech": "adjective", "is_required": true, "pronunciation": { "pinyin": "míngxiǎn", "tone_pattern": "2-3", "notes": "Hán-Việt: minh hiển." }, "examples": [{ "text": "他的口语有明显进步。", "translation_vi": "Khẩu ngữ của anh ấy tiến bộ rõ rệt." }], "review_status": "draft" },
+    { "vocabulary_id": "zh-hsk5-inn-005", "term": "平衡", "meaning_vi": "cân bằng", "part_of_speech": "noun", "is_required": true, "pronunciation": { "pinyin": "pínghéng", "tone_pattern": "2-2", "notes": "Hán-Việt: bình hành / cân bằng." }, "examples": [{ "text": "保持工作与生活的平衡。", "translation_vi": "Giữ cân bằng giữa công việc và cuộc sống." }], "review_status": "draft" },
+    { "vocabulary_id": "zh-hsk5-inn-006", "term": "一举两得", "meaning_vi": "một công đôi việc (thành ngữ)", "part_of_speech": "idiom", "is_required": true, "pronunciation": { "pinyin": "yì jǔ liǎng dé", "tone_pattern": "4-3-3-2", "notes": "Thành ngữ 4 chữ thông dụng HSK 5." }, "examples": [{ "text": "骑车上班既省钱又锻炼身体，一举两得。", "translation_vi": "Đạp xe đi làm vừa tiết kiệm vừa rèn sức khỏe, một công đôi việc." }], "review_status": "draft" }
+  ],
+  "learning_flow": [
+    { "step_id": "step-vocab-preview", "title": "Học từ vựng", "type": "vocabulary_preview", "order": 0, "required_for_unlock": true },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-preview"], "min_items_seen": 6, "checkpoint_min_score": 80 },
+      "payload": {
+        "pass_score": 80,
+        "questions": [
+          { "question_id": "zh-hsk5-q1", "kind": "listen_choose", "prompt": "Chọn nghĩa của '趋势'", "options": [{ "id": "a", "label": "xu hướng" }, { "id": "b", "label": "cân bằng" }, { "id": "c", "label": "thích ứng" }], "correct_answer": "a", "explanation_vi": "趋势 (qūshì) nghĩa là xu hướng phát triển.", "vocabulary_ids": ["zh-hsk5-inn-003"] },
+          { "question_id": "zh-hsk5-q2", "kind": "match_pairs", "prompt": "Ghép từ với nghĩa", "options": [{ "id": "p1", "label": "创新" }, { "id": "p2", "label": "明显" }, { "id": "p3", "label": "一举两得" }], "correct_answer": { "创新": "đổi mới sáng tạo", "明显": "rõ rệt, rõ ràng", "一举两得": "một công đôi việc (thành ngữ)" }, "explanation_vi": "Thành ngữ 一举两得 giúp câu văn sinh động hơn.", "vocabulary_ids": ["zh-hsk5-inn-001", "zh-hsk5-inn-004", "zh-hsk5-inn-006"] },
+          { "question_id": "zh-hsk5-q3", "kind": "fill_blank", "prompt": "我们要学会 ___ 新的环境。", "correct_answer": "适应", "explanation_vi": "适应 (shìyìng) là thích ứng với hoàn cảnh mới.", "vocabulary_ids": ["zh-hsk5-inn-002"] }
+        ]
+      }
+    },
+    { "step_id": "step-grammar", "title": "Cấu trúc nhượng bộ 尽管……，然而……", "type": "grammar", "order": 2, "required_for_unlock": false, "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 }, "payload": { "points": [{ "title": "Văn viết trang trọng", "pattern": "尽管初期投入较高，然而长期效果非常明显。", "note_vi": "然而 thường dùng ở ngữ cảnh viết/phỏng vấn hơn 但是." }] } },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B phỏng vấn xu hướng",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "payload": {
+        "scenario": "Trao đổi về xu hướng làm việc linh hoạt.",
+        "roles": { "A": "Phóng viên", "B": "Chuyên gia nhân sự" },
+        "turns": [
+          { "turn_id": "t1", "speaker": "A", "text": "您怎么看远程办公这一新趋势？", "translation_vi": "Ông/bà đánh giá thế nào về xu hướng làm việc từ xa?" },
+          { "turn_id": "t2", "speaker": "B", "text": "它带来了明显的灵活性，帮助员工保持工作与生活的平衡。", "translation_vi": "Nó mang lại sự linh hoạt rõ rệt, giúp nhân viên cân bằng công việc và cuộc sống." },
+          { "turn_id": "t3", "speaker": "A", "text": "企业应该如何适应？", "translation_vi": "Doanh nghiệp nên thích ứng ra sao?" },
+          { "turn_id": "t4", "speaker": "B", "text": "通过工具创新和目标管理，既降成本又提效率，一举两得。", "translation_vi": "Thông qua đổi mới công cụ và quản lý mục tiêu, vừa giảm chi phí vừa tăng hiệu suất, một công đôi việc." }
+        ]
+      }
+    },
+    { "step_id": "step-summary", "title": "Tổng kết & lịch ôn", "type": "summary", "order": 4, "required_for_unlock": false }
+  ],
+  "content_review_status": "draft",
+  "source": [{ "name": "Polyglot Voice Studio internal sample draft (HSK 3.0 Level 5)", "license": "internal-draft", "accessed_at": "2026-12-27" }]
+}

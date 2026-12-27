@@ -1,0 +1,68 @@
+{
+  "lesson_id": "zh-hsk8-policy-01",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "zh",
+  "locale": "zh-CN",
+  "framework": "HSK",
+  "framework_version": "3.0",
+  "level": "HSK8",
+  "is_internal_level": false,
+  "topic": "Policy & Public Commentary (HSK 7–9)",
+  "title": "Bình luận chính sách và chuyển đổi số (治理与变革)",
+  "estimated_minutes": 38,
+  "can_do": [
+    "Phân tích chính sách bằng ngôn ngữ báo chí và chính luận cao cấp.",
+    "Sử dụng cụm 4 chữ và cấu trúc song song chuẩn xác."
+  ],
+  "skills": ["vocabulary", "listening", "pronunciation", "speaking", "interaction"],
+  "vocabulary_set": [
+    { "vocabulary_id": "zh-hsk8-pol-001", "term": "治理", "meaning_vi": "quản trị (xã hội/hệ thống)", "part_of_speech": "verb", "is_required": true, "pronunciation": { "pinyin": "zhìlǐ", "tone_pattern": "4-3", "notes": "Hán-Việt: trị lý." }, "examples": [{ "text": "提升数据治理能力。", "translation_vi": "Nâng cao năng lực quản trị dữ liệu." }], "review_status": "draft" },
+    { "vocabulary_id": "zh-hsk8-pol-002", "term": "统筹", "meaning_vi": "điều phối tổng thể", "part_of_speech": "verb", "is_required": true, "pronunciation": { "pinyin": "tǒngchóu", "tone_pattern": "3-2", "notes": "Collocation: 统筹规划 (quy hoạch tổng thể)." }, "examples": [{ "text": "必须统筹安全与发展。", "translation_vi": "Phải điều phối tổng thể giữa an toàn và phát triển." }], "review_status": "draft" },
+    { "vocabulary_id": "zh-hsk8-pol-003", "term": "落实", "meaning_vi": "triển khai thực chất", "part_of_speech": "verb", "is_required": true, "pronunciation": { "pinyin": "luòshí", "tone_pattern": "4-2", "notes": "Dùng nhiều trong nghị quyết/kế hoạch." }, "examples": [{ "text": "确保各项措施落实到位。", "translation_vi": "Đảm bảo mọi biện pháp được triển khai đến nơi đến chốn." }], "review_status": "draft" },
+    { "vocabulary_id": "zh-hsk8-pol-004", "term": "滞后", "meaning_vi": "chậm trễ, tụt hậu so với thực tế", "part_of_speech": "verb", "is_required": true, "pronunciation": { "pinyin": "zhìhòu", "tone_pattern": "4-4", "notes": "Hán-Việt: trệ hậu." }, "examples": [{ "text": "法规更新不能滞后于技术发展。", "translation_vi": "Cập nhật quy định không được chậm hơn sự phát triển công nghệ." }], "review_status": "draft" },
+    { "vocabulary_id": "zh-hsk8-pol-005", "term": "弊端", "meaning_vi": "bất cập, mặt trái", "part_of_speech": "noun", "is_required": true, "pronunciation": { "pinyin": "bìduān", "tone_pattern": "4-1", "notes": "Hán-Việt: tệ đoan." }, "examples": [{ "text": "这项旧制度显露出不少弊端。", "translation_vi": "Chế độ cũ này bộc lộ không ít bất cập." }], "review_status": "draft" },
+    { "vocabulary_id": "zh-hsk8-pol-006", "term": "循序渐进", "meaning_vi": "tuần tự từng bước (thành ngữ)", "part_of_speech": "idiom", "is_required": true, "pronunciation": { "pinyin": "xún xù jiàn jìn", "tone_pattern": "2-4-4-4", "notes": "Thành ngữ chuẩn trong văn phong hoạch định." }, "examples": [{ "text": "制度改革应当循序渐进。", "translation_vi": "Cải cách thể chế cần tiến hành tuần tự từng bước." }], "review_status": "draft" }
+  ],
+  "learning_flow": [
+    { "step_id": "step-vocab-preview", "title": "Học từ vựng", "type": "vocabulary_preview", "order": 0, "required_for_unlock": true },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-preview"], "min_items_seen": 6, "checkpoint_min_score": 80 },
+      "payload": {
+        "pass_score": 80,
+        "questions": [
+          { "question_id": "zh-hsk8-q1", "kind": "listen_choose", "prompt": "Chọn nghĩa của '滞后'", "options": [{ "id": "a", "label": "chậm trễ, tụt hậu" }, { "id": "b", "label": "điều phối tổng thể" }, { "id": "c", "label": "triển khai thực chất" }], "correct_answer": "a", "explanation_vi": "滞后 (zhìhòu) nghĩa là chậm nhịp so với diễn biến thực tế.", "vocabulary_ids": ["zh-hsk8-pol-004"] },
+          { "question_id": "zh-hsk8-q2", "kind": "match_pairs", "prompt": "Ghép từ với nghĩa", "options": [{ "id": "p1", "label": "治理" }, { "id": "p2", "label": "弊端" }, { "id": "p3", "label": "循序渐进" }], "correct_answer": { "治理": "quản trị (xã hội/hệ thống)", "弊端": "bất cập, mặt trái", "循序渐进": "tuần tự từng bước (thành ngữ)" }, "explanation_vi": "Từ vựng chính luận cao cấp HSK 8.", "vocabulary_ids": ["zh-hsk8-pol-001", "zh-hsk8-pol-005", "zh-hsk8-pol-006"] },
+          { "question_id": "zh-hsk8-q3", "kind": "fill_blank", "prompt": "确保措施 ___ 到位。", "correct_answer": "落实", "explanation_vi": "落实到位: thực hiện thực chất và đầy đủ.", "vocabulary_ids": ["zh-hsk8-pol-003"] }
+        ]
+      }
+    },
+    { "step_id": "step-grammar", "title": "Cấu trúc 既要……，又要…… (song song chính luận)", "type": "grammar", "order": 2, "required_for_unlock": false, "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 }, "payload": { "points": [{ "title": "Cân đối hai vế", "pattern": "既要纠正原有弊端，又要避免监管滞后。", "note_vi": "Tạo cấu trúc đối xứng chặt chẽ trong bài bình luận." }] } },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B diễn đàn chính sách",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "payload": {
+        "scenario": "Bình luận việc quản trị dữ liệu và lộ trình triển khai.",
+        "roles": { "A": "Chuyên gia bình luận", "B": "Người điều phối" },
+        "turns": [
+          { "turn_id": "t1", "speaker": "B", "text": "当前数字治理最大的难题是什么？", "translation_vi": "Khó khăn lớn nhất của quản trị số hiện nay là gì?" },
+          { "turn_id": "t2", "speaker": "A", "text": "规范往往滞后于实践，容易暴露出安全弊端。", "translation_vi": "Quy phạm thường chậm hơn thực tiễn, dễ bộc lộ bất cập bảo mật." },
+          { "turn_id": "t3", "speaker": "B", "text": "那推进节奏应该如何把握？", "translation_vi": "Vậy nhịp độ thúc đẩy nên nắm bắt ra sao?" },
+          { "turn_id": "t4", "speaker": "A", "text": "须统筹各方资源，循序渐进地把政策落实到位。", "translation_vi": "Cần điều phối tổng thể các nguồn lực, triển khai chính sách tuần tự từng bước." }
+        ]
+      }
+    },
+    { "step_id": "step-summary", "title": "Tổng kết & lịch ôn", "type": "summary", "order": 4, "required_for_unlock": false }
+  ],
+  "content_review_status": "draft",
+  "source": [{ "name": "Polyglot Voice Studio internal sample draft (HSK 3.0 Level 8)", "license": "internal-draft", "accessed_at": "2026-12-27" }]
+}

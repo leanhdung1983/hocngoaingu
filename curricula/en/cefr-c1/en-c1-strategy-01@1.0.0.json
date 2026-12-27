@@ -1,0 +1,68 @@
+{
+  "lesson_id": "en-c1-strategy-01",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "en",
+  "locale": "en-US",
+  "framework": "CEFR",
+  "framework_version": "2020-companion",
+  "level": "C1",
+  "is_internal_level": false,
+  "topic": "Academic & Strategic Analysis",
+  "title": "Evaluating trade-offs and systemic impact (Đánh giá đánh đổi chiến lược)",
+  "estimated_minutes": 35,
+  "can_do": [
+    "Lập luận mạch lạc về sự đánh đổi (trade-offs) và tác động dài hạn.",
+    "Sử dụng từ vựng học thuật/chiến lược chính xác ngữ vực."
+  ],
+  "skills": ["vocabulary", "listening", "pronunciation", "speaking", "interaction"],
+  "vocabulary_set": [
+    { "vocabulary_id": "en-c1-str-001", "term": "trade-off", "meaning_vi": "sự đánh đổi", "part_of_speech": "noun", "is_required": true, "pronunciation": { "ipa": "/ˈtreɪd ɔːf/", "notes": "Nhấn mạnh từ đầu." }, "examples": [{ "text": "Every architecture involves a trade-off between speed and flexibility.", "translation_vi": "Mọi kiến trúc đều có sự đánh đổi giữa tốc độ và sự linh hoạt." }], "review_status": "draft" },
+    { "vocabulary_id": "en-c1-str-002", "term": "sustainable", "meaning_vi": "bền vững", "part_of_speech": "adjective", "is_required": true, "pronunciation": { "ipa": "/səˈsteɪnəbəl/", "notes": "Nhấn âm 2: sus-TAIN-a-ble." }, "examples": [{ "text": "Short-term cuts are rarely sustainable.", "translation_vi": "Cắt giảm ngắn hạn hiếm khi bền vững." }], "review_status": "draft" },
+    { "vocabulary_id": "en-c1-str-003", "term": "implication", "meaning_vi": "hệ lụy, hàm ý", "part_of_speech": "noun", "is_required": true, "pronunciation": { "ipa": "/ˌɪmplɪˈkeɪʃən/", "notes": "Nhấn chính ở -CA-." }, "examples": [{ "text": "We must weigh the long-term implications.", "translation_vi": "Chúng ta phải cân nhắc các hệ lụy dài hạn." }], "review_status": "draft" },
+    { "vocabulary_id": "en-c1-str-004", "term": "mitigate", "meaning_vi": "giảm thiểu (rủi ro)", "part_of_speech": "verb", "is_required": true, "pronunciation": { "ipa": "/ˈmɪtɪɡeɪt/", "notes": "Collocation phổ biến: mitigate risk." }, "examples": [{ "text": "Redundancy helps mitigate operational risk.", "translation_vi": "Dự phòng giúp giảm thiểu rủi ro vận hành." }], "review_status": "draft" },
+    { "vocabulary_id": "en-c1-str-005", "term": "coherent", "meaning_vi": "mạch lạc, nhất quán", "part_of_speech": "adjective", "is_required": true, "pronunciation": { "ipa": "/koʊˈhɪrənt/", "notes": "Nhấn âm 2: co-HER-ent." }, "examples": [{ "text": "The proposal presents a coherent strategy.", "translation_vi": "Đề xuất trình bày một chiến lược nhất quán." }], "review_status": "draft" },
+    { "vocabulary_id": "en-c1-str-006", "term": "consensus", "meaning_vi": "sự đồng thuận", "part_of_speech": "noun", "is_required": true, "pronunciation": { "ipa": "/kənˈsensəs/", "notes": "Chú ý hai âm /s/ cuối." }, "examples": [{ "text": "We need broad consensus before rolling out the policy.", "translation_vi": "Chúng ta cần sự đồng thuận rộng rãi trước khi triển khai chính sách." }], "review_status": "draft" }
+  ],
+  "learning_flow": [
+    { "step_id": "step-vocab-preview", "title": "Học từ vựng", "type": "vocabulary_preview", "order": 0, "required_for_unlock": true },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-preview"], "min_items_seen": 6, "checkpoint_min_score": 80 },
+      "payload": {
+        "pass_score": 80,
+        "questions": [
+          { "question_id": "en-c1-q1", "kind": "listen_choose", "prompt": "Chọn nghĩa của 'mitigate'", "options": [{ "id": "a", "label": "giảm thiểu (rủi ro)" }, { "id": "b", "label": "sự đồng thuận" }, { "id": "c", "label": "bền vững" }], "correct_answer": "a", "explanation_vi": "'Mitigate risk' nghĩa là giảm thiểu rủi ro.", "vocabulary_ids": ["en-c1-str-004"] },
+          { "question_id": "en-c1-q2", "kind": "match_pairs", "prompt": "Ghép từ với nghĩa", "options": [{ "id": "p1", "label": "trade-off" }, { "id": "p2", "label": "implication" }, { "id": "p3", "label": "consensus" }], "correct_answer": { "trade-off": "sự đánh đổi", "implication": "hệ lụy, hàm ý", "consensus": "sự đồng thuận" }, "explanation_vi": "Các khái niệm trọng yếu trong báo cáo chiến lược.", "vocabulary_ids": ["en-c1-str-001", "en-c1-str-003", "en-c1-str-006"] },
+          { "question_id": "en-c1-q3", "kind": "fill_blank", "prompt": "The report presents a ___ strategy.", "correct_answer": "coherent", "explanation_vi": "'Coherent' diễn tả lập luận mạch lạc, thống nhất.", "vocabulary_ids": ["en-c1-str-005"] }
+        ]
+      }
+    },
+    { "step_id": "step-grammar", "title": "Cấu trúc nhấn mạnh (Cleft & Inversion)", "type": "grammar", "order": 2, "required_for_unlock": false, "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 }, "payload": { "points": [{ "title": "Not only... but also... (đảo ngữ)", "pattern": "Not only does this reduce cost, but it also improves resilience.", "note_vi": "Khi đưa 'Not only' lên đầu câu, đảo trợ động từ lên trước chủ ngữ." }] } },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B hội đồng chiến lược",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "payload": {
+        "scenario": "Đánh giá tính bền vững và rủi ro của kế hoạch mở rộng.",
+        "roles": { "A": "Giám đốc điều hành", "B": "Cố vấn chiến lược" },
+        "turns": [
+          { "turn_id": "t1", "speaker": "A", "text": "What are the main implications of expanding into three markets at once?", "translation_vi": "Hệ lụy chính của việc mở rộng sang ba thị trường cùng lúc là gì?" },
+          { "turn_id": "t2", "speaker": "B", "text": "The primary trade-off is speed versus capital stability. Without a coherent rollout, growth won't be sustainable.", "translation_vi": "Sự đánh đổi chính là tốc độ so với độ ổn định vốn. Nếu thiếu lộ trình nhất quán, tăng trưởng sẽ không bền vững." },
+          { "turn_id": "t3", "speaker": "A", "text": "How can we mitigate those risks?", "translation_vi": "Chúng ta có thể giảm thiểu những rủi ro đó bằng cách nào?" },
+          { "turn_id": "t4", "speaker": "B", "text": "Pilot one region first and build consensus around clear metrics before scaling.", "translation_vi": "Hãy thí điểm một khu vực trước và tạo sự đồng thuận quanh các chỉ số rõ ràng trước khi mở rộng." }
+        ]
+      }
+    },
+    { "step_id": "step-summary", "title": "Tổng kết & lịch ôn", "type": "summary", "order": 4, "required_for_unlock": false }
+  ],
+  "content_review_status": "draft",
+  "source": [{ "name": "Polyglot Voice Studio internal sample draft (CEFR C1)", "license": "internal-draft", "accessed_at": "2026-12-27" }]
+}

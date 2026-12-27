@@ -1,0 +1,122 @@
+{
+  "lesson_id": "en-b1-interview-01",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "en",
+  "locale": "en-US",
+  "framework": "CEFR",
+  "framework_version": "2020-companion",
+  "level": "B1",
+  "is_internal_level": false,
+  "topic": "Job Interview & Experience",
+  "title": "Talking about work experience and strengths (Phỏng vấn xin việc)",
+  "estimated_minutes": 25,
+  "can_do": [
+    "Mô tả kinh nghiệm làm việc và dự án đã tham gia bằng Present Perfect và Past Simple.",
+    "Trình bày điểm mạnh và mục tiêu nghề nghiệp rõ ràng."
+  ],
+  "skills": ["vocabulary", "listening", "pronunciation", "speaking", "interaction"],
+  "vocabulary_set": [
+    {
+      "vocabulary_id": "en-b1-int-001",
+      "term": "experience",
+      "meaning_vi": "kinh nghiệm",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": { "ipa": "/ɪkˈspɪriəns/", "notes": "Nhấn âm 2: ex-PE-ri-ence; giữ âm /s/ cuối." },
+      "examples": [{ "text": "I have three years of experience in customer support.", "translation_vi": "Tôi có 3 năm kinh nghiệm chăm sóc khách hàng." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-b1-int-002",
+      "term": "responsibility",
+      "meaning_vi": "trách nhiệm",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": { "ipa": "/rɪˌspɑːnsəˈbɪləti/", "notes": "Trọng âm chính ở âm -BIL-." },
+      "examples": [{ "text": "My main responsibility was managing daily schedules.", "translation_vi": "Trách nhiệm chính của tôi là quản lý lịch hằng ngày." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-b1-int-003",
+      "term": "teamwork",
+      "meaning_vi": "làm việc nhóm",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": { "ipa": "/ˈtiːmwɜːrk/", "notes": "Nguyên âm dài /iː/ ở 'team'." },
+      "examples": [{ "text": "Strong teamwork helps us meet tight deadlines.", "translation_vi": "Làm việc nhóm tốt giúp chúng tôi kịp hạn chót." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-b1-int-004",
+      "term": "deadline",
+      "meaning_vi": "hạn chót",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": { "ipa": "/ˈdedlaɪn/", "notes": "Trọng âm âm đầu; tránh đọc 'đét-lai' mất /n/." },
+      "examples": [{ "text": "We finished the report ahead of the deadline.", "translation_vi": "Chúng tôi hoàn thành báo cáo trước hạn." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-b1-int-005",
+      "term": "strength",
+      "meaning_vi": "điểm mạnh",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": { "ipa": "/streŋθ/", "notes": "Cụm âm cuối /ŋθ/: khép cuối bằng đầu lưỡi chạm răng." },
+      "examples": [{ "text": "One of my strengths is problem-solving.", "translation_vi": "Một trong các điểm mạnh của tôi là giải quyết vấn đề." }],
+      "review_status": "draft"
+    },
+    {
+      "vocabulary_id": "en-b1-int-006",
+      "term": "challenge",
+      "meaning_vi": "thử thách",
+      "part_of_speech": "noun",
+      "is_required": true,
+      "pronunciation": { "ipa": "/ˈtʃælɪndʒ/", "notes": "Âm đầu /tʃ/ và âm cuối /dʒ/." },
+      "examples": [{ "text": "I enjoy learning from new challenges.", "translation_vi": "Tôi thích học hỏi từ các thử thách mới." }],
+      "review_status": "draft"
+    }
+  ],
+  "learning_flow": [
+    { "step_id": "step-vocab-preview", "title": "Học từ vựng", "type": "vocabulary_preview", "order": 0, "required_for_unlock": true },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-preview"], "min_items_seen": 6, "checkpoint_min_score": 80 },
+      "payload": {
+        "pass_score": 80,
+        "questions": [
+          { "question_id": "en-b1-q1", "kind": "listen_choose", "prompt": "Chọn nghĩa của 'deadline'", "options": [{ "id": "a", "label": "hạn chót" }, { "id": "b", "label": "thử thách" }, { "id": "c", "label": "điểm mạnh" }], "correct_answer": "a", "explanation_vi": "'Deadline' là hạn chót hoàn thành công việc.", "vocabulary_ids": ["en-b1-int-004"] },
+          { "question_id": "en-b1-q2", "kind": "match_pairs", "prompt": "Ghép từ với nghĩa tiếng Việt", "options": [{ "id": "p1", "label": "experience" }, { "id": "p2", "label": "strength" }, { "id": "p3", "label": "teamwork" }], "correct_answer": { "experience": "kinh nghiệm", "strength": "điểm mạnh", "teamwork": "làm việc nhóm" }, "explanation_vi": "Các từ khóa xuất hiện thường xuyên trong phỏng vấn.", "vocabulary_ids": ["en-b1-int-001", "en-b1-int-003", "en-b1-int-005"] },
+          { "question_id": "en-b1-q3", "kind": "fill_blank", "prompt": "My main ___ was managing daily schedules.", "correct_answer": "responsibility", "explanation_vi": "'Responsibility' nghĩa là trách nhiệm công việc.", "vocabulary_ids": ["en-b1-int-002"] }
+        ]
+      }
+    },
+    { "step_id": "step-grammar", "title": "Present Perfect vs Past Simple", "type": "grammar", "order": 2, "required_for_unlock": false, "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 }, "payload": { "points": [{ "title": "Kinh nghiệm không nêu mốc thời gian vs sự kiện đã xong", "pattern": "I have worked here for two years. / Last year I led a small project.", "note_vi": "Khi có 'last year', 'in 2024', bắt buộc dùng Past Simple." }] } },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B phỏng vấn",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "payload": {
+        "scenario": "Ứng viên trả lời về kinh nghiệm và điểm mạnh.",
+        "roles": { "A": "Nhà tuyển dụng", "B": "Ứng viên" },
+        "turns": [
+          { "turn_id": "t1", "speaker": "A", "text": "Could you tell me about your work experience?", "pronunciation": "/kʊd juː tel miː əˈbaʊt jʊr wɜːrk ɪkˈspɪriəns/", "translation_vi": "Bạn có thể chia sẻ về kinh nghiệm làm việc của mình không?" },
+          { "turn_id": "t2", "speaker": "B", "text": "I have worked in sales for three years, and teamwork is my main strength.", "pronunciation": "/aɪ hæv wɜːrkt ɪn seɪlz fɔːr θriː jɪrz ænd ˈtiːmwɜːrk ɪz maɪ meɪn streŋθ/", "translation_vi": "Tôi đã làm kinh doanh 3 năm và làm việc nhóm là điểm mạnh chính của tôi." },
+          { "turn_id": "t3", "speaker": "A", "text": "How do you handle a tight deadline?", "pronunciation": "/haʊ duː juː ˈhændəl ə taɪt ˈdedlaɪn/", "translation_vi": "Bạn xử lý hạn chót gấp như thế nào?" },
+          { "turn_id": "t4", "speaker": "B", "text": "I prioritize tasks early and communicate clearly with the team.", "pronunciation": "/aɪ praɪˈɔːrətaɪz tæsks ˈɜːrli ænd kəˈmjuːnɪkeɪt ˈklɪrli wɪð ðə tiːm/", "translation_vi": "Tôi sắp xếp ưu tiên sớm và trao đổi rõ ràng với nhóm." }
+        ]
+      }
+    },
+    { "step_id": "step-summary", "title": "Tổng kết & lịch ôn", "type": "summary", "order": 4, "required_for_unlock": false }
+  ],
+  "content_review_status": "draft",
+  "source": [{ "name": "Polyglot Voice Studio internal sample draft (CEFR B1)", "license": "internal-draft", "accessed_at": "2026-12-27" }]
+}

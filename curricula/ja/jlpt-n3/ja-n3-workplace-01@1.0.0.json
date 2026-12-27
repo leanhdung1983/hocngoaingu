@@ -1,0 +1,68 @@
+{
+  "lesson_id": "ja-n3-workplace-01",
+  "version": "1.0.0",
+  "schema_version": "2.0.0",
+  "language_code": "ja",
+  "locale": "ja-JP",
+  "framework": "JLPT",
+  "framework_version": "current",
+  "level": "N3",
+  "is_internal_level": false,
+  "topic": "Workplace & Communication",
+  "title": "Báo cáo tiến độ và nhờ hỗ trợ (相談・報告)",
+  "estimated_minutes": 25,
+  "can_do": [
+    "Báo cáo ngắn gọn tình trạng công việc (間に合う / 遅れる).",
+    "Dùng あいづち (phản hồi tự nhiên) khi trao đổi với đồng nghiệp."
+  ],
+  "skills": ["vocabulary", "listening", "pronunciation", "speaking", "interaction"],
+  "vocabulary_set": [
+    { "vocabulary_id": "ja-n3-wrk-001", "term": "確認", "meaning_vi": "xác nhận", "part_of_speech": "noun", "is_required": true, "pronunciation": { "kana": "かくにん", "romaji": "kakunin", "notes": "Hán-Việt: xác nhận." }, "examples": [{ "text": "資料を確認していただけますか。", "translation_vi": "Bạn có thể xác nhận tài liệu giúp tôi được không?" }], "review_status": "draft" },
+    { "vocabulary_id": "ja-n3-wrk-002", "term": "間に合う", "meaning_vi": "kịp giờ", "part_of_speech": "verb", "is_required": true, "pronunciation": { "kana": "まにあう", "romaji": "maniau", "notes": "Trái nghĩa: 間に合わない (không kịp)." }, "examples": [{ "text": "締め切りに間に合います。", "translation_vi": "Sẽ kịp hạn chót." }], "review_status": "draft" },
+    { "vocabulary_id": "ja-n3-wrk-003", "term": "相談", "meaning_vi": "trao đổi, bàn bạc", "part_of_speech": "noun", "is_required": true, "pronunciation": { "kana": "そうだん", "romaji": "soudan", "notes": "Trường âm そう (sō)." }, "examples": [{ "text": "少し相談したいことがあります。", "translation_vi": "Tôi có chút chuyện muốn bàn bạc." }], "review_status": "draft" },
+    { "vocabulary_id": "ja-n3-wrk-004", "term": "締め切り", "meaning_vi": "hạn chót", "part_of_speech": "noun", "is_required": true, "pronunciation": { "kana": "しめきり", "romaji": "shimekiri", "notes": "Hay dùng trong công việc văn phòng." }, "examples": [{ "text": "締め切りは金曜日です。", "translation_vi": "Hạn chót là thứ Sáu." }], "review_status": "draft" },
+    { "vocabulary_id": "ja-n3-wrk-005", "term": "なるほど", "meaning_vi": "ra là vậy (あいづち)", "part_of_speech": "expression", "is_required": true, "pronunciation": { "kana": "なるほど", "romaji": "naruhodo", "notes": "Dùng với đồng nghiệp/cấp dưới; với sếp nên dùng おっしゃる通りです." }, "examples": [{ "text": "なるほど、分かりました。", "translation_vi": "Ra là vậy, tôi hiểu rồi." }], "review_status": "draft" },
+    { "vocabulary_id": "ja-n3-wrk-006", "term": "連絡", "meaning_vi": "liên lạc, báo tin", "part_of_speech": "noun", "is_required": true, "pronunciation": { "kana": "れんらく", "romaji": "renraku", "notes": "Hán-Việt: liên lạc." }, "examples": [{ "text": "後で連絡します。", "translation_vi": "Tôi sẽ liên lạc lại sau." }], "review_status": "draft" }
+  ],
+  "learning_flow": [
+    { "step_id": "step-vocab-preview", "title": "Học từ vựng", "type": "vocabulary_preview", "order": 0, "required_for_unlock": true },
+    {
+      "step_id": "step-vocab-checkpoint",
+      "title": "Kiểm tra nhanh từ vựng",
+      "type": "vocabulary_checkpoint",
+      "order": 1,
+      "required_for_unlock": true,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-preview"], "min_items_seen": 6, "checkpoint_min_score": 80 },
+      "payload": {
+        "pass_score": 80,
+        "questions": [
+          { "question_id": "ja-n3-q1", "kind": "listen_choose", "prompt": "Chọn nghĩa của '締め切り'", "options": [{ "id": "a", "label": "hạn chót" }, { "id": "b", "label": "trao đổi" }, { "id": "c", "label": "xác nhận" }], "correct_answer": "a", "explanation_vi": "締め切り (しめきり) là hạn chót công việc.", "vocabulary_ids": ["ja-n3-wrk-004"] },
+          { "question_id": "ja-n3-q2", "kind": "match_pairs", "prompt": "Ghép từ tiếng Nhật với nghĩa", "options": [{ "id": "p1", "label": "確認" }, { "id": "p2", "label": "相談" }, { "id": "p3", "label": "連絡" }], "correct_answer": { "確認": "xác nhận", "相談": "trao đổi, bàn bạc", "連絡": "liên lạc, báo tin" }, "explanation_vi": "Nhóm từ khóa văn phòng N3 (報連相).", "vocabulary_ids": ["ja-n3-wrk-001", "ja-n3-wrk-003", "ja-n3-wrk-006"] },
+          { "question_id": "ja-n3-q3", "kind": "fill_blank", "prompt": "締め切りに ___ 。(Sẽ kịp hạn chót.)", "correct_answer": "間に合います", "explanation_vi": "間に合う (まにあう) dùng với trợ từ に.", "vocabulary_ids": ["ja-n3-wrk-002"] }
+        ]
+      }
+    },
+    { "step_id": "step-grammar", "title": "Xin phép và nhờ lịch sự (〜ていただけますか)", "type": "grammar", "order": 2, "required_for_unlock": false, "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 }, "payload": { "points": [{ "title": "〜ていただけますか", "pattern": "ご確認いただけますか。", "note_vi": "Lịch sự hơn 〜てください khi giao tiếp công sở." }] } },
+    {
+      "step_id": "step-roleplay",
+      "title": "Đóng vai A/B trao đổi công việc",
+      "type": "roleplay",
+      "order": 3,
+      "required_for_unlock": false,
+      "unlock_rule": { "requires_step_ids": ["step-vocab-checkpoint"], "checkpoint_min_score": 80 },
+      "payload": {
+        "scenario": "Nhân viên báo cáo tiến độ trước hạn chót và xin xác nhận.",
+        "roles": { "A": "Quản lý", "B": "Nhân viên" },
+        "turns": [
+          { "turn_id": "t1", "speaker": "B", "text": "すみません、少し相談したいことがあります。", "translation_vi": "Xin lỗi, tôi có chút việc muốn trao đổi." },
+          { "turn_id": "t2", "speaker": "A", "text": "はい、どうぞ。締め切りに間に合いそうですか。", "translation_vi": "Ừ, nói đi. Có vẻ kịp hạn chót không?" },
+          { "turn_id": "t3", "speaker": "B", "text": "はい、間に合います。資料を確認していただけますか。", "translation_vi": "Vâng, kịp ạ. Anh/chị xác nhận tài liệu giúp tôi nhé." },
+          { "turn_id": "t4", "speaker": "A", "text": "なるほど、分かりました。後で連絡します。", "translation_vi": "Ra là vậy, tôi hiểu rồi. Tôi sẽ báo lại sau." }
+        ]
+      }
+    },
+    { "step_id": "step-summary", "title": "Tổng kết & lịch ôn", "type": "summary", "order": 4, "required_for_unlock": false }
+  ],
+  "content_review_status": "draft",
+  "source": [{ "name": "Polyglot Voice Studio internal sample draft (JLPT N3 reference)", "license": "internal-draft", "accessed_at": "2026-12-27" }]
+}
