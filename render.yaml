@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: polyglot-voice-studio
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DATA_DIR
+        value: /app/data
+      - key: CURRICULA_DIR
+        value: /app/curricula
+      - key: CURRICULUM_SEED_PATH
+        value: /app/database/seeds/curriculum_seed.json
+      - key: STATIC_DIR
+        value: /app/static
+      - key: INCLUDE_DRAFT_LESSONS
+        value: "true"
+      - key: CORS_ORIGINS
+        value: "*"

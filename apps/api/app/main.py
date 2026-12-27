@@ -5,8 +5,11 @@ from __future__ import annotations
 import uuid
 from typing import Any, Literal
 
+from pathlib import Path
+
 from fastapi import FastAPI, Header, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
 from app.core.config import Settings
@@ -460,6 +463,21 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             "data": {"lessons_imported": lessons_imported, "srs_imported": srs_imported},
             "meta": _meta(),
         }
+
+    # Optional: serve built React/Vite SPA when STATIC_DIR is configured (e.g. Render Docker deploy)
+    import os
+    static_dir_env = os.getenv("STATIC_DIR")
+    if static_dir_env:
+        static_root = Path(static_dir_env).resolve()
+        if static_root.exists():
+            @app.get("/{full_path:path}")
+            def serve_spa(full_path: str):
+                if full_path.startswith("api/"):
+                    raise HTTPException(status_code=404, detail="API endpoint not found.")
+                candidate = (static_root / full_path).resolve()
+                if full_path and static_root in candidate.parents and candidate.is_file():
+                    return FileResponse(candidate)
+                return FileResponse(static_root / "index.html")
 
     return app
 
